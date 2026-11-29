@@ -176,8 +176,8 @@
    "geo_precision": "address",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 1,
-    "last": "2026-11-25T23:49:55.069501+02:00"
+    "tries": 2,
+    "last": "2026-11-29T09:41:55.343826+02:00"
    }
   },
   {
@@ -377,8 +377,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 1,
-    "last": "2026-11-25T23:50:21.188016+02:00"
+    "tries": 2,
+    "last": "2026-11-29T09:41:59.868675+02:00"
    }
   },
   {
@@ -557,8 +557,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 1,
-    "last": "2026-11-25T23:50:30.663212+02:00"
+    "tries": 2,
+    "last": "2026-11-29T09:42:03.577912+02:00"
    }
   },
   {
@@ -2779,18 +2779,53 @@
    "enrichment": {
     "result_names": [
      "שימו לב (Simulev)",
-     "Suf - סוף",
      "קולנוע לב תל אביב",
      "Lai fu ליי פו דים סאם וסושי בר",
-     "סימו גריל בשרים - SIMO GRIL",
      "MUMA kubane",
+     "קפה שרגא",
+     "שמואל",
      "המלביה"
     ],
     "name_echo": true,
     "address": "יהודה הלוי 21, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_rvDcHFYWCB_zA_3x1Am5epHOa9tkTu_IWLEQQDpU05ouDRIA5dqLoiaMC8PUUZtGs_FGb1n1G6A0FtqZNbHgY8KbNKmujd3ZWlF4GOgaNa0jYYPmA44f9sxDk8uiBykjh-wnyYMDkvkJ=w800-h500-k-no",
-    "hours": "ו' 09:00-02:00, ש' 09:00-24:30, א' 09:00-24:30, ב' 09:00-24:30, ג' 09:00-24:30, ד' 09:00-24:30, ה' 09:00-02:00, ו' סגור, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLesxRawooD_RSgYyF5e131mDQCIdGrcFPruo_X1Z5NkjEKESgwUgBWecJfcqzbUbEnnB0HcTIM_OyryBGWmAAWeLb-uj61-S-5oTm_E911l5JLXDI5wOSq-V0gic_XGbKTvLAgkSfYNVD5P=w800-h500-k-no",
+    "hours": "א' 11:00-24:30, ב' 11:00-24:30, ג' 11:00-24:30, ד' 11:00-24:30, ה' 09:00-02:00, ו' 09:00-02:00, ש' 09:00-24:00, א' 17:00-19:00, ב' 17:00-19:00",
     "schedule": [
+     {
+      "days": [
+       0
+      ],
+      "from": "11:00",
+      "to": "24:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "11:00",
+      "to": "24:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "11:00",
+      "to": "24:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:00",
+      "to": "24:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "09:00",
+      "to": "02:00"
+     },
      {
       "days": [
        5
@@ -2803,46 +2838,26 @@
        6
       ],
       "from": "09:00",
-      "to": "24:30"
+      "to": "24:00"
      },
      {
       "days": [
        0
       ],
-      "from": "09:00",
-      "to": "24:30"
+      "from": "17:00",
+      "to": "19:00"
      },
      {
       "days": [
        1
       ],
-      "from": "09:00",
-      "to": "24:30"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "09:00",
-      "to": "24:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "09:00",
-      "to": "24:30"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "09:00",
-      "to": "02:00"
+      "from": "17:00",
+      "to": "19:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-10-30",
+    "date": "2026-11-29",
+    "checked": "2026-11-29",
     "v": 3
    },
    "closed_permanently": false
@@ -182739,5 +182754,5 @@
   "נמל תל אביב, תל אביב-יפו, ישראל, ישראל": null,
   "רוטשילד 31, תל אביב, נחלת בנימין, תל אביב, ישראל": null
  },
- "last_google_run": "2026-11-28T10:04:26.134595+02:00"
+ "last_google_run": "2026-11-29T09:43:08.079231+02:00"
 }
