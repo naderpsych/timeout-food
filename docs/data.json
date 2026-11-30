@@ -1,6 +1,45 @@
 {
  "cards": [
   {
+   "id": "https://timeout.co.il/ocak-%d7%90%d7%95%d7%92%d7%a7/#האיסקנדר הכי טוב",
+   "name": "האיסקנדר הכי טוב",
+   "type": "שווארמה",
+   "what_to_eat": "שווארמה, פלאפל, חומוס, קבב, סושי, טאקו",
+   "owner": null,
+   "hours": "22:00-10:00",
+   "schedule": [
+    {
+     "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "from": "22:00",
+     "to": "10:00"
+    }
+   ],
+   "city": "תל אביב",
+   "location": "פלורנטין",
+   "region": "tlv",
+   "is_new": true,
+   "closing_soon": false,
+   "is_popup": false,
+   "opening_info": null,
+   "article_title": "לאכול טורקי ולנוח: האיסקנדר הכי טוב בישראל נחת בשרונה מרקט",
+   "article_url": "https://timeout.co.il/ocak-%d7%90%d7%95%d7%92%d7%a7/",
+   "article_image": "https://medias.timeout.co.il/www/uploads/2026/11/1795945394_53569-1140x641.jpeg",
+   "published": "2026-11-30T09:29:46+02:00",
+   "details_url": null,
+   "lat": 32.0577595,
+   "lon": 34.7686424,
+   "geo_precision": "area",
+   "is_sponsored": false
+  },
+  {
    "id": "https://timeout.co.il/%d7%a8%d7%a4%d7%99%d7%93%d7%95%d7%a1-%d7%a8%d7%95%d7%98%d7%a9%d7%99%d7%9c%d7%93/#רפידוס",
    "name": "רפידוס",
    "type": "בר",
@@ -176866,6 +176905,7 @@
   "https://timeout.co.il/not-your-nonnas/",
   "https://timeout.co.il/o-סגירה/",
   "https://timeout.co.il/obi-אובי/",
+  "https://timeout.co.il/ocak-אוגק/",
   "https://timeout.co.il/oscars-שניצל/",
   "https://timeout.co.il/passage-פסאז/",
   "https://timeout.co.il/pop-n-roll-פופ-נ-רול/",
@@ -177473,7 +177513,7 @@
   "https://timeout.co.il/תריסר-שנתיים-טור/",
   "https://timeout.co.il/תשעה-באב-2025-מסעדות/"
  ],
- "last_run": "2026-11-29T14:17:25.551410+02:00",
+ "last_run": "2026-11-30T16:06:17.662943+02:00",
  "geocache": {
   "רוטשילד, תל אביב, ישראל": [
    32.0622106,
