@@ -23,7 +23,62 @@
    "lat": 32.058033,
    "lon": 34.766314,
    "geo_precision": "address",
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "Seniora Bakery",
+    "address": "הרבי מבכרך 3, תל אביב-יפו, 6684935, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcuh988Y0Dan04dsg9mC9ypIH1KbFYiFIWjJPZ7Vzi5b8IYJLaEic3wiwc7u3-_mZcsgIcCXgKw9CssGAtbkOsObaqBwT4JTCR727sfU3pXX_jgPjVOfbfRh3sgXbbZELIwqWUCmE6qQno_=w800-h500-k-no",
+    "hours": "ה' 07:30-17:00, ו' 07:30-14:00, ש' סגור, א' 07:30-17:00, ב' 07:30-17:00, ג' 07:30-17:00, ד' 07:30-17:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#בבקה",
@@ -48,7 +103,69 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "בבקה בייקרי",
+     "בבקה בייקרי",
+     "בבקה בייקרי",
+     "בבקה בייקרי & בבקה פיצה",
+     "בבקה בייקרי"
+    ],
+    "name_echo": true,
+    "address": "משה סנה 21, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLetXNotqw6o1viUfmRu5qiTraRuBDY3k7kdQVS2lP8AUjGOP_TXm7ehqksPSZ1-pGYjtRynvAbuk1HsWK0CtxRE-zV7QwX2LTHTFEoYFUrWkwuuk1ukH_MIWzXOCvz2h5vcNt4AkQ=w800-h500-k-no",
+    "hours": "ה' 07:00-19:00, ו' 07:00-15:00, ש' סגור, א' 07:00-19:00, ב' 07:00-19:00, ג' 07:00-19:00, ד' 07:00-19:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#רולדין",
@@ -73,7 +190,74 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "רולדין",
+     "רולדין דיזנגוף",
+     "רולדין",
+     "Roladin",
+     "רולדין",
+     "רולדין",
+     "רולדין",
+     "רולדין רמת אביב ג'",
+     "Roladin איכילוב מכון הלב",
+     "רולדין אזורי חן"
+    ],
+    "name_echo": true,
+    "address": "שלמה אבן גבירול 24, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYvBG4SIqQwy3-egok9VoU6SZGr7uvmriHDIhlEh6GgbzyKHEQcuPRYTdm5yzCjPx9z3b15RfXBCtZhAJ0aaO4ItZQmKi5sq2Oa7AARoCFFuJ8B8bBWNYEAvZGcB3--I94-bN4yA=w800-h500-k-no",
+    "hours": "ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30, ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:00",
+      "to": "14:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#מאפיית לחמים",
@@ -98,7 +282,85 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "מאפיית לחמים - החשמונאים",
+     "מאפיית לחמים - אבן גבירול",
+     "מאפיית לחמים - דיזנגוף",
+     "מאפיית לחמים - ברודצקי",
+     "מאפיית לחמים - מגשי אירוח",
+     "מאפיית לחמים - עזריאלי ת\"א"
+    ],
+    "name_echo": true,
+    "google_name": "מאפיית לחמים - החשמונאים",
+    "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnvHSJCjWSByIR5LotqikANdqtoWfuHcVte-nh6ZqrRA2HaU3j9K-pbCUTNPB9BOiuDkVdvbfiLojq7qDgSC1nHCJIeTI5oHdW4L3JYx6sYkAT5BzRll4B84fsgVYxKdnwyRr5=w800-h500-k-no",
+    "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "06:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "08:00",
+      "to": "10:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#מתוקה",
@@ -123,7 +385,70 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "מתוקה סניף טאגור",
+     "מתוקה סניף ארלוזורוב",
+     "מתוקו - MATOKO",
+     "מתוקה",
+     "מתוקה",
+     "מתוקה"
+    ],
+    "name_echo": true,
+    "address": "רחוב רבינדרנת טאגור 30, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFKzmQh_znkvo78lSK22_LF45MLSbe-SPh5siEYbL46tlc_GxXJmkZAMmMQFn4pWXFwz0_Ia3p5X1-sgK2hIUbAMuZeDg783gEzJB_7WwbL746ihh38TES2I-wAyV3-ilcF0UpAg=w800-h500-k-no",
+    "hours": "ה' 07:00-19:00, ו' 07:00-15:00, ש' סגור, א' 07:00-19:00, ב' 07:00-19:00, ג' 07:00-19:00, ד' 07:00-19:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": true
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#הבייקרי",
@@ -148,7 +473,75 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "בייקרי אבן גבירול",
+     "בייקרי",
+     "בייקרי צפון דיזנגוף - Bakery",
+     "Bakery - בייקרי צינה כיכר דיזנגוף"
+    ],
+    "name_echo": true,
+    "address": "שלמה אבן גבירול 72, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUT22SeXwsyyknjt-2l4EGIa4TUonK9QBOOWhJJKF_Hoos1NM2GoVTPtX_5M0x9xEmv_b4GfbMDeyXp7v1V0Ah1iiM7Mk5lsrHv0iBUQlEp_q3rS2Z92LPThx18sAFmTgyEEJW=w800-h500-k-no",
+    "hours": "ה' 07:00-18:00, ו' 07:00-16:00, ש' 08:00-14:00, א' 07:00-18:00, ב' 07:00-18:00, ג' 07:00-18:00, ד' 07:00-18:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#י We Like You Too",
@@ -173,7 +566,74 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "We like you too",
+     "בר קפה הבימה",
+     "We Like You Too - חנות המפעל"
+    ],
+    "name_echo": true,
+    "address": "אריה עקיבא 2, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxylxEvvqZmr6KI_IfC2GmyGJAoej6_LEt-QSdZ5zKNa1gazFdd1OSMj9drlstWiiBAp7UACDm-CcOYYli3o9Ti5pX6Nsp4dWQFKBkKj3uRopi9sacNBKA4_2tcgK6IEO-ztAe=w800-h500-k-no",
+    "hours": "ה' 07:45-19:00, ו' 07:45-15:00, ש' 08:00-17:00, א' 07:45-19:00, ב' 07:45-19:00, ג' 07:45-19:00, ד' 07:45-19:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:45",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:45",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:45",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:45",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:45",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:45",
+      "to": "19:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#האופים הקטנים",
@@ -198,7 +658,62 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "האופים הקטנים",
+    "address": "עמק ברכה 25, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTEFNUhuMZo5JBHuVA2Gh2FC8Yzt8R7rhW808vWrAs6UOS35boSfH9Qz0EHY44e5RbGeiw5fIZFAbtoQFxIZ0ZyT4TrOLfDt_N1OimpFziih8Ic6-wz0_I9r1caDsA3vldO3Q=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#בוטיק סנטרל",
@@ -223,7 +738,74 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "בוטיק סנטרל",
+     "בוטיק סנטרל",
+     "Boutique Central",
+     "Boutique Central בוטיק סנטרל",
+     "בוטיק סנטרל יהודה מכבי",
+     "בוטיק סנטרל",
+     "בוטיק סנטרל",
+     "בוטיק סנטרל",
+     "בוטיק סנטרל",
+     "בוטיק סנטרל"
+    ],
+    "name_echo": true,
+    "address": "פרישמן 90, תל אביב-יפו, 6416505, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNnWhQvvICYgl-gdPxxUEJDKccs3zt4yXqS7FQOZg47e_2CLsRvq04BGchOd8VJhPwF83BgIxuZcriefYEDzaXwjMIs_QJtVTwdlWycRaHNSzvIKBujpq_5GQQgLfdc9JMVO9m=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#עילא",
@@ -248,7 +830,62 @@
    "lat": 32.069179,
    "lon": 34.773125,
    "geo_precision": "address",
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "עילא",
+    "address": "שינקין 28, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnwq6G1IQ8WzCsQeIEHhhIQ2vSKK2e7AscVr-d_piKghjuCJ5T5naIA5rUbuHMojvJMtn8yjpZFbuLyKQ2kfW064yqLVjOf1dObsY6taKghLjeGDvOKIbMWK2TyOXu6AGEP1AbbUgiMczC=w800-h500-k-no",
+    "hours": "ה' 07:30-20:00, ו' 07:30-16:00, ש' סגור, א' 07:30-19:00, ב' 07:30-19:00, ג' 07:30-20:00, ד' 07:30-20:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "20:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#מימי",
@@ -273,7 +910,69 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "נונו מימי רמת אביב",
+    "address": "רב אשי 16, תל אביב-יפו, 6939550, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdt8M2eRvO7TFjoXahf2TbcpArqev6yDLZEvmiytAGue94P8Z7oK3K6l2x4aDlADCfQyqjqL29CWp_N4vNIOEruYsMtZNVtF8SEoWEWDqj2nJooJ21LtuOT-g4SFcZlJUTIkR_W5A=w800-h500-k-no",
+    "hours": "ה' 07:30-23:00, ו' 07:30-23:00, ש' 08:00-23:00, א' 07:30-23:00, ב' 07:30-23:00, ג' 07:30-23:00, ד' 07:30-23:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "23:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#קורין גדעון X קניון TLV",
@@ -298,7 +997,74 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "קניון TLV",
+     "גינדי טי.אל.וי"
+    ],
+    "name_echo": true,
+    "google_name": "קניון TLV",
+    "address": "קרליבך 4, תל אביב-יפו, 6713208, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrQzAqWCA-UWrZGEG6-gNtoBZg04hFtbdrUwZYJsWG31FS1qJLZXxmNcBEL3HPtcEzkVvw23OkL5UPKwpve7Fwk9B7HFUj3wKUOG4b4B6weHFJpkX_QKyGEef_wu1A89v2LOtcxA=w800-h500-k-no",
+    "hours": "ה' 10:00-21:30, ו' 09:00-14:30, ש' 20:30-23:00, א' 10:00-21:30, ב' 10:00-21:30, ג' 10:00-21:30, ד' 10:00-21:30",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "10:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "09:00",
+      "to": "14:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "20:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "10:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "10:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "10:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "10:00",
+      "to": "21:30"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#שמו",
@@ -323,7 +1089,11 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "google_miss": {
+    "tries": 1,
+    "last": "2026-12-03T09:51:45.039785+02:00"
+   }
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#ביסקוטי",
@@ -348,7 +1118,62 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "קונדיטורית ביסקוטי",
+    "address": "הירקון 67, בני ברק, 51206, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfE6ERVqEPo1gks1uhao814hO3HskOvq0kFRj4VkPUKoI_p4HU1bJXgvuZ2BIMMgtWSjFhNZPKl1e3TPirXGYJqZ2rOEji739Pdzsar7xAgAMJvAOpnCnvEYmohAN18to5DSfo=w800-h500-k-no",
+    "hours": "ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00, ג' 07:30-21:00, ד' 07:30-21:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#דלאל",
@@ -373,7 +1198,17 @@
    "lat": 32.060563,
    "lon": 34.763767,
    "geo_precision": "address",
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "דלאל הקונדיטוריה",
+    "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#אסף גרושקובסקי",
@@ -398,7 +1233,11 @@
    "lat": 32.0577595,
    "lon": 34.7686424,
    "geo_precision": "area",
-   "is_sponsored": true
+   "is_sponsored": true,
+   "google_miss": {
+    "tries": 1,
+    "last": "2026-12-03T09:51:59.208116+02:00"
+   }
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#מגזינו",
@@ -423,7 +1262,83 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "מגזינו",
+    "address": "דרך מנחם בגין 21, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOQZeyCwP6lpnGewx_PPu39abgmhcFhcEgl9h7o7oqpdSLrxXlFRVGB6ljiwIWQ4w6YKPBgdeO6neyL6tf_uF-e38i8c8mEG5VC0FPWbdFd8ASWBsy8YC61Ny77mWdId5IAPI=w800-h500-k-no",
+    "hours": "ה' 12:00-24:00, ו' 12:00-16:00, 17:00-23:30, ש' 12:00-16:00, 17:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "17:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a9%d7%95%d7%a7-%d7%97%d7%a0%d7%95%d7%9b%d7%94-%d7%9b%d7%a8%d7%99%d7%a1%d7%9e%d7%a1-2026/#שוק הנמל יארח",
@@ -2482,23 +3397,9 @@
     "name_echo": true,
     "google_name": "דגים אדי בטשון",
     "address": "קדם 63, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdNtrJZ-hURa02pUgyKw6_-kMNaRHQzIW3Y-mYQmaOruUqGyfmJ0ZOo1cwq8OYy5PK0gaN0BCxjJq0pgI6MZyLZuKft5uvamp9PN24E6UzBjT59nQH4sFHOzEIIsjREpZMWoI=w800-h500-k-no",
-    "hours": "ג' 08:00-18:00, ד' 08:00-18:00, ה' 08:00-18:00, ו' 08:00-18:00, ש' 08:00-16:00, א' סגור, ב' 08:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGPXQ99wvgn_DICRGewqFsIWQ1lpwvn7mo7UKJ9dHZjpHHaglsiWNCfFoyjpaAMTHCK2bsLPo7wH0LLi6e3zSH2E2FD4FxCBC3-Wkmd5Rypr-Y9zzXMbqi1Pwe7ifG96FsU0Q=w800-h500-k-no",
+    "hours": "ה' 08:00-18:00, ו' 08:00-18:00, ש' 08:00-16:00, א' סגור, ב' 08:00-18:00, ג' 08:00-18:00, ד' 08:00-18:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "08:00",
-      "to": "18:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "08:00",
-      "to": "18:00"
-     },
      {
       "days": [
        4
@@ -2526,10 +3427,25 @@
       ],
       "from": "08:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "18:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -2561,9 +3477,10 @@
    "enrichment": {
     "google_name": "אבולעפיה נחלת בנימין",
     "address": "נחלת בנימין 75, תל אביב-יפו, 6515417, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBKfJ5aUp5pskCdljF5I4xSQpXBMiTx8KilnYF2lhQFx7jvcQdya6gfVShkIHuEXkCx_ATO0Hci1WeKWa-DWp5bd_8lGTc1Xt8G0TQuP1omYt2ig_E37dWTdQr7HWDME3TRPVhB1ruFbE=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-L7l3yUTuXXqtFFIfE30zcvawV0nLoa8l5NBsxc5O2OGDgJ6BuR00ZEwgs1rrW7h7FthSKcvYawlFKdGJVSKRX02mJc3xpmGHoR00UqPNRKWQTfP5Fvl5M3iMH84K1pSLj3nFkbVLXqM=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -2595,23 +3512,9 @@
    "enrichment": {
     "google_name": "Café Nas",
     "address": "עזה 55, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLejDmdow450FQG_wBTS-uh7Z6w1QvAYOyciZnSp5mPAOpbmTCnP31d_4rcWLl_jyXkhlmaQuPWwUnSmg4Vfus64Kg_RymFy7OtjpF0e_PmbA4pE0sBRTrl55N8hY9tJys3kO0oEWHZhk2M=w800-h500-k-no",
-    "hours": "ג' 08:00-23:00, ד' 08:00-23:00, ה' 08:00-23:00, ו' 08:00-23:00, ש' 08:00-23:00, א' 08:00-23:00, ב' 08:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1eoyiK3rSLegVyaB4UrgWW20PHrfu837s8VpF47saNWVq1RsxRWBMHcjCjubVJ0vCtnyVIBkUhrHv-JwJW_tT2eHsDl6WuNHhDmLfeXKNL02kR7gvs0IL9jDxkyx17pH0Mq2KGhIz6nY=w800-h500-k-no",
+    "hours": "ה' 08:00-23:00, ו' 08:00-23:00, ש' 08:00-23:00, א' 08:00-23:00, ב' 08:00-23:00, ג' 08:00-23:00, ד' 08:00-23:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "08:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "08:00",
-      "to": "23:00"
-     },
      {
       "days": [
        4
@@ -2646,10 +3549,25 @@
       ],
       "from": "08:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -2686,23 +3604,9 @@
     "name_echo": true,
     "google_name": "אבו חסן",
     "address": "הדולפין 1, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYwuUAkXbQwOW3HRcHMTY89u8hroRxqVBsS5M1YQxpV56aA_zAguD_RmJJNYUMJVDhmKpqXRYevtELSmZ4uOXiVcFIiasInKhhxrXyMYLu2FsuHfAWJ_9FP3882Lr7awSBZngZ=w800-h500-k-no",
-    "hours": "ג' 08:00-15:00, ד' 08:00-15:00, ה' 08:00-15:00, ו' 08:00-15:00, ש' סגור, א' 08:00-15:00, ב' 08:00-15:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLc481SnNHbH6_l_Hw2s8hraPZcGGZkhGgDPdk3eaqBVFVkfDsBVVRkWRiK9tG-uxH7BnfwqWfv-TRwz3fjDTToO6wD3TEk2Bw0oijEGSlrEv8SWp9tXRhG1l_FIFOFa3IdL4rkM=w800-h500-k-no",
+    "hours": "ה' 08:00-15:00, ו' 08:00-15:00, ש' סגור, א' 08:00-15:00, ב' 08:00-15:00, ג' 08:00-15:00, ד' 08:00-15:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "08:00",
-      "to": "15:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "08:00",
-      "to": "15:00"
-     },
      {
       "days": [
        4
@@ -2730,10 +3634,25 @@
       ],
       "from": "08:00",
       "to": "15:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "15:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -2765,23 +3684,9 @@
    "enrichment": {
     "google_name": "סופרא",
     "address": "דרך שלמה 3, תל אביב-יפו, 6811113, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3HJPMRiWbQz9UWH6iwl1axyOFT4cFDpcY3z3RnR3-ZEONHqbtsM_l2bXYxYgdNpICtqYkhcJQH2j-IbE_sWUSwZnqaxUdZnBCfNkJPDRH7Hvfntb_gEcfG4No6LbtLwEFkFDVXg=w800-h500-k-no",
-    "hours": "ג' 10:00-22:00, ד' 10:00-22:00, ה' 10:00-22:00, ו' 10:00-22:00, ש' סגור, א' 10:00-22:00, ב' 10:00-22:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnNi16t2xAN7nZ2V9nR59h1GXJdQKpLfwcA8rADlc0SFEIrjNYdhrdBkEf7FARdqkRsIF7Aq8Zhta4Komnoz8S53AnT_330xKhvdmZtTx0DJafa2TSGjeQQ2UHwwIhpv9ys4RG7A=w800-h500-k-no",
+    "hours": "ה' 10:00-22:00, ו' 10:00-22:00, ש' סגור, א' 10:00-22:00, ב' 10:00-22:00, ג' 10:00-22:00, ד' 10:00-22:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "10:00",
-      "to": "22:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "10:00",
-      "to": "22:00"
-     },
      {
       "days": [
        4
@@ -2809,10 +3714,25 @@
       ],
       "from": "10:00",
       "to": "22:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "10:00",
+      "to": "22:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -2844,23 +3764,9 @@
    "enrichment": {
     "google_name": "דיינר 90's מבית חצר גולדמן",
     "address": "יפת 9, תל אביב-יפו, 6802814, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbWG0OcvYk1RFRWSaP6yfmei9iX5PIokSqEO-bxo-uucODbCKdORtZ8jCijeiMqiFSlFuRkNugCr-fz8-0S6dOhLgxKzMlrJSQtjgRMtEc5o3-hCy_k9xlxQiYTfMf8GXxLlfFkIofRsva=w800-h500-k-no",
-    "hours": "ג' 12:00-24:00, ד' 12:00-24:00, ה' 12:00-01:00, ו' 12:00-03:00, ש' 12:00-24:00, א' 12:00-24:00, ב' 12:00-24:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-swM2x6QnAcc4rekoIRrHomTG0069ZEy0fwqRvmtv88U16LysFa9s6QNVU650ouHs2-qpPm1h3CRiFNOeJXMvr528jDM6SBzXROZT-pPj0jcgGk5t4UqbIebHLFRHjEqZkf4E4ksYky0_=w800-h500-k-no",
+    "hours": "ה' 12:00-01:00, ו' 12:00-03:00, ש' 12:00-24:00, א' 12:00-24:00, ב' 12:00-24:00, ג' 12:00-24:00, ד' 12:00-24:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "12:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "24:00"
-     },
      {
       "days": [
        4
@@ -2895,10 +3801,25 @@
       ],
       "from": "12:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -2930,23 +3851,9 @@
    "enrichment": {
     "google_name": "الكلحة يافا-אלקלחה יאפא",
     "address": "דרך שלמה 3, תל אביב-יפו, 6811113, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeV5xRLJiLnDYZeH43DwwYdyQsmmEHa3AnxvDyaPTrC5dE-NYZ5uac-1wJfFdoTdSV2hFatNmC1pvAnJS10iceuN-NcGytgMv4Y5-A_nxEzHz7CCH5eQiJvnP64UD2iKD5l2TXy=w800-h500-k-no",
-    "hours": "ג' 10:00-17:00, ד' 10:00-17:00, ה' 10:00-17:00, ו' 10:00-17:00, ש' 10:00-17:00, א' סגור, ב' 10:00-17:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBCYJ05BARQIeuyzGK3pSvoK4qTqn1M-NuZg1pX-we2lLCC7fcEyC8QoHvk35FdxavYaIHDe-GQF7KJtG5OppcFjqevOPPGeXBB-QtfIlgbytZP7HlkW0CR0t7BsVMb5so63zC=w800-h500-k-no",
+    "hours": "ה' 10:00-17:00, ו' 10:00-17:00, ש' 10:00-17:00, א' סגור, ב' 10:00-17:00, ג' 10:00-17:00, ד' 10:00-17:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "10:00",
-      "to": "17:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "10:00",
-      "to": "17:00"
-     },
      {
       "days": [
        4
@@ -2974,10 +3881,25 @@
       ],
       "from": "10:00",
       "to": "17:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "10:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "10:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -3009,23 +3931,9 @@
    "enrichment": {
     "google_name": "יאפה כנאפה",
     "address": "דיזנגוף 175, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq4oFidM1d4JRzYqn1Jq_1z3ft1j2E9H9Rpr7sTIGxYN-y2hkfmkNlmdhdggzuvKd5L9DTy8frGk_vi77_J6V6jfx57cGrqPnbiyY9hjmBvKw9BmTMDuXvz0kZWi8qbB_2xBlp=w800-h500-k-no",
-    "hours": "ג' 08:00-01:30, ד' 08:00-01:30, ה' 08:00-03:00, ו' 08:00-03:00, ש' 08:00-01:30, א' 08:00-01:30, ב' 08:00-01:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeacZ1hZbsE3_ge2LqOZb9vsrUsV5HiVrcKTkTGCWwaCd2hUAftETojaQAoXhrBQqlKeq0p5DW-iVNWAQbqCS_32a6nNAscZGf4zxv2Xwk5J_Iirc0HiQp4NhELAiGDRwPGcQQh=w800-h500-k-no",
+    "hours": "ה' 08:00-03:00, ו' 08:00-03:00, ש' 08:00-01:30, א' 08:00-01:30, ב' 08:00-01:30, ג' 08:00-01:30, ד' 08:00-01:30",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "08:00",
-      "to": "01:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "08:00",
-      "to": "01:30"
-     },
      {
       "days": [
        4
@@ -3060,10 +3968,25 @@
       ],
       "from": "08:00",
       "to": "01:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "01:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "01:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -3095,23 +4018,9 @@
    "enrichment": {
     "google_name": "יונס אלדיוואן",
     "address": "‫דרך נמיר מרדכי 170, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8ODjmvdyIo7DYl2v7StAU4wYRC39HD7oRQKJ8tpls9WRViKJ4KdsAK5SvYRGhakmUPVwKgSQvxLtVXfnM8qC7YOZFllxArUtxCnsy92CPrfxF_83dBv-SrqdywsSa359lT7mi=w800-h500-k-no",
-    "hours": "ג' 11:00-23:00, ד' 11:00-23:00, ה' 11:00-23:00, ו' 11:00-23:00, ש' 11:00-23:00, א' 11:00-23:00, ב' 11:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLehl73S6VmYp8cDlAKvcU3OUbdObOU5xeYLuzqla9bGUBSX4elco7V7f2NRcOBF6GFrHrpe_pEE8O7BlAed-4AASsmlp-yiDRUIZ4fwd5SbgmtfDTaR4Uob_fNw5mY5nivlyoJM=w800-h500-k-no",
+    "hours": "ה' 11:00-23:00, ו' 11:00-23:00, ש' 11:00-23:00, א' 11:00-23:00, ב' 11:00-23:00, ג' 11:00-23:00, ד' 11:00-23:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "11:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "11:00",
-      "to": "23:00"
-     },
      {
       "days": [
        4
@@ -3146,10 +4055,25 @@
       ],
       "from": "11:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "11:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -3179,30 +4103,11 @@
    "geo_precision": "area",
    "is_sponsored": false,
    "enrichment": {
-    "result_names": [
-     "חומוס אמיר",
-     "חומוס יוסף רמת אביב"
-    ],
-    "name_echo": true,
     "google_name": "חומוס אמיר",
     "address": "אבא אחימאיר 33, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvTlmpxc89OWL6CesCEK3ntqufNzcuOKldP21WlWTzuZBoZC42VptQr2k3S5p3ZDzY4p50VEPcwo2__FUk-xwS3osNnWCr1chxFjIJbyn1H5cbbTVvl4WFiJloESyBdgaQuvcpe4fIvlOS=w800-h500-k-no",
-    "hours": "ג' 09:00-17:00, ד' 09:00-17:00, ה' 09:00-17:00, ו' 09:00-17:00, ש' סגור, א' 09:00-17:00, ב' 09:00-17:00",
+    "photo": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0RyrnZwlY_DHjcn5WXUHpn-CviVBiU6FKlSLwgcBWwkILdt99mRE3d99a_ZBSOa34V4fj1OzJVIGls1U1aBwLS7pxsJa9Ak73M4n41wzhyyjkLnznE3E4zizH-iLio8cSwdScKeg22iYJG4KIF6q92g_29Mo_QDRM3t_ZgGqW3JAfj-yYXO_0CWw=w800-h500-k-no",
+    "hours": "ה' 09:00-17:00, ו' 09:00-17:00, ש' סגור, א' 09:00-17:00, ב' 09:00-17:00, ג' 09:00-17:00, ד' 09:00-17:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "09:00",
-      "to": "17:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "09:00",
-      "to": "17:00"
-     },
      {
       "days": [
        4
@@ -3230,10 +4135,25 @@
       ],
       "from": "09:00",
       "to": "17:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "09:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "09:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -3265,9 +4185,10 @@
    "enrichment": {
     "google_name": "פלאפל עספור",
     "address": "רחוב יהודה מרגוזה 37, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaAwD1rSCs2hH1VWpuaOfiMPkxvsKmWUGqNFK5h0HevjGJxrJwNwr3NAbHLKk6-PbRS2t8BycRaM5DeYAgsFGeM0NI-Yq7CQN1oqJPhEHApCSh6eaWFk9FEml-3HQ2WRQfVlM=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLexJPXFIx7dHwyhHSS-1X5BRQQ1xX52Ib-8HQFeasDBoge9vu0dJPERTLzj27g6WUmUZR5w-r3yeESt3vge0FaNhjv9FqJrHUGLsrypExVWmodXp4jQLoIZGC2hUmw0D_AJLhs=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": true
@@ -10564,83 +11485,12 @@
    "geo_precision": "address",
    "is_sponsored": false,
    "enrichment": {
-    "result_names": [
-     "דלאל הקונדיטוריה",
-     "Dallal Restaurant"
-    ],
-    "name_echo": true,
     "google_name": "דלאל הקונדיטוריה",
     "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbt4Gm2Ywl0XIEOwjpna0N9sFsircgq4OWSJbP8k-sovPrKpcn-EymOgV-3jLQuGHhTB3cF0sdIKUP0JOTUyjP5OuEpU-kLKEjS0lZPEAsNV8xekRMm7nsWyfh34cRFwXtHHkcq0q-iuAE=w800-h500-k-no",
-    "hours": "ג' 07:00-16:00, ד' 07:00-16:00, ה' 07:00-16:00, ו' 07:00-16:00, ש' 09:00-16:00, א' 07:00-16:00, ב' 07:00-16:00, ג' 07:00-16:00, ד' 07:00-16:00",
-    "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "09:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     }
-    ],
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -10673,28 +11523,16 @@
     "result_names": [
      "מתוקה סניף טאגור",
      "מתוקה סניף ארלוזורוב",
+     "מתוקו - MATOKO",
+     "מתוקה",
      "מתוקה",
      "מתוקה"
     ],
     "name_echo": true,
     "address": "רחוב רבינדרנת טאגור 30, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8t_rKsqr3pvw4oJfl2UIfmgPodLd8wvl-84ekiW8xjGAvxswsMw9Xwd5SN8I9os6MCcygYBLSLKiinBjKxUNic_t8eZUq7kNv152AFyP2a_0vQYxEgun97xJgg_LcanQA2BgS=w800-h500-k-no",
-    "hours": "ג' 07:00-19:00, ד' 07:00-19:00, ה' 07:00-19:00, ו' 07:00-15:00, ש' סגור, א' 07:00-19:00, ב' 07:00-19:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFKzmQh_znkvo78lSK22_LF45MLSbe-SPh5siEYbL46tlc_GxXJmkZAMmMQFn4pWXFwz0_Ia3p5X1-sgK2hIUbAMuZeDg783gEzJB_7WwbL746ihh38TES2I-wAyV3-ilcF0UpAg=w800-h500-k-no",
+    "hours": "ה' 07:00-19:00, ו' 07:00-15:00, ש' סגור, א' 07:00-19:00, ב' 07:00-19:00, ג' 07:00-19:00, ד' 07:00-19:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "19:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "19:00"
-     },
      {
       "days": [
        4
@@ -10722,11 +11560,25 @@
       ],
       "from": "07:00",
       "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "19:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": true
@@ -10860,34 +11712,20 @@
     "result_names": [
      "בוטיק סנטרל",
      "בוטיק סנטרל",
+     "Boutique Central",
      "Boutique Central בוטיק סנטרל",
      "בוטיק סנטרל יהודה מכבי",
-     "Boutique Central",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
-     "בוטיק סנטרל יפו - כשר"
+     "בוטיק סנטרל"
     ],
     "name_echo": true,
-    "address": "מגדל רוטשילד 1, אחד העם 10, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2e1It5xMZ0BBaT80KhcT8ZknnHXAOIYX7GDvMTGg9ntA4ItRppgf_uhrQZ2s3soy89hr_ZX5JjGNACeITAJFxwmq8KDYEiRq5MjFt0HvkrW4PNFuOrr2hpkpU4Rd7ngJoHsBR=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "address": "פרישמן 90, תל אביב-יפו, 6416505, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNnWhQvvICYgl-gdPxxUEJDKccs3zt4yXqS7FQOZg47e_2CLsRvq04BGchOd8VJhPwF83BgIxuZcriefYEDzaXwjMIs_QJtVTwdlWycRaHNSzvIKBujpq_5GQQgLfdc9JMVO9m=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -10915,11 +11753,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -11043,23 +11895,9 @@
    "enrichment": {
     "google_name": "קונדיטורית ביסקוטי",
     "address": "הירקון 67, בני ברק, 51206, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL2Iydi1On19vKCEiaDHkeKl8M6ca4xiqPwe3k2FdJkXfn0FXeO4qDMvoXiIu-UbghsLh2GIQaGiypNognbPMLBvbkcy68JAypiiCR0hwp_DpHBP9mPOcbiP0S1P4JUVsTZRg=w800-h500-k-no",
-    "hours": "ג' 07:30-21:00, ד' 07:30-21:00, ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfE6ERVqEPo1gks1uhao814hO3HskOvq0kFRj4VkPUKoI_p4HU1bJXgvuZ2BIMMgtWSjFhNZPKl1e3TPirXGYJqZ2rOEji739Pdzsar7xAgAMJvAOpnCnvEYmohAN18to5DSfo=w800-h500-k-no",
+    "hours": "ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00, ג' 07:30-21:00, ד' 07:30-21:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
      {
       "days": [
        4
@@ -11087,11 +11925,25 @@
       ],
       "from": "07:30",
       "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "21:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -11123,23 +11975,9 @@
    "enrichment": {
     "google_name": "האופים הקטנים",
     "address": "עמק ברכה 25, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcenZxC92HWMQgHXP9VT42g2aaY76JUlWhmPBc5N_37CoE6If0BygTH9HYiZFpQ6sQ9W7yM68oUDkdH-n3dUolsurqsTmFnC0kkwjRjd_tryQSPk-1_8W-3yqB1wVbeiKpOoM8=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTEFNUhuMZo5JBHuVA2Gh2FC8Yzt8R7rhW808vWrAs6UOS35boSfH9Qz0EHY44e5RbGeiw5fIZFAbtoQFxIZ0ZyT4TrOLfDt_N1OimpFziih8Ic6-wz0_I9r1caDsA3vldO3Q=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -11167,11 +12005,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -11205,28 +12057,13 @@
      "בייקרי אבן גבירול",
      "בייקרי",
      "בייקרי צפון דיזנגוף - Bakery",
-     "Bakery - בייקרי צינה כיכר דיזנגוף",
-     "בייקרי יד חרוצים"
+     "Bakery - בייקרי צינה כיכר דיזנגוף"
     ],
     "name_echo": true,
     "address": "שלמה אבן גבירול 72, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfenmD3qsmFzhsipLED1DjWCBg3thH5sQZbR0bc7XvSpX5-yUfuBh1L_ZwuEZf-_lNRpUhDxQFAjYHMNRnxfB7BbUv6apc6mHkW97QbB0EdJUdkgOMHu0TzDGYvhJKp4YYCrAup=w800-h500-k-no",
-    "hours": "ג' 07:00-18:00, ד' 07:00-18:00, ה' 07:00-18:00, ו' 07:00-16:00, ש' 08:00-14:00, א' 07:00-18:00, ב' 07:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUT22SeXwsyyknjt-2l4EGIa4TUonK9QBOOWhJJKF_Hoos1NM2GoVTPtX_5M0x9xEmv_b4GfbMDeyXp7v1V0Ah1iiM7Mk5lsrHv0iBUQlEp_q3rS2Z92LPThx18sAFmTgyEEJW=w800-h500-k-no",
+    "hours": "ה' 07:00-18:00, ו' 07:00-16:00, ש' 08:00-14:00, א' 07:00-18:00, ב' 07:00-18:00, ג' 07:00-18:00, ד' 07:00-18:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "18:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "18:00"
-     },
      {
       "days": [
        4
@@ -11261,11 +12098,25 @@
       ],
       "from": "07:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "18:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -33106,30 +33957,9 @@
    "enrichment": {
     "google_name": "עילא",
     "address": "שינקין 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGEex0ZFzUCUgOt34BTCPEbsjDq_rcrbJgS166eDPqHk794IanCyRiJvtR81BQNAqKnZ4NKT90660LohPkUEVCXaF9-5dGw4NYqcRCVbhM8M3qEaI5qb0ViC9yYw3HNXQfjzOo7Udf5Kdd=w800-h500-k-no",
-    "hours": "ב' 07:30-19:00, ג' 07:30-20:00, ד' 07:30-20:00, ה' 07:30-20:00, ו' 07:30-16:00, ש' סגור, א' 07:30-19:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnwq6G1IQ8WzCsQeIEHhhIQ2vSKK2e7AscVr-d_piKghjuCJ5T5naIA5rUbuHMojvJMtn8yjpZFbuLyKQ2kfW064yqLVjOf1dObsY6taKghLjeGDvOKIbMWK2TyOXu6AGEP1AbbUgiMczC=w800-h500-k-no",
+    "hours": "ה' 07:30-20:00, ו' 07:30-16:00, ש' סגור, א' 07:30-19:00, ב' 07:30-19:00, ג' 07:30-20:00, ד' 07:30-20:00",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:30",
-      "to": "19:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:30",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:30",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -33150,11 +33980,32 @@
       ],
       "from": "07:30",
       "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -43838,40 +44689,19 @@
      "רולדין",
      "רולדין דיזנגוף",
      "רולדין",
-     "רולדין",
      "Roladin",
      "רולדין",
      "רולדין",
-     "רולדין איכילוב לאונג' - קומה 1",
+     "רולדין",
      "רולדין רמת אביב ג'",
-     "רולדין בית לסין"
+     "Roladin איכילוב מכון הלב",
+     "רולדין אזורי חן"
     ],
     "name_echo": true,
     "address": "שלמה אבן גבירול 24, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOAUmpCwMypw79fc0duiwyj3QawiarN-8O91ClaWc16clWu-tPbCG6zlFUQ6d3MehWwIrz1uGYm5Lj5uXyZGTc_XaWykTtnpQVSaY-rBeAn5C32OY5KEK0u8grgPPyI9nnxCeRuw=w800-h500-k-no",
-    "hours": "ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30, ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYvBG4SIqQwy3-egok9VoU6SZGr7uvmriHDIhlEh6GgbzyKHEQcuPRYTdm5yzCjPx9z3b15RfXBCtZhAJ0aaO4ItZQmKi5sq2Oa7AARoCFFuJ8B8bBWNYEAvZGcB3--I94-bN4yA=w800-h500-k-no",
+    "hours": "ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30, ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
      {
       "days": [
        4
@@ -43892,11 +44722,32 @@
       ],
       "from": "07:00",
       "to": "21:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "21:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -44018,23 +44869,9 @@
    "enrichment": {
     "google_name": "קונדיטורית ביסקוטי",
     "address": "הירקון 67, בני ברק, 51206, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL2Iydi1On19vKCEiaDHkeKl8M6ca4xiqPwe3k2FdJkXfn0FXeO4qDMvoXiIu-UbghsLh2GIQaGiypNognbPMLBvbkcy68JAypiiCR0hwp_DpHBP9mPOcbiP0S1P4JUVsTZRg=w800-h500-k-no",
-    "hours": "ג' 07:30-21:00, ד' 07:30-21:00, ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfE6ERVqEPo1gks1uhao814hO3HskOvq0kFRj4VkPUKoI_p4HU1bJXgvuZ2BIMMgtWSjFhNZPKl1e3TPirXGYJqZ2rOEji739Pdzsar7xAgAMJvAOpnCnvEYmohAN18to5DSfo=w800-h500-k-no",
+    "hours": "ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00, ג' 07:30-21:00, ד' 07:30-21:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
      {
       "days": [
        4
@@ -44062,11 +44899,25 @@
       ],
       "from": "07:30",
       "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "21:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -44437,34 +45288,20 @@
     "result_names": [
      "בוטיק סנטרל",
      "בוטיק סנטרל",
+     "Boutique Central",
      "Boutique Central בוטיק סנטרל",
      "בוטיק סנטרל יהודה מכבי",
-     "Boutique Central",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
-     "בוטיק סנטרל יפו - כשר"
+     "בוטיק סנטרל"
     ],
     "name_echo": true,
-    "address": "מגדל רוטשילד 1, אחד העם 10, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2e1It5xMZ0BBaT80KhcT8ZknnHXAOIYX7GDvMTGg9ntA4ItRppgf_uhrQZ2s3soy89hr_ZX5JjGNACeITAJFxwmq8KDYEiRq5MjFt0HvkrW4PNFuOrr2hpkpU4Rd7ngJoHsBR=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "address": "פרישמן 90, תל אביב-יפו, 6416505, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNnWhQvvICYgl-gdPxxUEJDKccs3zt4yXqS7FQOZg47e_2CLsRvq04BGchOd8VJhPwF83BgIxuZcriefYEDzaXwjMIs_QJtVTwdlWycRaHNSzvIKBujpq_5GQQgLfdc9JMVO9m=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -44492,11 +45329,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -55233,83 +56084,12 @@
    "lon": 34.763767,
    "geo_precision": "address",
    "enrichment": {
-    "result_names": [
-     "דלאל הקונדיטוריה",
-     "Dallal Restaurant"
-    ],
-    "name_echo": true,
     "google_name": "דלאל הקונדיטוריה",
     "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbt4Gm2Ywl0XIEOwjpna0N9sFsircgq4OWSJbP8k-sovPrKpcn-EymOgV-3jLQuGHhTB3cF0sdIKUP0JOTUyjP5OuEpU-kLKEjS0lZPEAsNV8xekRMm7nsWyfh34cRFwXtHHkcq0q-iuAE=w800-h500-k-no",
-    "hours": "ג' 07:00-16:00, ד' 07:00-16:00, ה' 07:00-16:00, ו' 07:00-16:00, ש' 09:00-16:00, א' 07:00-16:00, ב' 07:00-16:00, ג' 07:00-16:00, ד' 07:00-16:00",
-    "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "09:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     }
-    ],
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -57444,23 +58224,9 @@
    "enrichment": {
     "google_name": "יאפה כנאפה",
     "address": "דיזנגוף 175, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq4oFidM1d4JRzYqn1Jq_1z3ft1j2E9H9Rpr7sTIGxYN-y2hkfmkNlmdhdggzuvKd5L9DTy8frGk_vi77_J6V6jfx57cGrqPnbiyY9hjmBvKw9BmTMDuXvz0kZWi8qbB_2xBlp=w800-h500-k-no",
-    "hours": "ג' 08:00-01:30, ד' 08:00-01:30, ה' 08:00-03:00, ו' 08:00-03:00, ש' 08:00-01:30, א' 08:00-01:30, ב' 08:00-01:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeacZ1hZbsE3_ge2LqOZb9vsrUsV5HiVrcKTkTGCWwaCd2hUAftETojaQAoXhrBQqlKeq0p5DW-iVNWAQbqCS_32a6nNAscZGf4zxv2Xwk5J_Iirc0HiQp4NhELAiGDRwPGcQQh=w800-h500-k-no",
+    "hours": "ה' 08:00-03:00, ו' 08:00-03:00, ש' 08:00-01:30, א' 08:00-01:30, ב' 08:00-01:30, ג' 08:00-01:30, ד' 08:00-01:30",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "08:00",
-      "to": "01:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "08:00",
-      "to": "01:30"
-     },
      {
       "days": [
        4
@@ -57495,10 +58261,25 @@
       ],
       "from": "08:00",
       "to": "01:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "01:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "01:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-03",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -72420,83 +73201,12 @@
    "lon": 34.763767,
    "geo_precision": "address",
    "enrichment": {
-    "result_names": [
-     "דלאל הקונדיטוריה",
-     "Dallal Restaurant"
-    ],
-    "name_echo": true,
     "google_name": "דלאל הקונדיטוריה",
     "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbt4Gm2Ywl0XIEOwjpna0N9sFsircgq4OWSJbP8k-sovPrKpcn-EymOgV-3jLQuGHhTB3cF0sdIKUP0JOTUyjP5OuEpU-kLKEjS0lZPEAsNV8xekRMm7nsWyfh34cRFwXtHHkcq0q-iuAE=w800-h500-k-no",
-    "hours": "ג' 07:00-16:00, ד' 07:00-16:00, ה' 07:00-16:00, ו' 07:00-16:00, ש' 09:00-16:00, א' 07:00-16:00, ב' 07:00-16:00, ג' 07:00-16:00, ד' 07:00-16:00",
-    "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "09:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     }
-    ],
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -73457,83 +74167,12 @@
    "lon": 34.763767,
    "geo_precision": "address",
    "enrichment": {
-    "result_names": [
-     "דלאל הקונדיטוריה",
-     "Dallal Restaurant"
-    ],
-    "name_echo": true,
     "google_name": "דלאל הקונדיטוריה",
     "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbt4Gm2Ywl0XIEOwjpna0N9sFsircgq4OWSJbP8k-sovPrKpcn-EymOgV-3jLQuGHhTB3cF0sdIKUP0JOTUyjP5OuEpU-kLKEjS0lZPEAsNV8xekRMm7nsWyfh34cRFwXtHHkcq0q-iuAE=w800-h500-k-no",
-    "hours": "ג' 07:00-16:00, ד' 07:00-16:00, ה' 07:00-16:00, ו' 07:00-16:00, ש' 09:00-16:00, א' 07:00-16:00, ב' 07:00-16:00, ג' 07:00-16:00, ד' 07:00-16:00",
-    "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "09:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     }
-    ],
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -73644,34 +74283,20 @@
     "result_names": [
      "בוטיק סנטרל",
      "בוטיק סנטרל",
+     "Boutique Central",
      "Boutique Central בוטיק סנטרל",
      "בוטיק סנטרל יהודה מכבי",
-     "Boutique Central",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
-     "בוטיק סנטרל יפו - כשר"
+     "בוטיק סנטרל"
     ],
     "name_echo": true,
-    "address": "מגדל רוטשילד 1, אחד העם 10, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2e1It5xMZ0BBaT80KhcT8ZknnHXAOIYX7GDvMTGg9ntA4ItRppgf_uhrQZ2s3soy89hr_ZX5JjGNACeITAJFxwmq8KDYEiRq5MjFt0HvkrW4PNFuOrr2hpkpU4Rd7ngJoHsBR=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "address": "פרישמן 90, תל אביב-יפו, 6416505, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNnWhQvvICYgl-gdPxxUEJDKccs3zt4yXqS7FQOZg47e_2CLsRvq04BGchOd8VJhPwF83BgIxuZcriefYEDzaXwjMIs_QJtVTwdlWycRaHNSzvIKBujpq_5GQQgLfdc9JMVO9m=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -73699,11 +74324,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -80032,30 +80671,9 @@
    "enrichment": {
     "google_name": "עילא",
     "address": "שינקין 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGEex0ZFzUCUgOt34BTCPEbsjDq_rcrbJgS166eDPqHk794IanCyRiJvtR81BQNAqKnZ4NKT90660LohPkUEVCXaF9-5dGw4NYqcRCVbhM8M3qEaI5qb0ViC9yYw3HNXQfjzOo7Udf5Kdd=w800-h500-k-no",
-    "hours": "ב' 07:30-19:00, ג' 07:30-20:00, ד' 07:30-20:00, ה' 07:30-20:00, ו' 07:30-16:00, ש' סגור, א' 07:30-19:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnwq6G1IQ8WzCsQeIEHhhIQ2vSKK2e7AscVr-d_piKghjuCJ5T5naIA5rUbuHMojvJMtn8yjpZFbuLyKQ2kfW064yqLVjOf1dObsY6taKghLjeGDvOKIbMWK2TyOXu6AGEP1AbbUgiMczC=w800-h500-k-no",
+    "hours": "ה' 07:30-20:00, ו' 07:30-16:00, ש' סגור, א' 07:30-19:00, ב' 07:30-19:00, ג' 07:30-20:00, ד' 07:30-20:00",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:30",
-      "to": "19:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:30",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:30",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -80076,11 +80694,32 @@
       ],
       "from": "07:30",
       "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -84550,83 +85189,12 @@
    "lon": 34.763767,
    "geo_precision": "address",
    "enrichment": {
-    "result_names": [
-     "דלאל הקונדיטוריה",
-     "Dallal Restaurant"
-    ],
-    "name_echo": true,
     "google_name": "דלאל הקונדיטוריה",
     "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbt4Gm2Ywl0XIEOwjpna0N9sFsircgq4OWSJbP8k-sovPrKpcn-EymOgV-3jLQuGHhTB3cF0sdIKUP0JOTUyjP5OuEpU-kLKEjS0lZPEAsNV8xekRMm7nsWyfh34cRFwXtHHkcq0q-iuAE=w800-h500-k-no",
-    "hours": "ג' 07:00-16:00, ד' 07:00-16:00, ה' 07:00-16:00, ו' 07:00-16:00, ש' 09:00-16:00, א' 07:00-16:00, ב' 07:00-16:00, ג' 07:00-16:00, ד' 07:00-16:00",
-    "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "09:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     }
-    ],
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -84771,23 +85339,9 @@
    "enrichment": {
     "google_name": "קונדיטורית ביסקוטי",
     "address": "הירקון 67, בני ברק, 51206, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL2Iydi1On19vKCEiaDHkeKl8M6ca4xiqPwe3k2FdJkXfn0FXeO4qDMvoXiIu-UbghsLh2GIQaGiypNognbPMLBvbkcy68JAypiiCR0hwp_DpHBP9mPOcbiP0S1P4JUVsTZRg=w800-h500-k-no",
-    "hours": "ג' 07:30-21:00, ד' 07:30-21:00, ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfE6ERVqEPo1gks1uhao814hO3HskOvq0kFRj4VkPUKoI_p4HU1bJXgvuZ2BIMMgtWSjFhNZPKl1e3TPirXGYJqZ2rOEji739Pdzsar7xAgAMJvAOpnCnvEYmohAN18to5DSfo=w800-h500-k-no",
+    "hours": "ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00, ג' 07:30-21:00, ד' 07:30-21:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
      {
       "days": [
        4
@@ -84815,11 +85369,25 @@
       ],
       "from": "07:30",
       "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "21:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -84852,40 +85420,19 @@
      "רולדין",
      "רולדין דיזנגוף",
      "רולדין",
-     "רולדין",
      "Roladin",
      "רולדין",
      "רולדין",
-     "רולדין איכילוב לאונג' - קומה 1",
+     "רולדין",
      "רולדין רמת אביב ג'",
-     "רולדין בית לסין"
+     "Roladin איכילוב מכון הלב",
+     "רולדין אזורי חן"
     ],
     "name_echo": true,
     "address": "שלמה אבן גבירול 24, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOAUmpCwMypw79fc0duiwyj3QawiarN-8O91ClaWc16clWu-tPbCG6zlFUQ6d3MehWwIrz1uGYm5Lj5uXyZGTc_XaWykTtnpQVSaY-rBeAn5C32OY5KEK0u8grgPPyI9nnxCeRuw=w800-h500-k-no",
-    "hours": "ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30, ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYvBG4SIqQwy3-egok9VoU6SZGr7uvmriHDIhlEh6GgbzyKHEQcuPRYTdm5yzCjPx9z3b15RfXBCtZhAJ0aaO4ItZQmKi5sq2Oa7AARoCFFuJ8B8bBWNYEAvZGcB3--I94-bN4yA=w800-h500-k-no",
+    "hours": "ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30, ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
      {
       "days": [
        4
@@ -84906,11 +85453,32 @@
       ],
       "from": "07:00",
       "to": "21:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "21:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -85051,28 +85619,15 @@
      "מאפיית לחמים - אבן גבירול",
      "מאפיית לחמים - דיזנגוף",
      "מאפיית לחמים - ברודצקי",
+     "מאפיית לחמים - מגשי אירוח",
      "מאפיית לחמים - עזריאלי ת\"א"
     ],
     "name_echo": true,
     "google_name": "מאפיית לחמים - החשמונאים",
     "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJq1QvPtodMvRB1C-6b7pgdl2uitHVCBaxDu8zxz3zzLeEFTarOf94bc7ZGnjXBAon6qsi8fpJw45njk2yAaYke_P8oooU-qFSUUzDpzOXFxpYMMf5sKIt2LbLFPq_gqmMPQTdNA=w800-h500-k-no",
-    "hours": "ג' 06:00-21:00, ד' 06:00-21:00, ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 08:00-18:00, ד' 08:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnvHSJCjWSByIR5LotqikANdqtoWfuHcVte-nh6ZqrRA2HaU3j9K-pbCUTNPB9BOiuDkVdvbfiLojq7qDgSC1nHCJIeTI5oHdW4L3JYx6sYkAT5BzRll4B84fsgVYxKdnwyRr5=w800-h500-k-no",
+    "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "06:00",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "06:00",
-      "to": "21:00"
-     },
      {
       "days": [
        4
@@ -85105,20 +85660,34 @@
       "days": [
        2
       ],
-      "from": "08:00",
-      "to": "18:00"
+      "from": "06:00",
+      "to": "21:00"
      },
      {
       "days": [
        3
       ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       4
+      ],
       "from": "08:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "08:00",
+      "to": "10:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -114961,83 +115530,12 @@
    "lon": 34.763767,
    "geo_precision": "address",
    "enrichment": {
-    "result_names": [
-     "דלאל הקונדיטוריה",
-     "Dallal Restaurant"
-    ],
-    "name_echo": true,
     "google_name": "דלאל הקונדיטוריה",
     "address": "כל ישראל חברים 7, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbt4Gm2Ywl0XIEOwjpna0N9sFsircgq4OWSJbP8k-sovPrKpcn-EymOgV-3jLQuGHhTB3cF0sdIKUP0JOTUyjP5OuEpU-kLKEjS0lZPEAsNV8xekRMm7nsWyfh34cRFwXtHHkcq0q-iuAE=w800-h500-k-no",
-    "hours": "ג' 07:00-16:00, ד' 07:00-16:00, ה' 07:00-16:00, ו' 07:00-16:00, ש' 09:00-16:00, א' 07:00-16:00, ב' 07:00-16:00, ג' 07:00-16:00, ד' 07:00-16:00",
-    "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "09:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "16:00"
-     }
-    ],
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv-yTaIIkWgj7dpgr_me9oOT6kM90wjIA3FrPw802DSMd_t7OMprxDe0tsMlA1MoQqXz3c6k88hITkmR3q_FKzseaNh0Fn3VwzwYqKY13P3GNtHDrHwpOS4FKlTBu96IubscptPll6dyZn=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -115068,9 +115566,30 @@
    "enrichment": {
     "google_name": "Seniora Bakery",
     "address": "הרבי מבכרך 3, תל אביב-יפו, 6684935, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfDq8sPVpjS1umg7sMAY_PPxX4IlaW3GzuCzEcPk5nC_lYsZnFV9j5zFyOtI_cATaqFhytPB84s2QEBsSO82dFywxWhXJyYGuT61v7eas9vC_gWhosAJuaSaxzsfR87wmxyMguqN5L18bC=w800-h500-k-no",
-    "hours": "ב' 07:30-17:00, ג' 07:30-17:00, ד' 07:30-17:00, ה' 07:30-17:00, ו' 08:30-14:00, ש' סגור, א' 07:30-17:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcuh988Y0Dan04dsg9mC9ypIH1KbFYiFIWjJPZ7Vzi5b8IYJLaEic3wiwc7u3-_mZcsgIcCXgKw9CssGAtbkOsObaqBwT4JTCR727sfU3pXX_jgPjVOfbfRh3sgXbbZELIwqWUCmE6qQno_=w800-h500-k-no",
+    "hours": "ה' 07:30-17:00, ו' 07:30-14:00, ש' סגור, א' 07:30-17:00, ב' 07:30-17:00, ג' 07:30-17:00, ד' 07:30-17:00",
     "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:30",
+      "to": "17:00"
+     },
      {
       "days": [
        1
@@ -115091,32 +115610,11 @@
       ],
       "from": "07:30",
       "to": "17:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:30",
-      "to": "17:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "08:30",
-      "to": "14:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "07:30",
-      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -115773,23 +116271,9 @@
    "enrichment": {
     "google_name": "האופים הקטנים",
     "address": "עמק ברכה 25, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcenZxC92HWMQgHXP9VT42g2aaY76JUlWhmPBc5N_37CoE6If0BygTH9HYiZFpQ6sQ9W7yM68oUDkdH-n3dUolsurqsTmFnC0kkwjRjd_tryQSPk-1_8W-3yqB1wVbeiKpOoM8=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTEFNUhuMZo5JBHuVA2Gh2FC8Yzt8R7rhW808vWrAs6UOS35boSfH9Qz0EHY44e5RbGeiw5fIZFAbtoQFxIZ0ZyT4TrOLfDt_N1OimpFziih8Ic6-wz0_I9r1caDsA3vldO3Q=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -115817,11 +116301,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -136054,23 +136552,9 @@
    "enrichment": {
     "google_name": "האופים הקטנים",
     "address": "עמק ברכה 25, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcenZxC92HWMQgHXP9VT42g2aaY76JUlWhmPBc5N_37CoE6If0BygTH9HYiZFpQ6sQ9W7yM68oUDkdH-n3dUolsurqsTmFnC0kkwjRjd_tryQSPk-1_8W-3yqB1wVbeiKpOoM8=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTEFNUhuMZo5JBHuVA2Gh2FC8Yzt8R7rhW808vWrAs6UOS35boSfH9Qz0EHY44e5RbGeiw5fIZFAbtoQFxIZ0ZyT4TrOLfDt_N1OimpFziih8Ic6-wz0_I9r1caDsA3vldO3Q=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-16:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -136098,11 +136582,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -150579,40 +151077,19 @@
      "רולדין",
      "רולדין דיזנגוף",
      "רולדין",
-     "רולדין",
      "Roladin",
      "רולדין",
      "רולדין",
-     "רולדין איכילוב לאונג' - קומה 1",
+     "רולדין",
      "רולדין רמת אביב ג'",
-     "רולדין בית לסין"
+     "Roladin איכילוב מכון הלב",
+     "רולדין אזורי חן"
     ],
     "name_echo": true,
     "address": "שלמה אבן גבירול 24, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOAUmpCwMypw79fc0duiwyj3QawiarN-8O91ClaWc16clWu-tPbCG6zlFUQ6d3MehWwIrz1uGYm5Lj5uXyZGTc_XaWykTtnpQVSaY-rBeAn5C32OY5KEK0u8grgPPyI9nnxCeRuw=w800-h500-k-no",
-    "hours": "ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30, ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYvBG4SIqQwy3-egok9VoU6SZGr7uvmriHDIhlEh6GgbzyKHEQcuPRYTdm5yzCjPx9z3b15RfXBCtZhAJ0aaO4ItZQmKi5sq2Oa7AARoCFFuJ8B8bBWNYEAvZGcB3--I94-bN4yA=w800-h500-k-no",
+    "hours": "ה' 07:00-21:30, ו' 07:00-14:30, ש' סגור, א' 07:00-21:30, ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
      {
       "days": [
        4
@@ -150633,11 +151110,32 @@
       ],
       "from": "07:00",
       "to": "21:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "21:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -150703,34 +151201,20 @@
     "result_names": [
      "בוטיק סנטרל",
      "בוטיק סנטרל",
+     "Boutique Central",
      "Boutique Central בוטיק סנטרל",
      "בוטיק סנטרל יהודה מכבי",
-     "Boutique Central",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
-     "בוטיק סנטרל יפו - כשר"
+     "בוטיק סנטרל"
     ],
     "name_echo": true,
-    "address": "מגדל רוטשילד 1, אחד העם 10, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2e1It5xMZ0BBaT80KhcT8ZknnHXAOIYX7GDvMTGg9ntA4ItRppgf_uhrQZ2s3soy89hr_ZX5JjGNACeITAJFxwmq8KDYEiRq5MjFt0HvkrW4PNFuOrr2hpkpU4Rd7ngJoHsBR=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "address": "פרישמן 90, תל אביב-יפו, 6416505, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNnWhQvvICYgl-gdPxxUEJDKccs3zt4yXqS7FQOZg47e_2CLsRvq04BGchOd8VJhPwF83BgIxuZcriefYEDzaXwjMIs_QJtVTwdlWycRaHNSzvIKBujpq_5GQQgLfdc9JMVO9m=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -150758,11 +151242,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -150793,23 +151291,9 @@
    "enrichment": {
     "google_name": "קונדיטורית ביסקוטי",
     "address": "הירקון 67, בני ברק, 51206, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL2Iydi1On19vKCEiaDHkeKl8M6ca4xiqPwe3k2FdJkXfn0FXeO4qDMvoXiIu-UbghsLh2GIQaGiypNognbPMLBvbkcy68JAypiiCR0hwp_DpHBP9mPOcbiP0S1P4JUVsTZRg=w800-h500-k-no",
-    "hours": "ג' 07:30-21:00, ד' 07:30-21:00, ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfE6ERVqEPo1gks1uhao814hO3HskOvq0kFRj4VkPUKoI_p4HU1bJXgvuZ2BIMMgtWSjFhNZPKl1e3TPirXGYJqZ2rOEji739Pdzsar7xAgAMJvAOpnCnvEYmohAN18to5DSfo=w800-h500-k-no",
+    "hours": "ה' 07:30-21:00, ו' 07:30-15:00, ש' סגור, א' 07:30-21:00, ב' 07:30-21:00, ג' 07:30-21:00, ד' 07:30-21:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:30",
-      "to": "21:00"
-     },
      {
       "days": [
        4
@@ -150837,11 +151321,25 @@
       ],
       "from": "07:30",
       "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "21:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -150874,28 +151372,13 @@
      "בייקרי אבן גבירול",
      "בייקרי",
      "בייקרי צפון דיזנגוף - Bakery",
-     "Bakery - בייקרי צינה כיכר דיזנגוף",
-     "בייקרי יד חרוצים"
+     "Bakery - בייקרי צינה כיכר דיזנגוף"
     ],
     "name_echo": true,
     "address": "שלמה אבן גבירול 72, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfenmD3qsmFzhsipLED1DjWCBg3thH5sQZbR0bc7XvSpX5-yUfuBh1L_ZwuEZf-_lNRpUhDxQFAjYHMNRnxfB7BbUv6apc6mHkW97QbB0EdJUdkgOMHu0TzDGYvhJKp4YYCrAup=w800-h500-k-no",
-    "hours": "ג' 07:00-18:00, ד' 07:00-18:00, ה' 07:00-18:00, ו' 07:00-16:00, ש' 08:00-14:00, א' 07:00-18:00, ב' 07:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUT22SeXwsyyknjt-2l4EGIa4TUonK9QBOOWhJJKF_Hoos1NM2GoVTPtX_5M0x9xEmv_b4GfbMDeyXp7v1V0Ah1iiM7Mk5lsrHv0iBUQlEp_q3rS2Z92LPThx18sAFmTgyEEJW=w800-h500-k-no",
+    "hours": "ה' 07:00-18:00, ו' 07:00-16:00, ש' 08:00-14:00, א' 07:00-18:00, ב' 07:00-18:00, ג' 07:00-18:00, ד' 07:00-18:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "18:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "18:00"
-     },
      {
       "days": [
        4
@@ -150930,11 +151413,25 @@
       ],
       "from": "07:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "18:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -151131,28 +151628,15 @@
      "מאפיית לחמים - אבן גבירול",
      "מאפיית לחמים - דיזנגוף",
      "מאפיית לחמים - ברודצקי",
+     "מאפיית לחמים - מגשי אירוח",
      "מאפיית לחמים - עזריאלי ת\"א"
     ],
     "name_echo": true,
     "google_name": "מאפיית לחמים - החשמונאים",
     "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJq1QvPtodMvRB1C-6b7pgdl2uitHVCBaxDu8zxz3zzLeEFTarOf94bc7ZGnjXBAon6qsi8fpJw45njk2yAaYke_P8oooU-qFSUUzDpzOXFxpYMMf5sKIt2LbLFPq_gqmMPQTdNA=w800-h500-k-no",
-    "hours": "ג' 06:00-21:00, ד' 06:00-21:00, ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 08:00-18:00, ד' 08:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnvHSJCjWSByIR5LotqikANdqtoWfuHcVte-nh6ZqrRA2HaU3j9K-pbCUTNPB9BOiuDkVdvbfiLojq7qDgSC1nHCJIeTI5oHdW4L3JYx6sYkAT5BzRll4B84fsgVYxKdnwyRr5=w800-h500-k-no",
+    "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "06:00",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "06:00",
-      "to": "21:00"
-     },
      {
       "days": [
        4
@@ -151185,20 +151669,34 @@
       "days": [
        2
       ],
-      "from": "08:00",
-      "to": "18:00"
+      "from": "06:00",
+      "to": "21:00"
      },
      {
       "days": [
        3
       ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       4
+      ],
       "from": "08:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "08:00",
+      "to": "10:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -167481,34 +167979,20 @@
     "result_names": [
      "בוטיק סנטרל",
      "בוטיק סנטרל",
+     "Boutique Central",
      "Boutique Central בוטיק סנטרל",
      "בוטיק סנטרל יהודה מכבי",
-     "Boutique Central",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
      "בוטיק סנטרל",
-     "בוטיק סנטרל יפו - כשר"
+     "בוטיק סנטרל"
     ],
     "name_echo": true,
-    "address": "מגדל רוטשילד 1, אחד העם 10, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2e1It5xMZ0BBaT80KhcT8ZknnHXAOIYX7GDvMTGg9ntA4ItRppgf_uhrQZ2s3soy89hr_ZX5JjGNACeITAJFxwmq8KDYEiRq5MjFt0HvkrW4PNFuOrr2hpkpU4Rd7ngJoHsBR=w800-h500-k-no",
-    "hours": "ג' 07:00-20:00, ד' 07:00-20:00, ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00",
+    "address": "פרישמן 90, תל אביב-יפו, 6416505, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNnWhQvvICYgl-gdPxxUEJDKccs3zt4yXqS7FQOZg47e_2CLsRvq04BGchOd8VJhPwF83BgIxuZcriefYEDzaXwjMIs_QJtVTwdlWycRaHNSzvIKBujpq_5GQQgLfdc9JMVO9m=w800-h500-k-no",
+    "hours": "ה' 07:00-20:00, ו' 07:00-15:00, ש' סגור, א' 07:00-20:00, ב' 07:00-20:00, ג' 07:00-20:00, ד' 07:00-20:00",
     "schedule": [
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "20:00"
-     },
      {
       "days": [
        4
@@ -167536,11 +168020,25 @@
       ],
       "from": "07:00",
       "to": "20:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-10",
-    "checked": "2026-11-10",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -172985,30 +173483,9 @@
    "enrichment": {
     "google_name": "מגזינו",
     "address": "דרך מנחם בגין 21, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQLmtQkXpaCeVkcFU0rcZNiUextgaXiuEDh93JezXYwWf-k51EUW6nZ7b1PqlrE5uGw3eK3IZZ2Fteo9tcTSCH38usO74owEQSXPBurEUpsj2OE3kpyfrLyTkQ4_jaA6j6kD8=w800-h500-k-no",
-    "hours": "ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-24:00, ו' 12:00-16:00, 17:00-23:30, ש' 12:00-16:00, 17:00-23:00, א' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOQZeyCwP6lpnGewx_PPu39abgmhcFhcEgl9h7o7oqpdSLrxXlFRVGB6ljiwIWQ4w6YKPBgdeO6neyL6tf_uF-e38i8c8mEG5VC0FPWbdFd8ASWBsy8YC61Ny77mWdId5IAPI=w800-h500-k-no",
+    "hours": "ה' 12:00-24:00, ו' 12:00-16:00, 17:00-23:30, ש' 12:00-16:00, 17:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        4
@@ -173050,11 +173527,32 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-09",
-    "checked": "2026-11-09",
+    "date": "2026-12-03",
+    "checked": "2026-12-03",
     "v": 3
    },
    "closed_permanently": false
@@ -183364,7 +183862,9 @@
   "מגדלי עזריאלי, דרך מנחם בגין 132, תל אביב-יפו, ישראל, ישראל": null,
   "נמל תל אביב, תל אביב-יפו, ישראל, ישראל": null,
   "רוטשילד 31, תל אביב, נחלת בנימין, תל אביב, ישראל": null,
-  "עמק הברכה 25, תל אביב, תל אביב, ישראל": null
+  "עמק הברכה 25, תל אביב, תל אביב, ישראל": null,
+  "פרישמן 90, תל אביב-יפו, 6416505, ישראל, ישראל": null,
+  "קרליבך 4, תל אביב-יפו, 6713208, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-02T05:03:35.394493+02:00"
+ "last_google_run": "2026-12-03T09:53:30.833296+02:00"
 }
