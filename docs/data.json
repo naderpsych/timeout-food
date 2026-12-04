@@ -23,7 +23,62 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "טוליפ",
+    "address": "יהודה הלוי 52, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4pBlguI0vRbj2xyUKxbNpWA50eguASntxQKhtqZvOL26bAuS-uHOpbdb1ezslRIGDq3FlIVS2Xb1SpJO0YGXMg8U6VW3PGgrV4MWJa58x0G1BVETLsGqBNmLxPa8y0sSGgwt_=w800-h500-k-no",
+    "hours": "ו' 11:30-21:00, ש' 11:30-18:00, א' סגור, ב' 11:30-17:00, ג' 11:30-17:00, ד' 11:30-17:00, ה' 11:30-17:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "11:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "11:30",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "11:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "11:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "11:30",
+      "to": "17:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#סנדר",
@@ -48,7 +103,48 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "מסעדת סנדר",
+    "address": "לוינסקי 54, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5MyQFY3a3Kirc3KK24PVsD7CcDNP_DubQe1edFLo9UBaegy0hU5bk11-jrbQs4Sk-NVjYxmYqBKFcTQx_6st-3UhKumst-xooT-6EGZhOJ1RjvtcyWh4UYjBU-HTG179kZiE=w800-h500-k-no",
+    "hours": "ו' 11:00-16:00, ש' סגור, א' סגור, ב' סגור, ג' 12:00-17:00, ד' 12:00-17:00, ה' 12:00-18:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "18:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#גואטה",
@@ -73,7 +169,62 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "גואטה מסעדה טריפוליטאית",
+    "address": "שמעון בן שטח 2, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsvKGeU-33SFqHDipg3mEa3sF9AyY9xItQ9StVjhPQRq7ddV11LsGmpV9tIYL8ZebOss_lGUUamZFmfsrrZyWDcZY6HSYiltS7z2hPZHB-pz3dt-J55zFOOdgtdatIM_JLvC7T=w800-h500-k-no",
+    "hours": "ו' 09:00-15:00, ש' סגור, א' 10:00-22:00, ב' 10:00-22:00, ג' 10:00-22:00, ד' 10:00-22:00, ה' 10:00-22:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "09:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#למפור",
@@ -98,7 +249,69 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "למפור",
+    "address": "המלך ג'ורג' 30, תל אביב-יפו, 6326721, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKHdJhRoO-qnQ3AxPZRz6gd-BVDmcRf5S942rDjGD1HBh29NUadIRG9-s05gTvjxucwjDWRwHip4YNQC6onefdNNWrITK4sB9QpE9lqchij_0Gp-mNNXo10wUpcAwg04wAb4JqYQ=w800-h500-k-no",
+    "hours": "ו' 12:00-22:30, ש' 12:00-22:30, א' 12:00-22:30, ב' 12:00-22:30, ג' 12:00-22:30, ד' 12:00-22:30, ה' 12:00-22:30",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#סופרא",
@@ -123,7 +336,62 @@
    "lat": 32.0443395,
    "lon": 34.7509908,
    "geo_precision": "area",
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "סופרא",
+    "address": "דרך שלמה 3, תל אביב-יפו, 6811113, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnNi16t2xAN7nZ2V9nR59h1GXJdQKpLfwcA8rADlc0SFEIrjNYdhrdBkEf7FARdqkRsIF7Aq8Zhta4Komnoz8S53AnT_330xKhvdmZtTx0DJafa2TSGjeQQ2UHwwIhpv9ys4RG7A=w800-h500-k-no",
+    "hours": "ו' 10:00-22:00, ש' סגור, א' 10:00-22:00, ב' 10:00-22:00, ג' 10:00-22:00, ד' 10:00-22:00, ה' 10:00-22:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "10:00",
+      "to": "22:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#מרחביה 7",
@@ -148,7 +416,11 @@
    "lat": 32.0589906,
    "lon": 34.774507,
    "geo_precision": "area",
-   "is_sponsored": false
+   "is_sponsored": false,
+   "google_miss": {
+    "tries": 1,
+    "last": "2026-12-04T10:03:10.024483+02:00"
+   }
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#המזנון",
@@ -173,7 +445,69 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "Miznon by Eyal Shani מזנון",
+    "address": "שלמה אבן גבירול 23, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIx7AYG-LAfDbQakTigF7XNBGWiQNSp0PLwqso6f9MveO0lBvKl3YkVdLE18dzX-M-XuAQKd_XHqhV5toTpSlhNScKOjqmxXYqvRIEEXkw35dUjh3t8Jt35lDyZF4r_U0ytp7s=w800-h500-k-no",
+    "hours": "ו' 12:00-17:00, ש' 13:00-24:00, א' 12:00-23:30, ב' 12:00-23:30, ג' 12:00-23:30, ד' 12:00-23:30, ה' 12:00-24:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "13:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "24:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a0%d7%95%d7%aa-%d7%97%d7%95%d7%a8%d7%a4%d7%99%d7%95%d7%aa/#פלטבוש",
@@ -198,7 +532,55 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "פלאטבוש",
+    "address": "יהודה הלוי 52, תל אביב-יפו, 6579602, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGBIsR-PYAhuKfn8hvSTPB9ZODbAAuv-mtyBxFDDoh2FtoXIUZwDQ3B7cVg71xQOzJ_8UB4bJ9J6_0Tke1UgcOm5tMfAwXu_RHBnu79bhuItV2g8fPrlaBguFIfl8gprLvgc6OlnkqZemJ=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' סגור, ב' סגור, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#סניורה",
@@ -10823,10 +11205,60 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "is_sponsored": true,
-   "google_miss": {
-    "tries": 4,
-    "last": "2026-11-04T08:41:28.414627+02:00"
-   }
+   "enrichment": {
+    "result_names": [
+     "רובע",
+     "נמל יפו",
+     "East-TLV",
+     "קונסיירז'",
+     "גג העיר- אירועים בתל אביב",
+     "HIGH& הייאנד - אולם אירועים בתל אביב",
+     "Salon Berlin",
+     "פיקוק בר תל אביב",
+     "מקום לאמנות בקרית המלאכה",
+     "Loullie"
+    ],
+    "name_echo": true,
+    "google_name": "מקום לאמנות בקרית המלאכה",
+    "address": "ציונה שמשי 5, קומה 3, תל אביב-יפו, 6653522, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQM9oBMwCzC9HBvLltedb30XwvETiRMeEq0tnZeR_679bhXg8aea_7P0km1ZpRYZrIC1RRIFAwKHMKp6OcUCY62vLm8OJUlBNWUwbxh8GgW-4i2ayRcNhj69bhmgCeqvMdRxBy=w800-h500-k-no",
+    "hours": "ו' 10:00-14:00, ש' 10:00-14:00, א' סגור, ב' סגור, ג' סגור, ד' 11:00-18:00, ה' 11:00-18:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "10:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "10:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "11:00",
+      "to": "18:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%94%d7%a2%d7%99%d7%a8-%d7%a9%d7%9c-%d7%a1%d7%9c%d7%99%d7%9f-%d7%a7%d7%95%d7%a8%d7%a5/#השאלון",
@@ -10853,8 +11285,8 @@
    "geo_precision": "city",
    "is_sponsored": true,
    "google_miss": {
-    "tries": 4,
-    "last": "2026-11-04T08:41:31.689206+02:00"
+    "tries": 5,
+    "last": "2026-12-04T10:03:32.196198+02:00"
    }
   },
   {
@@ -14889,10 +15321,60 @@
    "lon": 34.7814007,
    "geo_precision": "area",
    "is_sponsored": true,
-   "google_miss": {
-    "tries": 4,
-    "last": "2026-11-04T08:41:28.414627+02:00"
-   }
+   "enrichment": {
+    "result_names": [
+     "רובע",
+     "נמל יפו",
+     "East-TLV",
+     "קונסיירז'",
+     "גג העיר- אירועים בתל אביב",
+     "HIGH& הייאנד - אולם אירועים בתל אביב",
+     "Salon Berlin",
+     "פיקוק בר תל אביב",
+     "מקום לאמנות בקרית המלאכה",
+     "Loullie"
+    ],
+    "name_echo": true,
+    "google_name": "מקום לאמנות בקרית המלאכה",
+    "address": "ציונה שמשי 5, קומה 3, תל אביב-יפו, 6653522, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQM9oBMwCzC9HBvLltedb30XwvETiRMeEq0tnZeR_679bhXg8aea_7P0km1ZpRYZrIC1RRIFAwKHMKp6OcUCY62vLm8OJUlBNWUwbxh8GgW-4i2ayRcNhj69bhmgCeqvMdRxBy=w800-h500-k-no",
+    "hours": "ו' 10:00-14:00, ש' 10:00-14:00, א' סגור, ב' סגור, ג' סגור, ד' 11:00-18:00, ה' 11:00-18:00",
+    "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "10:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "10:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "11:00",
+      "to": "18:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-04",
+    "checked": "2026-12-04",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%94%d7%a2%d7%99%d7%a8-%d7%a9%d7%9c-ilu-biirds/#השאלון",
@@ -14919,8 +15401,8 @@
    "geo_precision": "city",
    "is_sponsored": true,
    "google_miss": {
-    "tries": 4,
-    "last": "2026-11-04T08:41:31.689206+02:00"
+    "tries": 5,
+    "last": "2026-12-04T10:03:32.196198+02:00"
    }
   },
   {
@@ -26357,8 +26839,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 4,
-    "last": "2026-11-04T08:41:31.689206+02:00"
+    "tries": 5,
+    "last": "2026-12-04T10:03:32.196198+02:00"
    }
   },
   {
@@ -184065,7 +184547,9 @@
   "רוטשילד 31, תל אביב, נחלת בנימין, תל אביב, ישראל": null,
   "עמק הברכה 25, תל אביב, תל אביב, ישראל": null,
   "פרישמן 90, תל אביב-יפו, 6416505, ישראל, ישראל": null,
-  "קרליבך 4, תל אביב-יפו, 6713208, ישראל, ישראל": null
+  "קרליבך 4, תל אביב-יפו, 6713208, ישראל, ישראל": null,
+  "שמעון בן שטח 2, תל אביב-יפו, ישראל, ישראל": null,
+  "ציונה שמשי 5, קומה 3, תל אביב-יפו, 6653522, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-03T09:53:30.833296+02:00"
+ "last_google_run": "2026-12-04T10:03:55.232095+02:00"
 }
