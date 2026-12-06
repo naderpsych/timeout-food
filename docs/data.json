@@ -1673,8 +1673,8 @@
    "geo_precision": null,
    "is_sponsored": true,
    "google_miss": {
-    "tries": 1,
-    "last": "2026-12-03T09:51:45.039785+02:00"
+    "tries": 2,
+    "last": "2026-12-06T22:43:31.500123+02:00"
    }
   },
   {
@@ -1816,10 +1816,16 @@
    "lon": 34.7686424,
    "geo_precision": "area",
    "is_sponsored": true,
-   "google_miss": {
-    "tries": 1,
-    "last": "2026-12-03T09:51:59.208116+02:00"
-   }
+   "enrichment": {
+    "google_name": "CASA DI CANNOLI by Assaf Grushkovski",
+    "address": "מעון 5, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLezubQRersHnOqOvnXGqlsm_3HsWxPCOpEog-4jovVeJyeonLYvqdAE3zBllzWunSzcIBm8wX5OVoM5BOKywfX4uQgZpbj7xz5XzWRNS8nlV15yuOWS7Ng312CbfVk2S55DFtDtEo0hBWm0=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-06",
+    "checked": "2026-12-06",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%95%d7%a4%d7%92%d7%a0%d7%99%d7%95%d7%aa-%d7%97%d7%a0%d7%95%d7%9b%d7%94-2026/#מגזינו",
@@ -151846,13 +151852,13 @@
    "lon": null,
    "geo_precision": null,
    "enrichment": {
-    "address": "מעון 5, תל אביב-יפו, ישראל",
     "google_name": "CASA DI CANNOLI by Assaf Grushkovski",
-    "photo": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE2PyB5Ris63wk_GcFOTXgMBBr90MRDFogTNKBz7HkN7rJWIxGXHgltH15eTPt7K5x3XIXSr_W0vJ4yoWLteHy-s1PE2rt9fdUJnaO_JC046HdEbHR7-bnoSU4I5rGx_dXAJ4Fvgn-DJw=w800-h500-k-no",
+    "address": "מעון 5, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLezubQRersHnOqOvnXGqlsm_3HsWxPCOpEog-4jovVeJyeonLYvqdAE3zBllzWunSzcIBm8wX5OVoM5BOKywfX4uQgZpbj7xz5XzWRNS8nlV15yuOWS7Ng312CbfVk2S55DFtDtEo0hBWm0=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-08-21",
-    "v": 3,
-    "checked": "2026-11-09"
+    "date": "2026-12-06",
+    "checked": "2026-12-06",
+    "v": 3
    },
    "closed_permanently": false
   },
@@ -184552,5 +184558,5 @@
   "שמעון בן שטח 2, תל אביב-יפו, ישראל, ישראל": null,
   "ציונה שמשי 5, קומה 3, תל אביב-יפו, 6653522, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-04T10:03:55.232095+02:00"
+ "last_google_run": "2026-12-06T22:43:59.500110+02:00"
 }
