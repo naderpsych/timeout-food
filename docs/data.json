@@ -148671,10 +148671,10 @@
    "enrichment": {
     "google_name": "אובי",
     "address": "יבנה 31, תל אביב-יפו, 6579206, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjeHYLj45_xR9zp_E-kXYOJxZ9kxJgYu40CUpVwkMD6JocGTQJMF7Ty--QMoHc2kgHm6dhgV6_6jJsP8vP1_avRkvTQI4i1ns3qCEfhnAQSu4Q_TFx3PRSyHDHzicB-sK63Oiq8u_mOeQ=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqNMpoUANQJQoaMxIpxZgdDb5b-51qXtg6_sDOFePChCX63aOPdRpINxyryg7w_HjZ5bZvBv3ul2L5BFu-9zUf_aFEwYYy8tn40uEewyPc5kScvk7A9xiWU9lFoI45ur6X2p_kRGxx6Oc=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3,
     "hours": "ג' 18:00-24:00, ד' 18:00-24:00, ה' 18:00-02:00, ו' 18:00-24:00, ש' 18:00-24:00, א' 18:00-24:00, ב' 18:00-24:00, ג' 18:00-19:30, ד' 18:00-19:30",
     "schedule": [
@@ -149169,16 +149169,9 @@
    "enrichment": {
     "google_name": "קפה פרימו Caffe Primo",
     "address": "אליפלט 16, תל אביב-יפו, 6608016, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIx6RlTIbhRIXGGorPyBPmP6JBVjRUJrTlSxEwLWvOF8y5hq8PJ4Xt7yS_tYPVCvk7G3X-aESzzfw7krV9iYP8Kh4MZzzIRmRTKEJo5mCNoYY1BpSPxx28Hq2fJszBXhZwVRo_Zt2OgzCF=w800-h500-k-no",
-    "hours": "ב' 07:30-17:00, ג' 07:30-17:00, ד' 07:30-17:00, ה' 07:30-17:00, ו' 07:30-15:00, ש' סגור, א' 07:30-17:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqrRSatOb9mxqAlynIM6AqMuilJJVkYQJay35e_Oi3NSYC99MN17KNrGP3llv9zRixBWbqm1jaqYH5Z4N8rwyNnx7eO9A6713Ncc1nnbDMuDfp7VqeYIpbOxOJu2EpbVEIeWOW0ahbVuuE=w800-h500-k-no",
+    "hours": "ג' 07:30-17:00, ד' 07:30-17:00, ה' 07:30-17:00, ו' 07:30-15:00, ש' סגור, א' 07:30-17:00, ב' 07:30-17:00",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:30",
-      "to": "17:00"
-     },
      {
       "days": [
        2
@@ -149213,11 +149206,18 @@
       ],
       "from": "07:30",
       "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -149248,23 +149248,9 @@
    "enrichment": {
     "google_name": "פיצה החלון",
     "address": "נג'ארה 17, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOki5lMqB6Q_g8n1k1RAGIrlVG_QtWULmJy_otYfmQbd4hKDvUA1UDvrTx7KFo9iBhdGIQZkST2TJxjsvLEaez5QIm7u6gDgOjUIOXAt3aa40TZLYSvYPLqsZ4CGKGqc_F2vGyZ00JPds=w800-h500-k-no",
-    "hours": "א' 19:00-01:00, ב' 19:00-01:00, ג' 19:00-01:00, ד' 19:00-01:00, ה' 19:00-02:00, ו' 20:00-02:00, ש' 19:00-01:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWZUxed2mnAl5IAplo8gNI49OFKzsvOPriuIs7jiDucWMa6aZreNnBIFN1IuyhApSyH8-fNuy9L2R3LhgSofDRuQjiXWwQDiOXac2pNRzanParqzlloHLWC39fsc81ru-Cthvg_nPxqoc=w800-h500-k-no",
+    "hours": "ג' 19:00-01:00, ד' 19:00-01:00, ה' 19:00-02:00, ו' 20:00-02:00, ש' 19:00-01:00, א' 19:00-01:00, ב' 19:00-01:00",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "19:00",
-      "to": "01:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "19:00",
-      "to": "01:00"
-     },
      {
       "days": [
        2
@@ -149299,11 +149285,25 @@
       ],
       "from": "19:00",
       "to": "01:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "19:00",
+      "to": "01:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "19:00",
+      "to": "01:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -149358,10 +149358,10 @@
    "enrichment": {
     "google_name": "Lookout | SRF PARK TLV | לוקאאוט",
     "address": "איתן לבני 30, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLelyXG8pjFmME4vLswsmdngJR5134srDf2aGNhlXm6poAAtqKJaVIF5N9Z_f9iR42WqZIcS3RoZt1XBg-ok2_BcjoMAn3sEBcd3Vz2w6VIVGqurtpdJqkFS3bMwF6F-JuJCfQAwmLjarnw=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLczxn1KrbqDZYOjWvLgkjw_MLsbZ5yuXwKgQTQKrKbQKherdumYiiuafGhnK11KnSpiA2Wlu5lNkD7Hr76ALzM_aP-Asb-p-Ym5BFkLURfEzPY9sTSFA-9KLHPSjHS5j5kNB3xry7zxLp4=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3,
     "hours": "ג' 16:00-24:00, ד' 16:00-24:00, ה' 16:00-24:00, ו' סגור, ש' 16:00-24:00, א' סגור, ב' סגור",
     "schedule": [
@@ -149732,10 +149732,10 @@
    "enrichment": {
     "google_name": "סטאי תל אביב",
     "address": "דוד רזיאל 22, תל אביב-יפו, 6802919, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYxunH-Ih6QQDbf-iXZmaA9J6ozb7a968O2avM_hHPIGDZgI5c7aceoBrH8KojKala-lDke2s8h2UcalpN6l2EBqKmaKmTCMvnw_Ba8CEk3slu5WRZniyHAMJAZUcuuLS0DNWI2w=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS7otA-xhUPF_nDOcaD6N9pmKX6GdMpG9-1QDNrKS0EqXJCJeoqPgQTVu2TAoaOjo0eItb_wiRm12uX2G46-Wdt_gjETpcXNpOGYeY1rHqPGd3dru694WRe5EdoDTUbpN1d1Wvsw=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -150895,7 +150895,7 @@
     "source": "גוגל",
     "date": "2026-08-18",
     "v": 3,
-    "checked": "2026-11-08"
+    "checked": "2026-12-08"
    },
    "closed_permanently": true
   },
@@ -150925,10 +150925,10 @@
    "enrichment": {
     "google_name": "קפה מרסנד",
     "address": "בן יהודה 71a, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBDaCVYTBUCVHSy656Qmqs2HDf3UQOiWYR51seIuC2ZDIK8HiRrUbr5tEDyiuGzld__3Zk_vf4N3xLP_8afOTm3D4oao5DUemoBg0ZPlqdKae-gfYm8IvkObaAXew9DrfhaMyjtA=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZnE_J_ezEvbHj-7Wo4EHbw9LqwT_9F-0Z3GXXE4S9klc9OOXwl5f8nVQ7WhFgcYlgnhgsP0DGawHy7S_sli-y6y4nJ2_MENh_UjCFLTemi8uQNoaO5IQT-2S8cPKCd6Y6Gx1Kjw=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": true
@@ -150959,10 +150959,10 @@
    "enrichment": {
     "google_name": "Cafe Orby",
     "address": "מעון 5, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3wIjMvtXXyOUr9H8LnQSeZcrYITg8L1HgQeMTUmGGidesBeLisXFE0XuKzoU_ZYChglA72ObEgkwQ2aL3x_9frB6e-JYl_w4Ru1MvNyi2qVCfIKER3E2KZOm_bDFruEz4Z_95RA=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAe8OGFEH6YpehOOIrxkPETPhdXES9veyLG0dsrehGPCIr-LPjjEfTkgvH1wrrQ91_NSrY0Y2X24BPu9c5id2RNy60uierXjSRaMhWRDunWWlEXfJL-v1VC0iOxKvnboLg66w0-Q=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -151304,16 +151304,9 @@
    "enrichment": {
     "google_name": "צ'נה תל אביב",
     "address": "הרצל 10, תל אביב-יפו, 6688318, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLczqmyRHk59zaZKn7WlQ16E6kEJHGYQd0m2nxEKg4-IcA5ko8xCCW8Cy2k2IEVWQFZ_J2HNYptj8_5vgAES5weKR5kH26-7nVMsrlONiAxDnGl6W7ykKJv17v_Uh2E_3Qf3u9R5=w800-h500-k-no",
-    "hours": "ב' 19:00-23:30, ג' 19:00-23:30, ד' 19:00-23:30, ה' 19:00-23:30, ו' 12:00-16:00, 19:00-23:30, ש' 12:00-16:00, 19:00-23:30, א' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMjyPvEtEQtMLgbk9U36gLzaeUze4J45UP3Z0SHHTmUYu1k1LTmbGnUdb0KX1mCV8xYGhcpIqpRIb9ULSsRLEDDvmNxurPJOQHkPgK6FA-Cpjll3P66AhRIag6D0O_QgH3xHdt=w800-h500-k-no",
+    "hours": "ג' 19:00-23:30, ד' 19:00-23:30, ה' 19:00-23:30, ו' 12:00-16:00, 19:00-23:30, ש' 12:00-16:00, 19:00-23:30, א' סגור, ב' 19:00-23:30",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "19:00",
-      "to": "23:30"
-     },
      {
       "days": [
        2
@@ -151362,11 +151355,18 @@
       ],
       "from": "19:00",
       "to": "23:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "19:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -151397,10 +151397,10 @@
    "enrichment": {
     "google_name": "מנסורה - Mansura",
     "address": "דרך שלמה 13, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGtKlQIxxrsczP93WFY3jjvYDByohwoD-CSrE3vFzDFiOj_jOEI_YNyKaRlnVN7_KKucCRXrJt39DEMIA5WSb5mD8pWFMr6mOn3GIeh807ly8KW-sFSb8yoq7Cs1hC1nBexIJa=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZxUbEa7VpCIleGrlvfM5iaMUegByJ4eLRztJIf8Y_cCkbPv56qntqz1YhetV9Wp80oAL1ksmA_oH8OocDnEgasPX5N-mGjHNMfNc6JAc6H0MGxwyFxGcjrlSsLFb7zE_b9J44=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": true
@@ -152717,16 +152717,9 @@
    "enrichment": {
     "google_name": "אבו נאסר חינאוי",
     "address": "קדרון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlIWLmFAjDpyGXelSejyv4-LqvXOmfNzL9MdLuUDrKY6_GJA1Nz108FoKTT4VBxtn4LQqXgzf3aHDDcPOBqpHb4PJ1FoE1240e9ZFMc8Wj7oXLKB-pRkNyteq_OqZm_-GWIYOgYQ=w800-h500-k-no",
-    "hours": "ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1rPYjGExpQotBHGQr_NNW75vYVYMyl92AcgVafD_AwuqQFJeQqAAk3ze1VF75ndpB-C5rrOv29qFddk0v4bSRLG-KYqgH-4bSivxpGNz1UdWx176IioZxKE7lPrmsgs9SvLQFXw=w800-h500-k-no",
+    "hours": "ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        2
@@ -152768,11 +152761,18 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -153058,10 +153058,10 @@
    "enrichment": {
     "google_name": "Gaijin izakaya",
     "address": "לילינבלום 29, תל אביב-יפו, 6513308, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeK_IFV4BTPKEu-sOdY1ZSynAL1iIFiaGsOEz8aL988YpcJYWld0D08uXw4qo377GbBbeW3sw3eNlKJwJAmNxdaBNJPpy3TAVDD6_tbQDtSKkvxB8udnz3EJAwVqE1F-rI4KxuieZPhqylE=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0FWp4y-fIH3bTBSPBqhK_N8Rsu-d25EsXzA-2DWjX_BYZ_sU86Si9LYn32UvKZCEEkvqYHHrIOqcjAB4yZ1L0hjzWzTPGtvjFgrogQUJ-mai92XsWMRlO3hXbD8CyV4V0z4pISpOmNo34=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -153119,9 +153119,13 @@
    "lon": null,
    "geo_precision": null,
    "enrichment": {
-    "address": "לילינבלום 28, תל אביב-יפו, ישראל",
     "google_name": "קפה אסיף Cafe ASIF",
-    "photo": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkh7cD5qjfQoRwneQcloHbQXAtMD8odoNofyfCZt5HDFxLlDOSBc2DLAtQ2eBRphrHA216iSD6D4emEq3tWSqy5uwKzjNLgGpWksKGs7gyeUdOq9rKtYnUgaHqrI-FFKhZNx7D-=w800-h500-k-no",
+    "address": "לילינבלום 28, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLciILcT7FhiW2HqI4LnYGqNku_nWQux2mij3kIzCMtOjbayCCi_9s3ysKkwleigilV98vbDT4_4PKvg1ttCpicF_zAoW_oKhcCMU3UgHOhmgp2hmTbbqTJ_z5_CJhGONoc8mYq_=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
+    "v": 3,
     "hours": "ג' 08:00-16:00, ד' 08:00-16:00, ה' 08:00-16:00, ו' 08:00-15:00, ש' סגור, א' 08:00-16:00, ב' 08:00-16:00",
     "schedule": [
      {
@@ -153166,13 +153170,9 @@
       "from": "08:00",
       "to": "16:00"
      }
-    ],
-    "source": "גוגל",
-    "date": "2026-08-18",
-    "v": 3,
-    "checked": "2026-11-08"
+    ]
    },
-   "closed_permanently": false
+   "closed_permanently": true
   },
   {
    "id": "https://timeout.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%94%d7%90%d7%95%d7%9b%d7%9c-90/#WABI @ טוני ואסתר",
@@ -155253,16 +155253,9 @@
    "enrichment": {
     "google_name": "קפה פרימו Caffe Primo",
     "address": "אליפלט 16, תל אביב-יפו, 6608016, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIx6RlTIbhRIXGGorPyBPmP6JBVjRUJrTlSxEwLWvOF8y5hq8PJ4Xt7yS_tYPVCvk7G3X-aESzzfw7krV9iYP8Kh4MZzzIRmRTKEJo5mCNoYY1BpSPxx28Hq2fJszBXhZwVRo_Zt2OgzCF=w800-h500-k-no",
-    "hours": "ב' 07:30-17:00, ג' 07:30-17:00, ד' 07:30-17:00, ה' 07:30-17:00, ו' 07:30-15:00, ש' סגור, א' 07:30-17:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqrRSatOb9mxqAlynIM6AqMuilJJVkYQJay35e_Oi3NSYC99MN17KNrGP3llv9zRixBWbqm1jaqYH5Z4N8rwyNnx7eO9A6713Ncc1nnbDMuDfp7VqeYIpbOxOJu2EpbVEIeWOW0ahbVuuE=w800-h500-k-no",
+    "hours": "ג' 07:30-17:00, ד' 07:30-17:00, ה' 07:30-17:00, ו' 07:30-15:00, ש' סגור, א' 07:30-17:00, ב' 07:30-17:00",
     "schedule": [
-     {
-      "days": [
-       1
-      ],
-      "from": "07:30",
-      "to": "17:00"
-     },
      {
       "days": [
        2
@@ -155297,11 +155290,18 @@
       ],
       "from": "07:30",
       "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -160864,9 +160864,13 @@
    "lon": null,
    "geo_precision": null,
    "enrichment": {
-    "address": "לילינבלום 28, תל אביב-יפו, ישראל",
     "google_name": "קפה אסיף Cafe ASIF",
-    "photo": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkh7cD5qjfQoRwneQcloHbQXAtMD8odoNofyfCZt5HDFxLlDOSBc2DLAtQ2eBRphrHA216iSD6D4emEq3tWSqy5uwKzjNLgGpWksKGs7gyeUdOq9rKtYnUgaHqrI-FFKhZNx7D-=w800-h500-k-no",
+    "address": "לילינבלום 28, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLciILcT7FhiW2HqI4LnYGqNku_nWQux2mij3kIzCMtOjbayCCi_9s3ysKkwleigilV98vbDT4_4PKvg1ttCpicF_zAoW_oKhcCMU3UgHOhmgp2hmTbbqTJ_z5_CJhGONoc8mYq_=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
+    "v": 3,
     "hours": "ג' 08:00-16:00, ד' 08:00-16:00, ה' 08:00-16:00, ו' 08:00-15:00, ש' סגור, א' 08:00-16:00, ב' 08:00-16:00",
     "schedule": [
      {
@@ -160911,13 +160915,9 @@
       "from": "08:00",
       "to": "16:00"
      }
-    ],
-    "source": "גוגל",
-    "date": "2026-08-18",
-    "v": 3,
-    "checked": "2026-11-08"
+    ]
    },
-   "closed_permanently": false
+   "closed_permanently": true
   },
   {
    "id": "https://timeout.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%94%d7%90%d7%95%d7%9b%d7%9c-88/#שוק הנמל",
@@ -172348,10 +172348,10 @@
    "enrichment": {
     "google_name": "Lookout | SRF PARK TLV | לוקאאוט",
     "address": "איתן לבני 30, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLelyXG8pjFmME4vLswsmdngJR5134srDf2aGNhlXm6poAAtqKJaVIF5N9Z_f9iR42WqZIcS3RoZt1XBg-ok2_BcjoMAn3sEBcd3Vz2w6VIVGqurtpdJqkFS3bMwF6F-JuJCfQAwmLjarnw=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLczxn1KrbqDZYOjWvLgkjw_MLsbZ5yuXwKgQTQKrKbQKherdumYiiuafGhnK11KnSpiA2Wlu5lNkD7Hr76ALzM_aP-Asb-p-Ym5BFkLURfEzPY9sTSFA-9KLHPSjHS5j5kNB3xry7zxLp4=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3,
     "hours": "ג' 16:00-24:00, ד' 16:00-24:00, ה' 16:00-24:00, ו' סגור, ש' 16:00-24:00, א' סגור, ב' סגור",
     "schedule": [
@@ -173492,10 +173492,10 @@
    "enrichment": {
     "google_name": "סטאי תל אביב",
     "address": "דוד רזיאל 22, תל אביב-יפו, 6802919, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYxunH-Ih6QQDbf-iXZmaA9J6ozb7a968O2avM_hHPIGDZgI5c7aceoBrH8KojKala-lDke2s8h2UcalpN6l2EBqKmaKmTCMvnw_Ba8CEk3slu5WRZniyHAMJAZUcuuLS0DNWI2w=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS7otA-xhUPF_nDOcaD6N9pmKX6GdMpG9-1QDNrKS0EqXJCJeoqPgQTVu2TAoaOjo0eItb_wiRm12uX2G46-Wdt_gjETpcXNpOGYeY1rHqPGd3dru694WRe5EdoDTUbpN1d1Wvsw=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -173639,10 +173639,10 @@
    "enrichment": {
     "google_name": "Lookout | SRF PARK TLV | לוקאאוט",
     "address": "איתן לבני 30, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLelyXG8pjFmME4vLswsmdngJR5134srDf2aGNhlXm6poAAtqKJaVIF5N9Z_f9iR42WqZIcS3RoZt1XBg-ok2_BcjoMAn3sEBcd3Vz2w6VIVGqurtpdJqkFS3bMwF6F-JuJCfQAwmLjarnw=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLczxn1KrbqDZYOjWvLgkjw_MLsbZ5yuXwKgQTQKrKbQKherdumYiiuafGhnK11KnSpiA2Wlu5lNkD7Hr76ALzM_aP-Asb-p-Ym5BFkLURfEzPY9sTSFA-9KLHPSjHS5j5kNB3xry7zxLp4=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3,
     "hours": "ג' 16:00-24:00, ד' 16:00-24:00, ה' 16:00-24:00, ו' סגור, ש' 16:00-24:00, א' סגור, ב' סגור",
     "schedule": [
@@ -173784,23 +173784,9 @@
    "enrichment": {
     "google_name": "קפה בוקה | אחד העם",
     "address": "אחד העם 91, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQMcc3S9xXvk7WmDam9evSwhLxCHad5k3LfDt10F2OGUrMZwatuHkGuf-E3QxFmpJYYU4_F8kRbU-Y7yQMfY3zuZtjyOjYrsLNvH3bq1S9lHSeIB8UhH9_wT3H0Rr9ufpvfwZpa0vM-xXu=w800-h500-k-no",
-    "hours": "א' 07:00-21:30, ב' 07:00-21:30, ג' 07:00-21:30, ד' 07:00-21:30, ה' 07:00-21:30, ו' 07:00-16:00, ש' 08:00-17:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKeXpWmHXIyRx0adqlMtW8jrQF_2phQVF7jS2JOwJspSaz78O9VRI99l6dm9S434x9tBaFN5r0jh6StuNir5KXilMKJaPORwlLle8ROgJmG2OwtE2y88ahP5_-sBga2u1xgJeMNTFt8bF2=w800-h500-k-no",
+    "hours": "ג' 07:00-21:30, ד' 07:00-21:30, ה' 07:00-21:30, ו' 07:00-16:00, ש' 08:00-17:30, א' 07:00-21:30, ב' 07:00-21:30",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "07:00",
-      "to": "21:30"
-     },
      {
       "days": [
        2
@@ -173835,11 +173821,25 @@
       ],
       "from": "08:00",
       "to": "17:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:00",
+      "to": "21:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:00",
+      "to": "21:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -173958,7 +173958,11 @@
    "enrichment": {
     "google_name": "דה סטריטס",
     "address": "המלך ג'ורג' 70, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLegDN1SkFq_ZvgUVrEEAwWaZj15lmvn8bfiryByuAyzvjPswZh8dcIqQaGanb1zToIMzKD8Xjr1XWl7d_l_EX5YlSNOcMp-L_H1NqciwomSyJMg2mFfwU3zkESfCmBuQIU6oZcb=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLetQebVEVCMHGnpI_AH6SW5y981hXY7VF8UpeWdPIHZ-sxcMNvnXF_NP7Q-_ph5VIocNeOJ3p25nP_JPmZ5-gFYhHBGiQ9peUWxhYPFNY7ZCGh2YnLocluTfikEAC0HRTpXEB-C=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
+    "v": 3,
     "hours": "א' 07:00-23:00, ב' 07:00-23:00, ג' 07:00-23:00, ד' 07:00-23:00, ה' 07:00-23:00, ו' 07:00-23:00, ש' 07:00-23:00",
     "schedule": [
      {
@@ -174010,13 +174014,9 @@
       "from": "07:00",
       "to": "23:00"
      }
-    ],
-    "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
-    "v": 3
+    ]
    },
-   "closed_permanently": false
+   "closed_permanently": true
   },
   {
    "id": "https://timeout.co.il/קפה-לפטופ-מרכז-תל-אביב/#קפה לב",
@@ -180126,10 +180126,10 @@
    "enrichment": {
     "google_name": "Cafe Orby",
     "address": "מעון 5, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3wIjMvtXXyOUr9H8LnQSeZcrYITg8L1HgQeMTUmGGidesBeLisXFE0XuKzoU_ZYChglA72ObEgkwQ2aL3x_9frB6e-JYl_w4Ru1MvNyi2qVCfIKER3E2KZOm_bDFruEz4Z_95RA=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAe8OGFEH6YpehOOIrxkPETPhdXES9veyLG0dsrehGPCIr-LPjjEfTkgvH1wrrQ91_NSrY0Y2X24BPu9c5id2RNy60uierXjSRaMhWRDunWWlEXfJL-v1VC0iOxKvnboLg66w0-Q=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-08",
-    "checked": "2026-11-08",
+    "date": "2026-12-08",
+    "checked": "2026-12-08",
     "v": 3
    },
    "closed_permanently": false
@@ -187288,5 +187288,5 @@
   "לילינבלום 9, תל אביב-יפו, 6515147, ישראל, ישראל": null,
   "כיכר אתרים, הירקון 169, תל אביב-יפו, 6345325, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-08T04:49:47.980532+02:00"
+ "last_google_run": "2026-12-08T20:48:39.349806+02:00"
 }
