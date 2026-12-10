@@ -1,6 +1,49 @@
 {
  "cards": [
   {
+   "id": "https://timeout.co.il/%d7%91%d7%99%d7%90%d7%9c%d7%99-%d7%98%d7%95%d7%a8/#פופ־אפ ביאלי",
+   "name": "פופ־אפ ביאלי",
+   "type": "מאפייה",
+   "what_to_eat": "מאפה",
+   "owner": null,
+   "hours": "פופ־אפ ביאלי, 16-30.12, חגי והלחם (ויטל 25, תל אביב), ב'-ה' 8:00-18:00, ו' 8:00-14:00",
+   "schedule": [
+    {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": "08:00",
+     "to": "18:00"
+    },
+    {
+     "days": [
+      5
+     ],
+     "from": "08:00",
+     "to": "14:00"
+    }
+   ],
+   "city": "תל אביב",
+   "location": "ויטל 25, תל אביב, בן יהודה",
+   "region": "tlv",
+   "is_new": true,
+   "closing_soon": false,
+   "is_popup": false,
+   "opening_info": null,
+   "article_title": "מסורת אפייה יהודית שכמעט נעלמה מפולין קיבלה חיים חדשים בתל אביב",
+   "article_url": "https://timeout.co.il/%d7%91%d7%99%d7%90%d7%9c%d7%99-%d7%98%d7%95%d7%a8/",
+   "article_image": "https://medias.timeout.co.il/www/uploads/2026/12/1796897743_1380794_1394-1140x641.jpg",
+   "published": "2026-12-10T12:19:44+02:00",
+   "details_url": null,
+   "lat": null,
+   "lon": null,
+   "geo_precision": null,
+   "is_sponsored": true
+  },
+  {
    "id": "https://timeout.co.il/ppost/%d7%91%d7%99%d7%9f-%d7%91%d7%99%d7%99%d7%a0%d7%94-%d7%9c%d7%a7%d7%95%d7%98%d7%94/#ראשון עד שישי",
    "name": "ראשון עד שישי",
    "type": "פיצרייה",
@@ -182681,6 +182724,7 @@
   "https://timeout.co.il/בורקס-הנשיא-תל-אביב/",
   "https://timeout.co.il/בורקס-שקשוקה/",
   "https://timeout.co.il/בושוויק-מרלוזה-סגירה/",
+  "https://timeout.co.il/ביאלי-טור/",
   "https://timeout.co.il/ביג-גלילות-מסעדות/",
   "https://timeout.co.il/בייגלה-ניו-יורק/",
   "https://timeout.co.il/ביינה-ריאיון/",
@@ -183181,7 +183225,7 @@
   "https://timeout.co.il/תריסר-שנתיים-טור/",
   "https://timeout.co.il/תשעה-באב-2025-מסעדות/"
  ],
- "last_run": "2026-12-09T19:07:01.529007+02:00",
+ "last_run": "2026-12-10T20:39:43.209595+02:00",
  "geocache": {
   "רוטשילד, תל אביב, ישראל": [
    32.0622106,
@@ -188515,7 +188559,8 @@
    35.029486
   ],
   "שינקין 20, תל אביב-יפו, ישראל, ישראל": null,
-  "בזל 44, תל אביב-יפו, ישראל, ישראל": null
+  "בזל 44, תל אביב-יפו, ישראל, ישראל": null,
+  "ויטל 25, תל אביב, בן יהודה, תל אביב, ישראל": null
  },
  "last_google_run": "2026-12-10T05:52:17.721367+02:00"
 }
