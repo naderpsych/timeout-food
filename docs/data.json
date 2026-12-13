@@ -6075,55 +6075,62 @@
    "enrichment": {
     "google_name": "Love Story",
     "address": "פלורנטין 10, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1iw-AXb1d1JJwjGdfNeRMbGzK32rfIXsm1R5jgeHbCmETvbms-ahIjR1CEXg_wJI1bblZYKIeldP_huKoopKmf8smNFM0v_EVEeIaGlUUO73bT2vlQpGgykgahUF_DBE36o6Waca0mxrW=w800-h500-k-no",
-    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' סגור, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUwX-5zGevsKcvcGxvBH2sTjZ5FIcVmwmoxE-1DdraIg14a54xmpE5erU__zWO6WMVoE00PXKr7MjPtg1IjOmLFXRyKICjJm06dGD3HZVwioIHy_k8a77XixdbOSQIWK3bXp-Tg4U2dXKR=w800-h500-k-no",
+    "hours": "א' 16:00-24:00, ב' 12:00-24:00, ג' 12:00-24:00, ד' 12:00-24:00, ה' 12:00-24:00, ו' 12:00-24:00, ש' 12:00-24:00",
     "schedule": [
      {
       "days": [
-       5
+       0
       ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "12:00",
-      "to": "23:00"
+      "from": "16:00",
+      "to": "24:00"
      },
      {
       "days": [
        1
       ],
       "from": "12:00",
-      "to": "23:00"
+      "to": "24:00"
      },
      {
       "days": [
        2
       ],
       "from": "12:00",
-      "to": "23:00"
+      "to": "24:00"
      },
      {
       "days": [
        3
       ],
       "from": "12:00",
-      "to": "23:00"
+      "to": "24:00"
      },
      {
       "days": [
        4
       ],
       "from": "12:00",
-      "to": "23:00"
+      "to": "24:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -6155,30 +6162,9 @@
    "enrichment": {
     "google_name": "שילה",
     "address": "מונטיפיורי 9, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3GXJBzFSpd5QmnK_BqLWA3klpIF46fmY967rVoEjygm8Ad_X24qcGpH3yHxDLGMoJ2zvPtsyg9uXTg5430ChF-tS1STrY1VkMsz_zTspohZjF8MgF3Xdc_g_kvdzcZT6MQmGI=w800-h500-k-no",
-    "hours": "ו' 12:00-16:00, 17:30-23:00, ש' 12:00-23:00, א' 18:00-23:00, ב' 12:30-16:00, 18:00-23:00, ג' 12:30-16:00, 18:00-23:00, ד' 12:30-16:00, 18:00-23:00, ה' 12:30-16:00, 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGqQqL06kemSVyzIE-XHGLn6LCGWonlAyHDwooWQT6cbq7FTdBMqL1K4m6Fd-l7dAMSh8GOx6_8fF2iNtd_NNQUFx3WdpWI_G0VuCbNYwIzVLBpHa7vk1z2xJLCKm6g4JQ8LQ5=w800-h500-k-no",
+    "hours": "א' 18:00-23:00, ב' 12:30-16:00, 18:00-23:00, ג' 12:30-16:00, 18:00-23:00, ד' 12:30-16:00, 18:00-23:00, ה' 12:30-16:00, 18:00-23:00, ו' 12:00-16:00, 17:30-23:00, ש' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       5
-      ],
-      "from": "12:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "17:30",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        0
@@ -6241,11 +6227,32 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "17:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -6280,17 +6287,11 @@
      "מנזר אנטוניוס הקדוש (מרוני)"
     ],
     "name_echo": true,
+    "google_name": "Minzar",
     "address": "Allenby 60, גדרה 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqiVwUKR253PWawdmO0vRquURmEDj0SsFSXqg31AKDaP_SRznSoSk8pnhzGOJN96ufyGITFl4Mk8d7Y-r_8b6d2eF1Q3FKfj1xKYakmnRu1OaJZDTcasJtyEE6Pyl-w0jev2I=w800-h500-k-no",
-    "hours": "ש' 08:00-04:00, א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ו' סגור, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLek3TpkmfNa8MGvfDvykQzVRuXjKMnyHPTLwKUGrwpR1UmQx6fD5dWj-2N7Q1_1iRp0Yf6zxh4LeKMdxyk9PbJijADGVLgsfCoXMDjRq_vbw5wEwS-aLvN6vCWbWmrh2gONyUu1=w800-h500-k-no",
+    "hours": "א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ש' 08:00-04:00, א' 12:00-17:00, ב' 12:00-17:00",
     "schedule": [
-     {
-      "days": [
-       6
-      ],
-      "from": "08:00",
-      "to": "04:00"
-     },
      {
       "days": [
        0
@@ -6318,11 +6319,32 @@
       ],
       "from": "08:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "04:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -6460,10 +6482,10 @@
    "enrichment": {
     "google_name": "Soho House",
     "address": "יפת 27, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKL48J7YoeeWbJqfCMPOYEmENWa2MVJNGLXVirE6gfMArczXFka2Fegoh1aGkjGuRz1Ncpo_m3zq2NyeakVBhA2Ik2i4ou9NJARdZzX-YYvvboiqSyzoGE4A2c2bVIa_p7Yap2=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2TJFB6EchApWPdzVHhkHqwSHEDDdjfDMH9-zFHsjDE_SIYSkaFkurGUgt9VnXApPJSRD2nJd2vCSdMBZaqh0mttvI8qVPtC5yPWNzZ6fsN7Na6rbfOoqiNPCQv_EBYR3emCyM=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -6555,7 +6577,7 @@
     ],
     "source": "גוגל",
     "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -125962,17 +125984,11 @@
      "מנזר אנטוניוס הקדוש (מרוני)"
     ],
     "name_echo": true,
+    "google_name": "Minzar",
     "address": "Allenby 60, גדרה 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqiVwUKR253PWawdmO0vRquURmEDj0SsFSXqg31AKDaP_SRznSoSk8pnhzGOJN96ufyGITFl4Mk8d7Y-r_8b6d2eF1Q3FKfj1xKYakmnRu1OaJZDTcasJtyEE6Pyl-w0jev2I=w800-h500-k-no",
-    "hours": "ש' 08:00-04:00, א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ו' סגור, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLek3TpkmfNa8MGvfDvykQzVRuXjKMnyHPTLwKUGrwpR1UmQx6fD5dWj-2N7Q1_1iRp0Yf6zxh4LeKMdxyk9PbJijADGVLgsfCoXMDjRq_vbw5wEwS-aLvN6vCWbWmrh2gONyUu1=w800-h500-k-no",
+    "hours": "א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ש' 08:00-04:00, א' 12:00-17:00, ב' 12:00-17:00",
     "schedule": [
-     {
-      "days": [
-       6
-      ],
-      "from": "08:00",
-      "to": "04:00"
-     },
      {
       "days": [
        0
@@ -126000,11 +126016,32 @@
       ],
       "from": "08:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "04:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -142414,17 +142451,11 @@
      "מנזר אנטוניוס הקדוש (מרוני)"
     ],
     "name_echo": true,
+    "google_name": "Minzar",
     "address": "Allenby 60, גדרה 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqiVwUKR253PWawdmO0vRquURmEDj0SsFSXqg31AKDaP_SRznSoSk8pnhzGOJN96ufyGITFl4Mk8d7Y-r_8b6d2eF1Q3FKfj1xKYakmnRu1OaJZDTcasJtyEE6Pyl-w0jev2I=w800-h500-k-no",
-    "hours": "ש' 08:00-04:00, א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ו' סגור, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLek3TpkmfNa8MGvfDvykQzVRuXjKMnyHPTLwKUGrwpR1UmQx6fD5dWj-2N7Q1_1iRp0Yf6zxh4LeKMdxyk9PbJijADGVLgsfCoXMDjRq_vbw5wEwS-aLvN6vCWbWmrh2gONyUu1=w800-h500-k-no",
+    "hours": "א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ש' 08:00-04:00, א' 12:00-17:00, ב' 12:00-17:00",
     "schedule": [
-     {
-      "days": [
-       6
-      ],
-      "from": "08:00",
-      "to": "04:00"
-     },
      {
       "days": [
        0
@@ -142452,11 +142483,32 @@
       ],
       "from": "08:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "04:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -146480,17 +146532,11 @@
      "מנזר אנטוניוס הקדוש (מרוני)"
     ],
     "name_echo": true,
+    "google_name": "Minzar",
     "address": "Allenby 60, גדרה 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqiVwUKR253PWawdmO0vRquURmEDj0SsFSXqg31AKDaP_SRznSoSk8pnhzGOJN96ufyGITFl4Mk8d7Y-r_8b6d2eF1Q3FKfj1xKYakmnRu1OaJZDTcasJtyEE6Pyl-w0jev2I=w800-h500-k-no",
-    "hours": "ש' 08:00-04:00, א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ו' סגור, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLek3TpkmfNa8MGvfDvykQzVRuXjKMnyHPTLwKUGrwpR1UmQx6fD5dWj-2N7Q1_1iRp0Yf6zxh4LeKMdxyk9PbJijADGVLgsfCoXMDjRq_vbw5wEwS-aLvN6vCWbWmrh2gONyUu1=w800-h500-k-no",
+    "hours": "א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ש' 08:00-04:00, א' 12:00-17:00, ב' 12:00-17:00",
     "schedule": [
-     {
-      "days": [
-       6
-      ],
-      "from": "08:00",
-      "to": "04:00"
-     },
      {
       "days": [
        0
@@ -146518,11 +146564,32 @@
       ],
       "from": "08:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "04:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -151232,30 +151299,9 @@
    "enrichment": {
     "google_name": "שילה",
     "address": "מונטיפיורי 9, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3GXJBzFSpd5QmnK_BqLWA3klpIF46fmY967rVoEjygm8Ad_X24qcGpH3yHxDLGMoJ2zvPtsyg9uXTg5430ChF-tS1STrY1VkMsz_zTspohZjF8MgF3Xdc_g_kvdzcZT6MQmGI=w800-h500-k-no",
-    "hours": "ו' 12:00-16:00, 17:30-23:00, ש' 12:00-23:00, א' 18:00-23:00, ב' 12:30-16:00, 18:00-23:00, ג' 12:30-16:00, 18:00-23:00, ד' 12:30-16:00, 18:00-23:00, ה' 12:30-16:00, 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGqQqL06kemSVyzIE-XHGLn6LCGWonlAyHDwooWQT6cbq7FTdBMqL1K4m6Fd-l7dAMSh8GOx6_8fF2iNtd_NNQUFx3WdpWI_G0VuCbNYwIzVLBpHa7vk1z2xJLCKm6g4JQ8LQ5=w800-h500-k-no",
+    "hours": "א' 18:00-23:00, ב' 12:30-16:00, 18:00-23:00, ג' 12:30-16:00, 18:00-23:00, ד' 12:30-16:00, 18:00-23:00, ה' 12:30-16:00, 18:00-23:00, ו' 12:00-16:00, 17:30-23:00, ש' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       5
-      ],
-      "from": "12:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "17:30",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        0
@@ -151318,11 +151364,32 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "17:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -160370,30 +160437,9 @@
    "enrichment": {
     "google_name": "שילה",
     "address": "מונטיפיורי 9, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3GXJBzFSpd5QmnK_BqLWA3klpIF46fmY967rVoEjygm8Ad_X24qcGpH3yHxDLGMoJ2zvPtsyg9uXTg5430ChF-tS1STrY1VkMsz_zTspohZjF8MgF3Xdc_g_kvdzcZT6MQmGI=w800-h500-k-no",
-    "hours": "ו' 12:00-16:00, 17:30-23:00, ש' 12:00-23:00, א' 18:00-23:00, ב' 12:30-16:00, 18:00-23:00, ג' 12:30-16:00, 18:00-23:00, ד' 12:30-16:00, 18:00-23:00, ה' 12:30-16:00, 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGqQqL06kemSVyzIE-XHGLn6LCGWonlAyHDwooWQT6cbq7FTdBMqL1K4m6Fd-l7dAMSh8GOx6_8fF2iNtd_NNQUFx3WdpWI_G0VuCbNYwIzVLBpHa7vk1z2xJLCKm6g4JQ8LQ5=w800-h500-k-no",
+    "hours": "א' 18:00-23:00, ב' 12:30-16:00, 18:00-23:00, ג' 12:30-16:00, 18:00-23:00, ד' 12:30-16:00, 18:00-23:00, ה' 12:30-16:00, 18:00-23:00, ו' 12:00-16:00, 17:30-23:00, ש' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       5
-      ],
-      "from": "12:00",
-      "to": "16:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "17:30",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        0
@@ -160456,11 +160502,32 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "17:30",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -164650,17 +164717,11 @@
      "מנזר אנטוניוס הקדוש (מרוני)"
     ],
     "name_echo": true,
+    "google_name": "Minzar",
     "address": "Allenby 60, גדרה 28, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqiVwUKR253PWawdmO0vRquURmEDj0SsFSXqg31AKDaP_SRznSoSk8pnhzGOJN96ufyGITFl4Mk8d7Y-r_8b6d2eF1Q3FKfj1xKYakmnRu1OaJZDTcasJtyEE6Pyl-w0jev2I=w800-h500-k-no",
-    "hours": "ש' 08:00-04:00, א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ו' סגור, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLek3TpkmfNa8MGvfDvykQzVRuXjKMnyHPTLwKUGrwpR1UmQx6fD5dWj-2N7Q1_1iRp0Yf6zxh4LeKMdxyk9PbJijADGVLgsfCoXMDjRq_vbw5wEwS-aLvN6vCWbWmrh2gONyUu1=w800-h500-k-no",
+    "hours": "א' 08:00-04:00, ב' 08:00-04:00, ג' 08:00-04:00, ד' 08:00-24:00, ש' 08:00-04:00, א' 12:00-17:00, ב' 12:00-17:00",
     "schedule": [
-     {
-      "days": [
-       6
-      ],
-      "from": "08:00",
-      "to": "04:00"
-     },
      {
       "days": [
        0
@@ -164688,11 +164749,32 @@
       ],
       "from": "08:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "04:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "17:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-13",
-    "checked": "2026-11-13",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
     "v": 3
    },
    "closed_permanently": false
@@ -188597,5 +188679,5 @@
    34.882833
   ]
  },
- "last_google_run": "2026-12-12T11:46:38.894686+02:00"
+ "last_google_run": "2026-12-13T06:41:55.177150+02:00"
 }
