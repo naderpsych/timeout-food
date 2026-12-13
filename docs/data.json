@@ -5462,10 +5462,54 @@
    "lon": 34.772385,
    "geo_precision": "address",
    "is_sponsored": false,
-   "google_miss": {
-    "tries": 2,
-    "last": "2026-11-29T09:41:55.343826+02:00"
-   }
+   "enrichment": {
+    "google_name": "Gai Tod",
+    "address": "נחלת בנימין 84, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnJo3qPrsQVka4RduDacpR1lq5PUV1_AjthVAtzx2H756N6vJ3z2wOgebfuppm7ytACvT1h6yYqKQY8SfH1qf47xzYR0XYXLHWGBMqi1mf_2-Az_yJIMKbh7ziE4q0NSNzX5bARYPlEM0V=w800-h500-k-no",
+    "hours": "א' סגור, ב' 17:00-22:30, ג' 17:00-22:30, ד' 17:00-22:30, ה' 17:00-22:30, ו' 12:00-16:00, ש' סגור",
+    "schedule": [
+     {
+      "days": [
+       1
+      ],
+      "from": "17:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "17:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-13",
+    "checked": "2026-12-13",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%94%d7%90%d7%95%d7%9b%d7%9c-112/#סלין פרייטאג",
@@ -5664,8 +5708,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 2,
-    "last": "2026-11-29T09:41:59.868675+02:00"
+    "tries": 3,
+    "last": "2026-12-13T23:56:43.052878+02:00"
    }
   },
   {
@@ -5962,8 +6006,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 2,
-    "last": "2026-11-29T09:42:03.577912+02:00"
+    "tries": 3,
+    "last": "2026-12-13T23:56:47.966679+02:00"
    }
   },
   {
@@ -188680,5 +188724,5 @@
    34.882833
   ]
  },
- "last_google_run": "2026-12-13T06:41:55.177150+02:00"
+ "last_google_run": "2026-12-13T23:57:35.267271+02:00"
 }
