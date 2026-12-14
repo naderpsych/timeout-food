@@ -1,6 +1,68 @@
 {
  "cards": [
   {
+   "id": "https://timeout.co.il/%d7%a1%d7%9c%d7%99%d7%9f-%d7%a4%d7%a8%d7%99%d7%99%d7%98%d7%90%d7%92-%d7%9c%d7%95%d7%99%d7%a0%d7%a1%d7%a7%d7%99/#מוסד הבייגלים המצליח",
+   "name": "מוסד הבייגלים המצליח",
+   "type": "דוכן / אוכל רחוב",
+   "what_to_eat": "סלט, סנדוויץ'",
+   "owner": null,
+   "hours": "14:00-09:00",
+   "schedule": null,
+   "city": "תל אביב",
+   "location": "נחלת בנימין",
+   "region": "tlv",
+   "is_new": true,
+   "closing_soon": false,
+   "is_popup": false,
+   "opening_info": null,
+   "article_title": "עולם עגול: מוסד הבייגלים המצליח משינקין משיק סניף חדש בלוינסקי",
+   "article_url": "https://timeout.co.il/%d7%a1%d7%9c%d7%99%d7%9f-%d7%a4%d7%a8%d7%99%d7%99%d7%98%d7%90%d7%92-%d7%9c%d7%95%d7%99%d7%a0%d7%a1%d7%a7%d7%99/",
+   "article_image": "https://medias.timeout.co.il/www/uploads/2026/12/3-1140x641.jpeg",
+   "published": "2026-12-14T12:49:41+02:00",
+   "details_url": null,
+   "lat": 32.0683357,
+   "lon": 34.7700335,
+   "geo_precision": "area",
+   "is_sponsored": true
+  },
+  {
+   "id": "https://timeout.co.il/%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%9f-%d7%93%d7%95%d7%9c%d7%a6%d7%94/#לונה פארק של פיצות",
+   "name": "לונה פארק של פיצות",
+   "type": "פיצרייה",
+   "what_to_eat": "פסטה, פיצה, מרגריטה",
+   "owner": null,
+   "hours": "לילינבלום 39, ראשון-חמישי 23:00-16:00 (שעות פתיחה בהרצה, בהמשך גם במוצ\"ש), וב וולט",
+   "schedule": [
+    {
+     "days": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": "23:00",
+     "to": "16:00"
+    }
+   ],
+   "city": "תל אביב",
+   "location": "רוטשילד",
+   "region": "tlv",
+   "is_new": true,
+   "closing_soon": false,
+   "is_popup": false,
+   "opening_info": null,
+   "article_title": "\"לונה פארק של פיצות\": המזללה מרעננה שבאה לטרוף את תל אביב",
+   "article_url": "https://timeout.co.il/%d7%90%d7%9e%d7%a8%d7%99%d7%a7%d7%9f-%d7%93%d7%95%d7%9c%d7%a6%d7%94/",
+   "article_image": "https://medias.timeout.co.il/www/uploads/2026/12/OzOhayon-04043-1140x641.jpg",
+   "published": "2026-12-14T07:54:14+02:00",
+   "details_url": null,
+   "lat": 32.0622106,
+   "lon": 34.8058007,
+   "geo_precision": "area",
+   "is_sponsored": false
+  },
+  {
    "id": "https://timeout.co.il/%d7%91%d7%99%d7%90%d7%9c%d7%99-%d7%98%d7%95%d7%a8/#פופ־אפ ביאלי",
    "name": "פופ־אפ ביאלי",
    "type": "מאפייה",
@@ -182847,6 +182909,7 @@
   "https://timeout.co.il/אל-מאנו-חוזרת/",
   "https://timeout.co.il/אל-מאנו-סגירה/",
   "https://timeout.co.il/אלוף-בצלות-קפה-2/",
+  "https://timeout.co.il/אמריקן-דולצה/",
   "https://timeout.co.il/אנג׳לינו/",
   "https://timeout.co.il/אניצ׳ה-anicca/",
   "https://timeout.co.il/אנסטסיה-300/",
@@ -183208,6 +183271,7 @@
   "https://timeout.co.il/סיח-רביעיית-פלורנטין/",
   "https://timeout.co.il/סיטארה-סגירה/",
   "https://timeout.co.il/סילבסטר-הוטל-מונטיפיורי/",
+  "https://timeout.co.il/סלין-פרייטאג-לוינסקי/",
   "https://timeout.co.il/סמאשבורגר-אגאדיר/",
   "https://timeout.co.il/סנטרל-פרק-ניו-יורק/",
   "https://timeout.co.il/סניור-מסעדה/",
@@ -183374,7 +183438,7 @@
   "https://timeout.co.il/תריסר-שנתיים-טור/",
   "https://timeout.co.il/תשעה-באב-2025-מסעדות/"
  ],
- "last_run": "2026-12-13T20:08:05.190304+02:00",
+ "last_run": "2026-12-14T21:47:09.553656+02:00",
  "geocache": {
   "רוטשילד, תל אביב, ישראל": [
    32.0622106,
