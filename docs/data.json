@@ -42765,41 +42765,41 @@
    "enrichment": {
     "google_name": "House of Mix and Matcha",
     "address": "נחלת בנימין 5, תל אביב-יפו, 6516105, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdg33ZjSjMs1cDpPyB_65UdzfGr5cyjyyQiO334GDgiMUVYUIlXek-oRzCzAdAZYntzHFB40MwdD0zpJeF8nZ8oujvGnTKan2i5ePajTGg7pe_zbTpzswJX1RIDL_q6evGdWIM1r_vOfovy=w800-h500-k-no",
-    "hours": "ש' סגור, א' סגור, ב' סגור, ג' 09:00-17:00, ד' 09:00-17:00, ה' 09:00-17:00, ו' 09:00-15:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNqf2MJz3RQcRgvDSeVVcUM3-LDYENMUTllYu-uatEHEOq8yDnMl9bB5Lwmx4TdeAMKbwSGz6ZD_x6MWvZVh_uuWKfialdC3X9ZlkeEJMKcpBEvqyyosVGUBExrDQiEp6FmRvCunZvb3_V=w800-h500-k-no",
+    "hours": "ב' סגור, ג' 10:00-17:00, ד' 10:00-17:00, ה' 10:00-17:00, ו' 10:00-16:00, ש' סגור, א' סגור",
     "schedule": [
      {
       "days": [
        2
       ],
-      "from": "09:00",
+      "from": "10:00",
       "to": "17:00"
      },
      {
       "days": [
        3
       ],
-      "from": "09:00",
+      "from": "10:00",
       "to": "17:00"
      },
      {
       "days": [
        4
       ],
-      "from": "09:00",
+      "from": "10:00",
       "to": "17:00"
      },
      {
       "days": [
        5
       ],
-      "from": "09:00",
-      "to": "15:00"
+      "from": "10:00",
+      "to": "16:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-14",
-    "checked": "2026-11-14",
+    "date": "2026-12-14",
+    "checked": "2026-12-14",
     "v": 3
    },
    "closed_permanently": false
@@ -188724,5 +188724,5 @@
    34.882833
   ]
  },
- "last_google_run": "2026-12-13T23:57:35.267271+02:00"
+ "last_google_run": "2026-12-14T16:47:01.172754+02:00"
 }
