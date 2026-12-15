@@ -5372,7 +5372,11 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "google_miss": {
+    "tries": 6,
+    "last": "2026-12-15T16:10:21.589377+02:00"
+   }
   },
   {
    "id": "https://timeout.co.il/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%98%d7%91%d7%a2%d7%95%d7%a0%d7%99%d7%96-2026/#פסטיבל טבעוניז",
@@ -18263,8 +18267,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:48.110494+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:53.250375+02:00"
    }
   },
   {
@@ -18292,8 +18296,8 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:52.601713+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:57.733267+02:00"
    }
   },
   {
@@ -18487,8 +18491,8 @@
    "is_sponsored": false,
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:56.426249+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:06.864911+02:00"
    }
   },
   {
@@ -19047,8 +19051,8 @@
    "is_sponsored": true,
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:35:28.052137+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:16.984509+02:00"
    }
   },
   {
@@ -19199,8 +19203,8 @@
    "geo_precision": "city",
    "is_sponsored": true,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:00.535512+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:10.366009+02:00"
    }
   },
   {
@@ -21826,8 +21830,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:35:33.155553+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:21.589377+02:00"
    }
   },
   {
@@ -22107,8 +22111,8 @@
    "lon": 34.768691,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:35:37.856391+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:26.267276+02:00"
    }
   },
   {
@@ -23672,8 +23676,8 @@
    "lon": 34.7686424,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:35:42.458777+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:30.569581+02:00"
    }
   },
   {
@@ -24950,7 +24954,7 @@
     ],
     "source": "גוגל",
     "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "checked": "2026-12-15",
     "v": 3
    }
   },
@@ -29008,8 +29012,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:16:54.809980+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:38.543429+02:00"
    }
   },
   {
@@ -29664,8 +29668,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:35:46.474208+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:42.620834+02:00"
    }
   },
   {
@@ -29835,7 +29839,7 @@
     ],
     "source": "גוגל",
     "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -32612,7 +32616,7 @@
     "source": "גוגל",
     "date": "2026-10-16",
     "v": 3,
-    "checked": "2026-11-15"
+    "checked": "2026-12-15"
    },
    "closed_permanently": true
   },
@@ -33203,8 +33207,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:35:51.140259+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:10:46.052743+02:00"
    }
   },
   {
@@ -35434,8 +35438,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:14.918294+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:05.666082+02:00"
    }
   },
   {
@@ -39467,8 +39471,8 @@
    "lon": 34.779685,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:19.327106+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:28.891007+02:00"
    }
   },
   {
@@ -43212,8 +43216,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:09.662495+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:09.315466+02:00"
    }
   },
   {
@@ -44009,8 +44013,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:13.208844+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:13.333244+02:00"
    }
   },
   {
@@ -49962,8 +49966,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:27.391817+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:37.646877+02:00"
    }
   },
   {
@@ -50062,8 +50066,8 @@
    "lon": 35.2251187,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:32.138918+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:42.186343+02:00"
    }
   },
   {
@@ -50091,8 +50095,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:40.166109+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:50.426629+02:00"
    }
   },
   {
@@ -50154,8 +50158,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:45.537384+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:54.907783+02:00"
    }
   },
   {
@@ -57072,8 +57076,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:49.419577+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:03.413647+02:00"
    }
   },
   {
@@ -57823,8 +57827,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:18.681228+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:17.964894+02:00"
    }
   },
   {
@@ -62763,30 +62767,9 @@
     ],
     "name_echo": true,
     "address": "רבי פנחס 9, תל אביב-יפו, 6813913, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZf4drnpp-ZBcQst_fVL9bNHeYrGNF8PfMMIKH4sk2WLiDzQXjDguAg__JeddEhcGtUXGz0xFEw79VRAJVpxo2Y7unirmnCtq1fKXJC6gOIASdYk_Bx-wIYP1MNlytu08pT4yENLTBL7VK=w800-h500-k-no",
-    "hours": "ש' 20:00-01:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00, ד' 18:00-23:00, ה' 18:00-23:00, ו' 11:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLE5bEggU3fNZBkexNK-9li2ky6EdaWITaYL4Av0mI-Wsz1CQU5MH-cFvo1yP2sumlUXS0XZyZp0Qk60keJApOZoQrLJPQxbB4igx_i6TwqjsWsoPIZas1OEg2a7NzUSAE4Fh1T8KAba1w=w800-h500-k-no",
+    "hours": "ג' 18:00-23:00, ד' 18:00-23:00, ה' 18:00-23:00, ו' 11:00-18:00, ש' 20:00-01:00, א' 18:00-23:00, ב' 18:00-23:00",
     "schedule": [
-     {
-      "days": [
-       6
-      ],
-      "from": "20:00",
-      "to": "01:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "18:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "18:00",
-      "to": "23:00"
-     },
      {
       "days": [
        2
@@ -62814,11 +62797,32 @@
       ],
       "from": "11:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "20:00",
+      "to": "01:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "18:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "18:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
     "v": 3
    }
   },
@@ -69309,8 +69313,8 @@
    "lon": 34.7685526,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:22.620990+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:21.507402+02:00"
    }
   },
   {
@@ -69462,8 +69466,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:26.316364+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:26.198253+02:00"
    }
   },
   {
@@ -69530,10 +69534,70 @@
    "lat": 32.0551725,
    "lon": 34.766459,
    "geo_precision": "address",
-   "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:35.555214+02:00"
-   }
+   "enrichment": {
+    "result_names": [
+     "רביעיית פלורנטין",
+     "חממה",
+     "חממה בעיר רחובות",
+     "פיצוחי חממה",
+     "קליית חממה",
+     "פיצוחים ופירות יבשים"
+    ],
+    "name_echo": true,
+    "google_name": "חממה",
+    "address": "שלמה בן יוסף 20, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqo_P37F4dddpgSrHuwZorsdwkFXaF84S2NPEziff89JGbGm6PpdJEMmBtNAk5JUyQaL8RwSeG_EWg-E7UftI1_XYwtyjuAUQyWs6z4XmZ3ba4iiUHE6HpNQExmyQGxiwTpv3Z=w800-h500-k-no",
+    "hours": "ג' 08:30-20:00, ד' 08:30-20:00, ה' 08:30-20:00, ו' 07:30-16:00, ש' סגור, א' 08:30-21:00, ב' 08:30-20:00",
+    "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "08:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a1%d7%a2%d7%93%d7%95%d7%aa-%d7%91%d7%96%d7%9e%d7%9f-%d7%9e%d7%9c%d7%97%d7%9e%d7%94/#She",
@@ -73575,23 +73639,9 @@
    "enrichment": {
     "google_name": "COM-UNITY",
     "address": "שדרות וושינגטון 20, תל אביב-יפו, 6608607, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnE6obV8IAyHWJHeo829BjEfBnCMNErl5VYOKgAuDzUGT1rDmIdG04WDCRPIimGri2Hz8Ajurs9iKzgdEu-d0EevN7rJymlf2t1KQZMkkSu2KkxA_8ob6fVUUzk3todOR0g0hp-Q=w800-h500-k-no",
-    "hours": "א' 09:00-18:00, ב' 09:00-18:00, ג' 09:00-18:00, ד' 09:00-18:00, ה' 09:00-18:00, ו' 09:00-14:00, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjakBtWpJAyUsV4nL3zQq_L1mMLnKns3a2KikiMJ-Du7qKFL-Qr65zpkfdhzrS4tQD3R0YH-Hl_fJTrd_8ZboD8jvchtG09O2dmLCunmnSD6Dk3bv4j-nLX2KY9uMZOW5AKOd7C1g=w800-h500-k-no",
+    "hours": "ג' 09:00-18:00, ד' 09:00-18:00, ה' 09:00-18:00, ו' 09:00-14:00, ש' סגור, א' 09:00-18:00, ב' 09:00-18:00",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "09:00",
-      "to": "18:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "09:00",
-      "to": "18:00"
-     },
      {
       "days": [
        2
@@ -73619,11 +73669,25 @@
       ],
       "from": "09:00",
       "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "09:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "09:00",
+      "to": "18:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -75052,8 +75116,8 @@
    "lon": 34.7685526,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:22.620990+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:21.507402+02:00"
    }
   },
   {
@@ -75166,8 +75230,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:26.316364+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:26.198253+02:00"
    }
   },
   {
@@ -75234,10 +75298,70 @@
    "lat": 32.0551725,
    "lon": 34.766459,
    "geo_precision": "address",
-   "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:35.555214+02:00"
-   }
+   "enrichment": {
+    "result_names": [
+     "רביעיית פלורנטין",
+     "חממה",
+     "חממה בעיר רחובות",
+     "פיצוחי חממה",
+     "קליית חממה",
+     "פיצוחים ופירות יבשים"
+    ],
+    "name_echo": true,
+    "google_name": "חממה",
+    "address": "שלמה בן יוסף 20, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqo_P37F4dddpgSrHuwZorsdwkFXaF84S2NPEziff89JGbGm6PpdJEMmBtNAk5JUyQaL8RwSeG_EWg-E7UftI1_XYwtyjuAUQyWs6z4XmZ3ba4iiUHE6HpNQExmyQGxiwTpv3Z=w800-h500-k-no",
+    "hours": "ג' 08:30-20:00, ד' 08:30-20:00, ה' 08:30-20:00, ו' 07:30-16:00, ש' סגור, א' 08:30-21:00, ב' 08:30-20:00",
+    "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "08:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a1%d7%a2%d7%93%d7%95%d7%aa-%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%90%d7%a4%d7%a8%d7%99%d7%9c-26/#She",
@@ -77618,8 +77742,8 @@
    "geo_precision": "city",
    "closed_permanently": true,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:02.916272+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:11.369108+02:00"
    }
   },
   {
@@ -77907,8 +78031,8 @@
    "geo_precision": "area",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:08.079289+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:17.084915+02:00"
    }
   },
   {
@@ -78205,13 +78329,13 @@
    "enrichment": {
     "result_names": [
      "ג׳ירפה חוויות אורבניות | Giraffa Urban Experience",
-     "ארצישראלי - התחדשות עירונית",
-     "גברת לוינסקי . מארזי מתנה משוק לוינסקי"
+     "גברת לוינסקי . מארזי מתנה משוק לוינסקי",
+     "ארצישראלי - התחדשות עירונית"
     ],
     "name_echo": true,
     "google_name": "ארצישראלי - התחדשות עירונית",
     "address": "מגדל נצבא, המסגר 39, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbwHdOEnkP8AUUrabFW33ftOW_IrpgMYmv8XCEak-QLSB1Uqtl2zM8LlKei_6M3hT3QgWP3wF6lovS_okF4QNyiMfrCp28XH_1GeqEs3Od6jkRZVmFx-c6eETvU5C6xLajx93F=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUN5aHA1far-gsvsLzzItFSa_khu1mBs_QM75lAroXhnWX2IuSJgKwzCP6rSVQT5shGDHI12S6IeX_ck9C4GlsjSwiuTJjb5RHwQ_41uJLhvVD_5DsBmVfhjZjKLPvjIjSHUZx=w800-h500-k-no",
     "hours": "ו' 06:00-13:30, ש' סגור",
     "schedule": [
      {
@@ -78223,8 +78347,8 @@
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -78267,8 +78391,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:28.750467+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:40.287411+02:00"
    }
   },
   {
@@ -78920,8 +79044,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:39.273306+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:44.056846+02:00"
    }
   },
   {
@@ -78967,8 +79091,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:22.620990+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:21.507402+02:00"
    }
   },
   {
@@ -79812,10 +79936,70 @@
    "lat": 32.0551725,
    "lon": 34.766459,
    "geo_precision": "address",
-   "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:35.555214+02:00"
-   }
+   "enrichment": {
+    "result_names": [
+     "רביעיית פלורנטין",
+     "חממה",
+     "חממה בעיר רחובות",
+     "פיצוחי חממה",
+     "קליית חממה",
+     "פיצוחים ופירות יבשים"
+    ],
+    "name_echo": true,
+    "google_name": "חממה",
+    "address": "שלמה בן יוסף 20, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqo_P37F4dddpgSrHuwZorsdwkFXaF84S2NPEziff89JGbGm6PpdJEMmBtNAk5JUyQaL8RwSeG_EWg-E7UftI1_XYwtyjuAUQyWs6z4XmZ3ba4iiUHE6HpNQExmyQGxiwTpv3Z=w800-h500-k-no",
+    "hours": "ג' 08:30-20:00, ד' 08:30-20:00, ה' 08:30-20:00, ו' 07:30-16:00, ש' סגור, א' 08:30-21:00, ב' 08:30-20:00",
+    "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "08:30",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:30",
+      "to": "20:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a4%d7%aa%d7%99%d7%97%d7%95%d7%aa-%d7%91%d7%96%d7%9e%d7%9f-%d7%9e%d7%9c%d7%97%d7%9e%d7%94/#She",
@@ -87430,8 +87614,8 @@
    "lon": 34.77493,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:11.590207+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:20.930908+02:00"
    }
   },
   {
@@ -87513,7 +87697,7 @@
     ],
     "source": "גוגל",
     "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -89466,8 +89650,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:33.232487+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:48.045430+02:00"
    }
   },
   {
@@ -89772,8 +89956,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:25.533195+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:25.216508+02:00"
    }
   },
   {
@@ -90215,23 +90399,9 @@
    "enrichment": {
     "google_name": "SHEMO הקונדיטוריה | סניף יהודה המכבי תל אביב",
     "address": "יהודה המכבי 60, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJMwR6SFBzMnM7i5BpKILl9_-b_U2HbkWA5SlX391nTTHdShxy-pRo5X8DI9JnHp8dZiOj03f3-EL9tl4d-6D10Pd3188zSQYENPNFPj1tEKl1f47TaJw3c-K0fSuXE1WmCiWD=w800-h500-k-no",
-    "hours": "א' 08:00-20:00, ב' 08:00-20:00, ג' 08:00-20:00, ד' 08:00-20:00, ה' 08:00-20:00, ו' 08:00-14:30, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLemyaNpXwpE8r-3Y_eF-YkV4Xsu7T4hDtHSyRkE5paJrStU7uB4NcHfpBb9RVJYZFkPrBxYcP5xCsvEN-ChdXtwZ0vZgLiF9DE075EfCf4_grDgJeqcLlHlXmsJpfQDsqFLzpRY=w800-h500-k-no",
+    "hours": "ג' 08:00-20:00, ד' 08:00-20:00, ה' 08:00-20:00, ו' 08:00-14:30, ש' סגור, א' 08:00-20:00, ב' 08:00-20:00",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "08:00",
-      "to": "20:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "08:00",
-      "to": "20:00"
-     },
      {
       "days": [
        2
@@ -90259,11 +90429,25 @@
       ],
       "from": "08:00",
       "to": "14:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "08:00",
+      "to": "20:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:00",
+      "to": "20:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -91382,8 +91566,8 @@
    "lon": 34.770894,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:13.208844+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:13.333244+02:00"
    }
   },
   {
@@ -92956,8 +93140,8 @@
    "lon": 34.780179,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:29.149221+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:29.139493+02:00"
    }
   },
   {
@@ -96509,23 +96693,9 @@
    "enrichment": {
     "google_name": "East-TLV",
     "address": "מיטב 13, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcb9IB15wgk7mcCPoqDVMZ3vGnsIf9FDEDXU6U3W5KjaerEXQmgXPsDs3rwdgPCPG6ZC6chYk6JA3dEMNBmXoQ99AdWskZYFgURLVK98h2E3mOJvEHeE51YQa8Y0twYeuufOdYJ=w800-h500-k-no",
-    "hours": "א' 09:00-21:00, ב' 09:00-21:00, ג' 09:00-21:00, ד' 09:00-21:00, ה' 09:00-21:00, ו' 09:00-12:00, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYDGIRU8EVERt3_e4P6L_FmHFMwilWR1cF62RDNfy0Kh2pfTBN14rRcwDWGoP2rQQlkmNXDw3GaGVWUvRuoNitZob1U2NwpepEaLoP7E9rEBiAFc1hz-FeUsbxl4YlgDgzlp_4=w800-h500-k-no",
+    "hours": "ג' 09:00-21:00, ד' 09:00-21:00, ה' 09:00-21:00, ו' 09:00-12:00, ש' סגור, א' 09:00-21:00, ב' 09:00-21:00",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "09:00",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "09:00",
-      "to": "21:00"
-     },
      {
       "days": [
        2
@@ -96553,11 +96723,25 @@
       ],
       "from": "09:00",
       "to": "12:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "09:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "09:00",
+      "to": "21:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -96819,8 +97003,8 @@
    "geo_precision": "address",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:38.312870+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:53.222460+02:00"
    }
   },
   {
@@ -97964,8 +98148,8 @@
    "lon": 34.7679312,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:43.917099+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:56.932501+02:00"
    }
   },
   {
@@ -102035,7 +102219,7 @@
     ],
     "source": "גוגל",
     "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -102961,8 +103145,8 @@
    "lon": 34.7686424,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:17:43.917099+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:11:56.932501+02:00"
    }
   },
   {
@@ -104215,8 +104399,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:33.683347+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:34.606765+02:00"
    }
   },
   {
@@ -104257,8 +104441,8 @@
    "lon": 35.2257856,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:37.992818+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:39.004766+02:00"
    }
   },
   {
@@ -105198,23 +105382,9 @@
    "enrichment": {
     "google_name": "סטקיית אבו ואליד",
     "address": "שער פלמר 3, חיפה, 3303141, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6vL5Vu-JTVK1dAm6gTBqqOxbaU5rthb9wH6VYRfxFJqKRboHV_X5aqAQlSNwRR1Dg_8ppQ_leeOZjnm79GH13aa3E04jpqvugA6tr5gwHQkG1HeHxkw6YYLp7iEku10zLx0BfWiJVyW5l=w800-h500-k-no",
-    "hours": "א' 12:00-01:30, ב' 12:00-01:30, ג' 12:00-01:30, ד' 12:00-01:30, ה' 12:00-03:00, ו' 12:00-03:00, ש' סגור",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6L5xN4xuWt-I_1f3xHAV2dsnCvW0iyYlBz1INL6_FKg-R34VntewJs45QE8kjSn8VRC8snKnflcMv9BaawRHMGpwYPuI7tCIgofV7-TF2ckOSTyOK0kFC5gUXV4yL4_W8328LB_xi06ur=w800-h500-k-no",
+    "hours": "ג' 12:00-01:30, ד' 12:00-01:30, ה' 12:00-03:00, ו' 12:00-03:00, ש' סגור, א' 12:00-01:30, ב' 12:00-01:30",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "12:00",
-      "to": "01:30"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "12:00",
-      "to": "01:30"
-     },
      {
       "days": [
        2
@@ -105242,11 +105412,25 @@
       ],
       "from": "12:00",
       "to": "03:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "01:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "01:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-15",
-    "checked": "2026-11-15",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
     "v": 3
    },
    "closed_permanently": false
@@ -105421,8 +105605,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:48.309551+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:43.426818+02:00"
    }
   },
   {
@@ -105646,8 +105830,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:51.738618+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:47.682200+02:00"
    }
   },
   {
@@ -105854,8 +106038,8 @@
    "geo_precision": "area",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:57.265618+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:53.411512+02:00"
    }
   },
   {
@@ -106936,8 +107120,8 @@
    "lon": 34.9983856,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:01.169078+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:56.738350+02:00"
    }
   },
   {
@@ -107495,8 +107679,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:52.760109+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:00.801987+02:00"
    }
   },
   {
@@ -108158,8 +108342,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:04.953841+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:00.700248+02:00"
    }
   },
   {
@@ -111071,8 +111255,8 @@
    "geo_precision": "address",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:10.459567+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:06.346156+02:00"
    }
   },
   {
@@ -113248,8 +113432,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:14.967594+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:10.795330+02:00"
    }
   },
   {
@@ -114140,8 +114324,8 @@
    "lon": 34.799805,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:23.290317+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:14.605848+02:00"
    }
   },
   {
@@ -115085,8 +115269,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:28.032905+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:19.785295+02:00"
    }
   },
   {
@@ -115788,8 +115972,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:31.851647+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:24.073783+02:00"
    }
   },
   {
@@ -120592,8 +120776,8 @@
    "geo_precision": "area",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:40:08.079289+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:15:17.084915+02:00"
    }
   },
   {
@@ -123647,8 +123831,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:35.568472+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:28.891017+02:00"
    }
   },
   {
@@ -130024,8 +130208,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:39.771473+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:32.232616+02:00"
    }
   },
   {
@@ -130066,8 +130250,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:43.767522+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:35.757087+02:00"
    }
   },
   {
@@ -139893,8 +140077,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:36:56.245962+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:04.183471+02:00"
    }
   },
   {
@@ -140404,8 +140588,8 @@
    "lon": 34.774507,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:00.128636+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:08.315179+02:00"
    }
   },
   {
@@ -141424,8 +141608,8 @@
    "lon": 35.2123894,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:04.230493+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:13.008679+02:00"
    }
   },
   {
@@ -141596,7 +141780,7 @@
     "source": "גוגל",
     "date": "2026-10-16",
     "v": 3,
-    "checked": "2026-11-15"
+    "checked": "2026-12-15"
    },
    "closed_permanently": true
   },
@@ -143527,8 +143711,8 @@
    "lon": 34.7685526,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:08.588090+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:17.044444+02:00"
    }
   },
   {
@@ -145051,9 +145235,13 @@
    "lon": null,
    "geo_precision": null,
    "closed_permanently": false,
-   "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:48.550650+02:00"
+   "enrichment": {
+    "google_name": "שחורי",
+    "address": "סמטת בית הבד 2, תל אביב-יפו, ישראל",
+    "source": "גוגל",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
+    "v": 3
    }
   },
   {
@@ -145664,7 +145852,7 @@
     "source": "גוגל",
     "date": "2026-10-16",
     "v": 3,
-    "checked": "2026-11-15"
+    "checked": "2026-12-15"
    },
    "closed_permanently": true
   },
@@ -148669,8 +148857,8 @@
    "geo_precision": null,
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:53.866486+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:45.969261+02:00"
    }
   },
   {
@@ -149869,8 +150057,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:41:57.740828+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:49.513697+02:00"
    }
   },
   {
@@ -154312,8 +154500,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:25.550175+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:25.634939+02:00"
    }
   },
   {
@@ -154921,8 +155109,8 @@
    "geo_precision": "area",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:29.878962+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:30.704037+02:00"
    }
   },
   {
@@ -156496,8 +156684,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:41.467224+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:42.842208+02:00"
    }
   },
   {
@@ -160089,8 +160277,8 @@
    "geo_precision": "address",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:03.420759+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:55.048828+02:00"
    }
   },
   {
@@ -160859,8 +161047,8 @@
    "lon": 34.7888851,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:18:03.923163+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:46.278160+02:00"
    }
   },
   {
@@ -161404,7 +161592,7 @@
     "source": "גוגל",
     "date": "2026-10-16",
     "v": 3,
-    "checked": "2026-11-15"
+    "checked": "2026-12-15"
    },
    "closed_permanently": true
   },
@@ -161980,10 +162168,75 @@
    "lat": 32.0611271,
    "lon": 34.7913062,
    "geo_precision": "address",
-   "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:50.497719+02:00"
-   }
+   "enrichment": {
+    "result_names": [
+     "פריז טקסס תל אביב - רוטשילד",
+     "Paris Texas Givatayim פריז טקסס גבעתיים",
+     "פריז טקסס נתניה",
+     "היכל מנורה מבטחים",
+     "פריז טקסס ראשון לציון"
+    ],
+    "name_echo": true,
+    "address": "הרצל 4, תל אביב-יפו, 6688215, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgP8rbkm8MHtVLoHlqJEUGKRVb_oSxoDnKWKxJydjwXs3nWy4grcHipLtKPj0ETEj46UzP2vkwL27lTXYMFVFBt-wGt4za3NdNCIRbXyG4Hy4LcfIgGax5S7S1773ax6vMgFOK2=w800-h500-k-no",
+    "hours": "ג' 11:00-23:00, ד' 11:00-24:00, ה' 11:00-03:00, ו' 14:00-03:00, ש' 14:00-03:00, א' 11:00-23:00, ב' 11:00-23:00",
+    "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "11:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "11:00",
+      "to": "03:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "14:00",
+      "to": "03:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "14:00",
+      "to": "03:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "11:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "11:00",
+      "to": "23:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-15",
+    "checked": "2026-12-15",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%94%d7%90%d7%95%d7%9b%d7%9c-88/#חוות צוק",
@@ -164310,8 +164563,8 @@
    "lon": 34.7710321,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:39:19.327106+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:14:28.891007+02:00"
    }
   },
   {
@@ -171450,8 +171703,8 @@
    "lon": 34.8380853,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:54.246033+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:12:59.093311+02:00"
    }
   },
   {
@@ -171559,8 +171812,8 @@
    "lon": 34.7641288,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:07.907273+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:16:58.620376+02:00"
    }
   },
   {
@@ -172855,8 +173108,8 @@
    "lon": 34.7700335,
    "geo_precision": "area",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:37:58.201702+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:02.779273+02:00"
    }
   },
   {
@@ -173345,8 +173598,8 @@
    "geo_precision": "area",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:03.740306+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:08.439874+02:00"
    }
   },
   {
@@ -173746,8 +173999,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:11.669989+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:17:02.982399+02:00"
    }
   },
   {
@@ -174020,8 +174273,8 @@
    "lon": 34.760867,
    "geo_precision": "address",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:07.644100+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:12.298856+02:00"
    }
   },
   {
@@ -174476,8 +174729,8 @@
    "lon": 34.6529922,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:15.896342+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:17:07.120570+02:00"
    }
   },
   {
@@ -176064,8 +176317,8 @@
    "lon": 34.6529922,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:12.446680+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:15.721019+02:00"
    }
   },
   {
@@ -176727,8 +176980,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:17.042796+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:20.087360+02:00"
    }
   },
   {
@@ -176807,8 +177060,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:19.671406+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:17:11.572553+02:00"
    }
   },
   {
@@ -176849,8 +177102,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:23.487210+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:17:15.880612+02:00"
    }
   },
   {
@@ -176896,8 +177149,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:27.198377+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:17:19.793895+02:00"
    }
   },
   {
@@ -176947,8 +177200,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:20.622902+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:24.106051+02:00"
    }
   },
   {
@@ -177130,8 +177383,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:25.288167+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:27.761662+02:00"
    }
   },
   {
@@ -177210,8 +177463,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:38:28.888640+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:31.272948+02:00"
    }
   },
   {
@@ -177252,8 +177505,8 @@
    "lon": 34.7818064,
    "geo_precision": "city",
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-15T00:42:31.286208+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:17:24.562951+02:00"
    }
   },
   {
@@ -179093,8 +179346,8 @@
    "lon": null,
    "geo_precision": null,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:18:08.545936+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:35.646160+02:00"
    }
   },
   {
@@ -179899,8 +180152,8 @@
    "geo_precision": "city",
    "closed_permanently": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-14T20:18:13.635434+02:00"
+    "tries": 6,
+    "last": "2026-12-15T16:13:41.241962+02:00"
    }
   },
   {
@@ -188786,7 +189039,9 @@
   "המייסדים 79, אבן יהודה, ישראל, ישראל": [
    32.2703024,
    34.882833
-  ]
+  ],
+  "שלמה בן יוסף 20, תל אביב-יפו, ישראל, ישראל": null,
+  "סמטת בית הבד 2, תל אביב-יפו, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-14T16:47:01.172754+02:00"
+ "last_google_run": "2026-12-15T16:18:27.731074+02:00"
 }
