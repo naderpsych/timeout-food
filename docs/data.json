@@ -23,7 +23,71 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "Fē",
+     "מסעדת איי - a Restaurant",
+     "קופיבר אקספרס - COFFEEBAR EXPRESS",
+     "נייט שיפט - בר מסעדה כשר",
+     "HappyTLV - רשימה ההאפי האוור של תל אביב - Tel Aviv happy hour list",
+     "שבתאי היפה",
+     "צ'יקטי"
+    ],
+    "name_echo": true,
+    "address": "שדרות וושינגטון 26, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvIgDs9YBBT1lK6sNzZUeQiMqtjX3fnOx_KvGh_0-KtGaDAA_WBb0jgTMuWxs8CUtLW6iEBOaj1HpmpXTN1eCWtboj9Whk8Cg4MeMcldxi7Ir9Lneysek9fbGsyJLBmATeXSkYSkW-TTf9=w800-h500-k-no",
+    "hours": "ד' 18:00-24:00, ה' 18:00-24:00, ו' סגור, ש' 18:00-24:00, א' 18:00-24:00, ב' 18:00-24:00, ג' 18:00-24:00",
+    "schedule": [
+     {
+      "days": [
+       3
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a9%d7%aa%d7%99%d7%94-%d7%9c%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-2027/#יקבי כרמל",
@@ -48,7 +112,67 @@
    "lat": 32.7866144,
    "lon": 34.9803096,
    "geo_precision": "area",
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "יקבי כרמל",
+     "מרכז תרבות היין"
+    ],
+    "name_echo": true,
+    "google_name": "יקבי כרמל",
+    "address": "ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_HE5vFCc9I_ogyMgjLdB3xtivOSS_2e-5XqussGl7RylkQKibvFsAIoDnRmFavyM2rPlp3MiLxGoPsu3pIwWUBJtKA_8uklqrxLmcANLMWx0u2xletcg1VsUBrHEkypCYX9TQ=w800-h500-k-no",
+    "hours": "ד' 08:00-16:00, ה' 08:00-23:00, ו' 08:00-12:00, ש' סגור, א' 08:00-16:00, ב' 08:00-16:00, ג' 08:00-16:00",
+    "schedule": [
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "08:00",
+      "to": "12:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "08:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "16:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a9%d7%aa%d7%99%d7%94-%d7%9c%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-2027/#יקב דלתון",
@@ -73,7 +197,11 @@
    "lat": 32.0852997,
    "lon": 34.7818064,
    "geo_precision": "city",
-   "is_sponsored": true
+   "is_sponsored": true,
+   "google_miss": {
+    "tries": 1,
+    "last": "2026-12-23T16:08:55.329272+02:00"
+   }
   },
   {
    "id": "https://timeout.co.il/%d7%a9%d7%aa%d7%99%d7%94-%d7%9c%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-2027/#יקב טפרברג",
@@ -98,7 +226,55 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": true
+   "is_sponsored": true,
+   "enrichment": {
+    "google_name": "יקב טפרברג",
+    "address": "ת.ד. 669 ד.נ. שמשון 99803, צרעה, 99803, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoosrSuBtkuhPbErF8iYKcgylbTHRlGHtdZXx6muL0f9BwtboGJEegLSu7wyWFezXKylm8TnjsMXDksAUKp1TL8Nl83FTEbt4NPrxAA7BEFh7eDAkcJ2WYrIRF7C0gFNN219mQgg=w800-h500-k-no",
+    "hours": "ד' 08:00-17:00, ה' 08:00-17:00, ו' סגור, ש' סגור, א' 08:00-17:00, ב' 08:00-17:00, ג' 08:00-17:00",
+    "schedule": [
+     {
+      "days": [
+       3
+      ],
+      "from": "08:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "08:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:00",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:00",
+      "to": "17:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a9%d7%aa%d7%99%d7%94-%d7%9c%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-2027/#יקב רמת הגולן",
@@ -120,10 +296,70 @@
    "article_image": "https://medias.timeout.co.il/www/uploads/2026/12/Gemini_Generated_Image_5b51fbe7e4cd72ed-1140x641.jpg",
    "published": "2026-12-23T10:21:08+02:00",
    "details_url": null,
-   "lat": null,
-   "lon": null,
-   "geo_precision": null,
-   "is_sponsored": true
+   "lat": 32.9878715,
+   "lon": 35.7088445,
+   "geo_precision": "address",
+   "is_sponsored": true,
+   "enrichment": {
+    "result_names": [
+     "יקב רמת הגולן",
+     "שאטו גולן",
+     "יקבי רמת הגולן והגליל מכירות והפצה בע\"מ"
+    ],
+    "name_echo": true,
+    "address": "דרך היין 4, קצרין",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjquBCQNLi-glCGjPsurwtAIu77Htejs5Ckteef_szI2m4mKfTX6ZZgpk7p6F7UMKrb6sbhHrnXYomKZ07Efu6WJ1s-yz_L1zboIDX5EifvmjNaYYLAPEiEFOm9mXxIg-7IJkRL=w800-h500-k-no",
+    "hours": "ד' 09:00-17:30, ה' 09:00-17:30, ו' 09:00-14:00, ש' סגור, א' 09:00-17:30, ב' 09:00-17:30, ג' 09:00-17:30",
+    "schedule": [
+     {
+      "days": [
+       3
+      ],
+      "from": "09:00",
+      "to": "17:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "09:00",
+      "to": "17:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "09:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "09:00",
+      "to": "17:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "09:00",
+      "to": "17:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "09:00",
+      "to": "17:30"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%90%d7%95%d7%a7%d7%95-oku/#האיש שהחייה את",
@@ -148,7 +384,17 @@
    "lat": 32.0683357,
    "lon": 34.7700335,
    "geo_precision": "area",
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "Toll",
+    "address": "נחלת בנימין 35, תל אביב-יפו, ישראל",
+    "source": "גוגל",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3,
+    "fixed_name": "Toll"
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a8%d7%a7%d7%99%d7%9d-%d7%91%d7%96%d7%95%d7%9c-2026/#קרעפלך וקניידלך בסנדר",
@@ -13429,8 +13675,8 @@
    "geo_precision": "area",
    "is_sponsored": true,
    "google_miss": {
-    "tries": 4,
-    "last": "2026-11-23T09:52:48.859629+02:00"
+    "tries": 5,
+    "last": "2026-12-23T16:08:10.219014+02:00"
    }
   },
   {
@@ -13457,10 +13703,96 @@
    "lon": 34.7814007,
    "geo_precision": "area",
    "is_sponsored": true,
-   "google_miss": {
-    "tries": 4,
-    "last": "2026-11-23T09:52:52.414989+02:00"
-   }
+   "enrichment": {
+    "google_name": "pasiia",
+    "address": "יום טוב 17, תל אביב-יפו, 6560017, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDTM_FU1-H1D89qe-w08zZU5EiI7hSDER0Kf9u-vWdQ681yEmhJTotffuwLYkNEsnl0zt7es074SrqTtmhRJXWDxX2teQeHR5ygSlCM2OdtpJa2Z-34J2aGdOr9UeW5-lPPlB0lw9YV0hQ=w800-h500-k-no",
+    "hours": "ד' 12:00-16:00, 19:00-23:00, ה' 12:00-16:00, 19:00-23:00, ו' 11:00-15:00, ש' סגור, א' 12:00-16:00, 19:00-23:00, ב' 12:00-16:00, 19:00-23:00, ג' 12:00-16:00, 19:00-23:00",
+    "schedule": [
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "11:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/4-%d7%90%d7%95%d7%9b%d7%9c-%d7%a8%d7%97%d7%95%d7%91-%d7%97%d7%93%d7%a9/#טירמיסו די פרדיסו",
@@ -14574,11 +14906,39 @@
    "geo_precision": "address",
    "is_sponsored": false,
    "enrichment": {
-    "google_name": "San Mai Gyoza Bar",
-    "address": "יום טוב 17, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/ACvplmPe-sEI26xKGJY7jzbBusqCzoMnKFblAdtFgvSoEdrKOWXFnSaIcjbNsYPfRTltYPof7nmvqcjr5slK7kvXBJ2PSi62Rx5a3ENhHhtEXsBXqscqPHjQ3oI8_hkwazkT-0la0O8Zg7YR3BNC=w800-h500-k-no",
-    "hours": "ו' 11:00-15:00, ש' סגור, א' 12:00-17:00, ב' 12:00-17:00, ג' 12:00-17:00, ד' 12:00-21:00, ה' 12:00-21:00",
+    "google_name": "pasiia",
+    "address": "יום טוב 17, תל אביב-יפו, 6560017, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDTM_FU1-H1D89qe-w08zZU5EiI7hSDER0Kf9u-vWdQ681yEmhJTotffuwLYkNEsnl0zt7es074SrqTtmhRJXWDxX2teQeHR5ygSlCM2OdtpJa2Z-34J2aGdOr9UeW5-lPPlB0lw9YV0hQ=w800-h500-k-no",
+    "hours": "ד' 12:00-16:00, 19:00-23:00, ה' 12:00-16:00, 19:00-23:00, ו' 11:00-15:00, ש' סגור, א' 12:00-16:00, 19:00-23:00, ב' 12:00-16:00, 19:00-23:00, ג' 12:00-16:00, 19:00-23:00",
     "schedule": [
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "19:00",
+      "to": "23:00"
+     },
      {
       "days": [
        5
@@ -14591,41 +14951,48 @@
        0
       ],
       "from": "12:00",
-      "to": "17:00"
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "19:00",
+      "to": "23:00"
      },
      {
       "days": [
        1
       ],
       "from": "12:00",
-      "to": "17:00"
+      "to": "16:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "19:00",
+      "to": "23:00"
      },
      {
       "days": [
        2
       ],
       "from": "12:00",
-      "to": "17:00"
+      "to": "16:00"
      },
      {
       "days": [
-       3
+       2
       ],
-      "from": "12:00",
-      "to": "21:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "21:00"
+      "from": "19:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-09-18",
-    "v": 3,
-    "checked": "2026-12-10"
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "v": 3
    },
    "closed_permanently": false
   },
@@ -189657,7 +190024,14 @@
    34.763828
   ],
   "דרך בן צבי 34, תל אביב-יפו, ישראל, ישראל": null,
-  "פלורנטין 6, תל אביב-יפו, ישראל, ישראל": null
+  "פלורנטין 6, תל אביב-יפו, ישראל, ישראל": null,
+  "נחלת בנימין 35, תל אביב-יפו, ישראל, ישראל": null,
+  "יום טוב 17, תל אביב-יפו, 6560017, ישראל, ישראל": null,
+  "ת.ד. 669 ד.נ. שמשון 99803, צרעה, 99803, ישראל, ישראל": null,
+  "דרך היין 4, קצרין, ישראל": [
+   32.9878715,
+   35.7088445
+  ]
  },
- "last_google_run": "2026-12-22T02:49:13.273434+02:00"
+ "last_google_run": "2026-12-23T16:09:37.560122+02:00"
 }
