@@ -6333,25 +6333,16 @@
    "geo_precision": "address",
    "is_sponsored": false,
    "enrichment": {
+    "result_names": [
+     "גרקו טברנה צפון תל אביב",
+     "גרקו הכשרה - לאירועים"
+    ],
+    "name_echo": true,
     "google_name": "גרקו טברנה צפון תל אביב",
     "address": "אורי צבי גרינברג 25, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEUl_o1Au2-XT4K74cEo1aRMxWk62MSyxY3n41dGu1BmTEpvzIhI7fT1SVI3HUtB36dRc0ZL96HmuCSEJYa8O8AvFqm4c7EBYjz445TizPvQj1BkW6IbSzo0vac76BPEMibHnN6w=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:00, ו' 10:00-23:00, ש' 10:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdM6iLCjAAmZU5h1dB3PkOLwdUMq-iP2oiKCC4gRxq0NxegXqd9SofFEFoWfbGIz7-_-iASH3hYlqK8Ja07r8Hapq6b5XFdTkP5Sv38F_k9HILNaFX4lq5O4NiDz6gwiU8aKCpew=w800-h500-k-no",
+    "hours": "ו' 10:00-23:00, ש' 10:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -6386,14 +6377,28 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
-   "closed_permanently": false
+   "closed_permanently": true
   },
   {
    "id": "https://timeout.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa-%d7%94%d7%90%d7%95%d7%9b%d7%9c-112/#גאי טוד",
@@ -6495,23 +6500,9 @@
    "enrichment": {
     "google_name": "סלין פרייטאג salen freitag",
     "address": "שינקין 16, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7wMU1JbMLf_HnhXRGJL6rvhJik8s3nW93zennVkx-scDw3OmcEMaB3no7EoHh1HUztYn4jqpLQwkM8wCWOPf5Jdc273hquoPlGbcSstYdYxg3ptNiRu9bFuQMiiP6qiIvfrqt=w800-h500-k-no",
-    "hours": "ד' 09:00-12:30, ה' 09:00-12:30, ו' 09:00-12:30, ש' סגור, א' סגור, ב' 09:00-12:30, ג' 09:00-12:30",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiySd5qZiCKq3oeedAwEzCKlfUy5-Y4Zttu0lIMC0Et0uLoErAtS-cnRscMZ9VmwQmHCIMuVYsJew3Ke04HzbTCaxMV760DelqYUOLqzl_N3G_d5BYr57pkfh3cCRzdLQx2xnV8=w800-h500-k-no",
+    "hours": "ו' 09:00-12:30, ש' סגור, א' סגור, ב' 09:00-12:30, ג' 09:00-12:30, ד' 09:00-12:30, ה' 09:00-12:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "09:00",
-      "to": "12:30"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "09:00",
-      "to": "12:30"
-     },
      {
       "days": [
        5
@@ -6532,11 +6523,25 @@
       ],
       "from": "09:00",
       "to": "12:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "09:00",
+      "to": "12:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "09:00",
+      "to": "12:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -6567,36 +6572,22 @@
    "is_sponsored": false,
    "enrichment": {
     "result_names": [
-     "Landwer Coffee Ramat Aviv Mall",
      "לנדוור עזריאלי תל אביב",
      "קפה לנדוור",
+     "Landwer Coffee Ramat Aviv Mall",
      "לנדוור רוטשילד תל אביב",
      "לנדוור",
      "לנדוור",
-     "קפה לנדוור",
      "לנדוור",
      "קפה לנדוור",
-     "לנדוור"
+     "לנדוור",
+     "קפה לנדוור"
     ],
     "name_echo": true,
     "address": "מגדלי עזריאלי, דרך מנחם בגין 132, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfSb_xRna3WGVUnhOhDwv5HoxkI2FLr8MCRk4B1kqk_3VSuiqmjgr9WnBY_DtKghZ5CsSm9baXvDgE3vQOGMKDLbRi_hMfLZXQkGPnYXyukN2S3_z2t9GqU0kcen_b428mU4TfLFQ=w800-h500-k-no",
-    "hours": "ד' 08:30-22:00, ה' 08:30-22:00, ו' 08:30-15:00, ש' 19:30-23:00, א' 08:30-22:00, ב' 08:30-22:00, ג' 08:30-22:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzHd0Be17iEB9F3vEI44tT1Zcfyt3r6a8dVqfMzeOsnH5p4afjMod11BtdqVbyRAAXKIGKYtsRPg88ekj6BUu8RkqSQS_LOZx2REU-35xAJhFSzdrg5f6l7XoWoLR_WvEi2r8_3g=w800-h500-k-no",
+    "hours": "ו' 08:30-15:00, ש' 19:30-23:00, א' 08:30-22:00, ב' 08:30-22:00, ג' 08:30-22:00, ד' 08:30-22:00, ה' 08:30-22:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "08:30",
-      "to": "22:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "08:30",
-      "to": "22:00"
-     },
      {
       "days": [
        5
@@ -6631,11 +6622,25 @@
       ],
       "from": "08:30",
       "to": "22:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:30",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:30",
+      "to": "22:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": true
@@ -6696,23 +6701,9 @@
    "enrichment": {
     "google_name": "אגאדיר נמל תל אביב",
     "address": "Yekutieli 4, תל אביב-יפו, 6350903, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6QqnqJee8DpydKWQ0JvCFw5whJjJ2bVFAaN8QSL5GCe1OpX-8Cv7_23WKN2JBlU8asj1LUhps7L5ALpFHIwktbGEvmWlmGFYmQADvuX5ocEBB_FbPxc3-P6t9AfwRif94XBcL=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh--rBm6R4A9IsQy_YgBkI-zKR0j0pGpOW9EM3wUvfSqZBHUlwEmfDbcNXvMVSx3uGaHVcjAh0YEbwjMYPsG8xJQzZhOT8H3NJ4If3arP4A0zgGoG9sSy844VYzmKUYnp1_dfM=w800-h500-k-no",
+    "hours": "ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -6747,11 +6738,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -6997,15 +7002,14 @@
      "נמל יפו",
      "נמל תל אביב",
      "שוק הנמל",
-     "נווה צדק",
-     "נמל אירועים"
+     "פארק נמל תל אביב"
     ],
     "name_echo": true,
     "address": "נמל תל אביב, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLftGMrOYNiZ4eL3XXDXVefbUCSmK8KsqQCSweoxfdNnsLCi6VHIj5utPNaxqXCO46VybzjnoIiEoWCMux-d-HH9Ki1kVE77VpFZTKkPld_47qYamtn7WKYoYhyoiimKDliH4UtNBw=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAKeTcWSddWR_GYac4VwVwqucpWLY0y8_o3NBk8P_-RlIz_lr9n7QTW-utlZBk4-uJmB5inna0zoHRmo5wrwTVIfK7bRX52siVY7hyD4beUHbK4h3sg5QnYR-r6-nbp56oaKCcaw=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9326,23 +9330,9 @@
    "enrichment": {
     "google_name": "Calabria trattoria del'sud",
     "address": "שד' בן ציון 1, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-XyzKQEmdF_oD3z0hD84kQPAZv8B3cK_BFzQiXLNcaJzYgjIM062_dtQ1QqmO_sM_Xmit9BIGWoalfvzlPbCC5HAm1JreJEvxyq7aACviGMTwNXpMXsOZMOX6jrD5e0oMHwg4=w800-h500-k-no",
-    "hours": "ד' 17:00-23:00, ה' 17:00-23:00, ו' 17:00-23:00, ש' 12:00-23:00, א' 17:00-23:00, ב' 17:00-23:00, ג' 17:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgtdkqGrKS9TH1ubak-A4_esGaK4IwNwwfxfy05Y5Crnc4-HaCOIByKEtFq0pHkCf14IH5lwZv5ljlXnJubeTy7IeWTHryelLz0nXMBrMKjcnf2eDI_5noddrPpcjbMgL3XKxym=w800-h500-k-no",
+    "hours": "ו' 17:00-23:00, ש' 12:00-23:00, א' 17:00-23:00, ב' 17:00-23:00, ג' 17:00-23:00, ד' 17:00-23:00, ה' 17:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "17:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "17:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -9377,11 +9367,25 @@
       ],
       "from": "17:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9413,23 +9417,9 @@
    "enrichment": {
     "google_name": "Lava",
     "address": "סמטת בית הבד 7, תל אביב-יפו, 6684208, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0WyTGSd1qce3WTVqL8WcsZ6QQ-Wt-5h2UfaTEICGvm573LoKymASGgjuOKLvzme83sMdgzPbmiiCBCiQA9yDk6rfW_PIB_alnpelpy3SJHZeGR91ELxYr8nV9PssEcpIMxFZq=w800-h500-k-no",
-    "hours": "ד' 18:00-24:00, ה' 18:00-24:00, ו' 14:00-24:00, ש' 14:00-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjr--atSDYZfQNYICpsKgBlhDAyrT82XRgRtamlD9uPgBzfOO9VrimJpNzpPudNvh60twRlmWxFmcOeP5ILu9Hsv5-pa7uytXx3E2UZ-TsClsOxHv9gqOHoBPi2dZIy8OSuXhsW=w800-h500-k-no",
+    "hours": "ו' 14:00-24:00, ש' 14:00-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00, ד' 18:00-24:00, ה' 18:00-24:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
      {
       "days": [
        5
@@ -9464,11 +9454,25 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "18:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9500,23 +9504,9 @@
    "enrichment": {
     "google_name": "גווידו",
     "address": "שדרות בן גוריון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLccT41sfODKkNuwV_KSzCbufgP5wOfdGSSNiklc67cw2Yo9EOFPOYylfnFJX_ejQB8TxrUtWNtRirT-jvYjFCinBV1jS6_79H2mAKNi2FHhtFOP1ov_LGSE9B3ZR9GHhE4SSa=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:30, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyqWAzJCHEIoyv-0aVk0y37jL6lVdxxsOWUL4-7-w0c3mHF-EcCUGoLeZSRsA_iXeLmRJSX9ZZvTNGfww_LPzqqxIpjN1mWWBSDNzm9RhlZYa-XV5LKlZlHFUWU-8Q8T1RBlsi=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:30"
-     },
      {
       "days": [
        5
@@ -9551,11 +9541,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9587,9 +9591,16 @@
    "enrichment": {
     "google_name": "הס 4",
     "address": "הס 4, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCwAmhatAtOEQaKL83z5DP4pEuN2Z9zF4folgV0ILJsxbKIgfwJllvfQ8sPlQWXzdSHHKYziiQ75f_6X34Ekc5DYATXIZYwrQgiLR1LqIcBN_6nUVbEJ6WKVf7bV8JVwd4xFISCw=w800-h500-k-no",
-    "hours": "ד' 17:30-23:00, ה' 17:30-23:00, ו' סגור, ש' סגור, א' סגור, ב' סגור, ג' 17:30-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiziVfa2jRvK2roF7tCK25i1nlipIFw4q1edExVlaWpABYq1smdSE_t-PK_w_eqNT0QNPTqZyTYNtfCsrdN3sqzTsL8T4XXjA0cRp6UoKEVHII4priLCeDgLJVaSIdnDt7Je4FdHg=w800-h500-k-no",
+    "hours": "ו' סגור, ש' סגור, א' סגור, ב' סגור, ג' 17:30-23:00, ד' 17:30-23:00, ה' 17:30-23:00",
     "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "17:30",
+      "to": "23:00"
+     },
      {
       "days": [
        3
@@ -9603,18 +9614,11 @@
       ],
       "from": "17:30",
       "to": "23:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "17:30",
-      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9646,23 +9650,9 @@
    "enrichment": {
     "google_name": "Fifty and one",
     "address": "נחלת בנימין 51, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWMAO9qQbBgBABtQbVBn_606MGdjZmngfesOd0G3v802O1zH_BjTcZBku5NrNaofAlO3LKDYEesDddak0Vp1BhuVsqMI9ecaUntRvaof194qESu1DxstVfsLm2h0TXXAoqtIn4ag=w800-h500-k-no",
-    "hours": "ד' 18:00-23:00, ה' 18:00-24:00, ו' סגור, ש' 20:30-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghHvIJ6X00Zgw6TQaUQr7ZNh_mRe5JYcru4NaQgqaKOGuBfYGb4VEcTkd_dxmg2MYC0z57tD8CV-GLap67MwHSC9KrWbdD3UqxJl6jYDzYcrcG0vViFuln3HbivboJfJj0_Lx2WA=w800-h500-k-no",
+    "hours": "ו' סגור, ש' 20:30-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00, ד' 18:00-23:00, ה' 18:00-24:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "18:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
      {
       "days": [
        6
@@ -9690,11 +9680,25 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "18:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "18:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9726,10 +9730,10 @@
    "enrichment": {
     "google_name": "אמורה מיו",
     "address": "שלמה אבן גבירול 100, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeULSeSYDKNdkvAfKsiVhBRVcz5pU6rGA7zKDfbAFIBhk_kwNXR9r9p1k_FJ_4bQ81QiVKpExh5_1VwCI0vR5RROLCKlsiT-xEkN8VSjxfWJpQ9Uf2DKUfEaU8uhHVxRHzxroIEtA=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6Q-jiPTIZh0hhJX7nVKjqrhs5J5VqGfUvs37o6FqB1tRfLcOVhTCb4pA4GkYl8L0NYmfQxOyxEWzLbJinjnC3PZ9yUOL-7qSOhsBFvVQdjxqYFcs2QufL1-9POJiURJW6aOwg1g=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -9839,74 +9843,100 @@
    "geo_precision": "address",
    "is_sponsored": false,
    "enrichment": {
-    "result_names": [
-     "קפה פסאז׳",
-     "שופרסל שלי",
-     "הפסאז' - מסעדת המבורגר",
-     "בנ'ס פיצה צהלה (כשר)",
-     "ארקפה",
-     "צמרת צהלה",
-     "בוסתן השכונה צהלה"
-    ],
-    "name_echo": true,
-    "address": "ארלוזורוב 64, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjewXC_AFV5CIIHNAjaoFNb4wTl7LhJ28KAGUwIf6piu08Ljl-mYr1KWBuN9JfWmywX53A2qaDdT0EpWZIC0zvGGvjBuvMyU_zRzHBixHK7RmqlG9ShndejqJDlzauxCGlbxf-C5bnskap=w800-h500-k-no",
-    "hours": "ב' 07:00-19:30, ג' 07:00-19:30, ד' 07:00-19:30, ה' 07:00-19:30, ו' 07:00-19:30, ש' 08:30-19:30, א' 07:00-19:30",
+    "google_name": "Passage",
+    "address": "צה\"ל 71, תל אביב-יפו, 6993432, ישראל",
+    "hours": "ו' 08:30-15:00, 17:30-22:30, ש' סגור, א' 08:30-15:30, 17:30-23:30, ב' 08:30-15:30, 17:30-23:30, ג' 08:30-15:30, 17:30-23:30, ד' 08:30-15:30, 17:30-23:30, ה' 08:30-15:30, 17:30-23:30",
     "schedule": [
      {
       "days": [
-       1
+       5
       ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "19:30"
+      "from": "08:30",
+      "to": "15:00"
      },
      {
       "days": [
        5
       ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "08:30",
-      "to": "19:30"
+      "from": "17:30",
+      "to": "22:30"
      },
      {
       "days": [
        0
       ],
-      "from": "07:00",
-      "to": "19:30"
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:30",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-10-26",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3,
-    "checked": "2026-11-25"
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjewXC_AFV5CIIHNAjaoFNb4wTl7LhJ28KAGUwIf6piu08Ljl-mYr1KWBuN9JfWmywX53A2qaDdT0EpWZIC0zvGGvjBuvMyU_zRzHBixHK7RmqlG9ShndejqJDlzauxCGlbxf-C5bnskap=w800-h500-k-no"
    },
    "closed_permanently": false
   },
@@ -9937,23 +9967,9 @@
    "enrichment": {
     "google_name": "Mi va מי וה",
     "address": "דיזנגוף 122, תל אביב-יפו, 6439721, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ0ArjJVtD4gM-eQcwL8ic5SI9KCZTAknQVMe2QMJHjgRBHgFD1otS69k0yjZ47N5jHrT1X8n7TtDaS2QA0aLJwLooDbzpui3b0w7ACuP3VTRrfD3eoV647ZnGied9FZZ3D37wspa4bXft=w800-h500-k-no",
-    "hours": "ד' 17:00-24:00, ה' 17:00-01:00, ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiFVj2s45mQkqN2b9oanuJonYMxuamDwyH6Hrn_LpIctRap45bLffkXFkGcxdI0YAexRfq0BWn_kFy0V6AaXp3L4qbN9kUm8_6K9esHnugSCNaKzK-zQFZW9d_XZpFfXc6m2mUKAkTwA7p=w800-h500-k-no",
+    "hours": "ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00, ד' 17:00-24:00, ה' 17:00-01:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "17:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "17:00",
-      "to": "01:00"
-     },
      {
       "days": [
        5
@@ -10002,11 +10018,25 @@
       ],
       "from": "17:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "01:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -10037,19 +10067,40 @@
    "is_sponsored": false,
    "enrichment": {
     "result_names": [
+     "Fifty and one",
+     "ורמוטריה",
      "Trattoria Una",
      "אונאומה מטבח תאילנדי - Onauma Thai kitchen",
      "רוסטיקו רוטשילד",
-     "טונינו",
      "A.K.A",
-     "מסעדה איטלקית ג'מה",
-     "טאיזו"
+     "טונינו"
     ],
     "name_echo": true,
-    "address": "Bart St 2, תל אביב-יפו, 6910402, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVEmPcx1J3-b9PHRAVYbH70LA0VY7llefDPR0r4vaogQJdYk1j3T9aYuiXd1zFxj9zk2_9XUM-oMsY3eLupinoEI9WmejJY6pmYIbpFCbqflgiab_z9JxH-E2bS7myDO2xil8c=w800-h500-k-no",
-    "hours": "ב' 17:00-23:00, ג' 17:00-23:00, ד' 17:00-23:00, ה' 17:00-23:00, ו' 17:00-23:00, ש' 16:00-23:00, א' 17:00-23:00",
+    "address": "בארט 2, תל אביב-יפו, 6910402, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghHvIJ6X00Zgw6TQaUQr7ZNh_mRe5JYcru4NaQgqaKOGuBfYGb4VEcTkd_dxmg2MYC0z57tD8CV-GLap67MwHSC9KrWbdD3UqxJl6jYDzYcrcG0vViFuln3HbivboJfJj0_Lx2WA=w800-h500-k-no",
+    "hours": "ו' 17:00-23:00, ש' 16:00-23:00, א' 17:00-23:00, ב' 17:00-23:00, ג' 17:00-23:00, ד' 17:00-23:00, ה' 17:00-23:00",
     "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "16:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
      {
       "days": [
        1
@@ -10077,33 +10128,12 @@
       ],
       "from": "17:00",
       "to": "23:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "17:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "16:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "17:00",
-      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-10-26",
-    "v": 3,
-    "checked": "2026-11-25"
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
+    "v": 3
    },
    "closed_permanently": false
   },
@@ -13108,10 +13138,10 @@
    "enrichment": {
     "google_name": "אמורה מיו",
     "address": "שלמה אבן גבירול 100, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeULSeSYDKNdkvAfKsiVhBRVcz5pU6rGA7zKDfbAFIBhk_kwNXR9r9p1k_FJ_4bQ81QiVKpExh5_1VwCI0vR5RROLCKlsiT-xEkN8VSjxfWJpQ9Uf2DKUfEaU8uhHVxRHzxroIEtA=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6Q-jiPTIZh0hhJX7nVKjqrhs5J5VqGfUvs37o6FqB1tRfLcOVhTCb4pA4GkYl8L0NYmfQxOyxEWzLbJinjnC3PZ9yUOL-7qSOhsBFvVQdjxqYFcs2QufL1-9POJiURJW6aOwg1g=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -14041,74 +14071,100 @@
    "geo_precision": "address",
    "is_sponsored": false,
    "enrichment": {
-    "result_names": [
-     "קפה פסאז׳",
-     "שופרסל שלי",
-     "הפסאז' - מסעדת המבורגר",
-     "בנ'ס פיצה צהלה (כשר)",
-     "ארקפה",
-     "צמרת צהלה",
-     "בוסתן השכונה צהלה"
-    ],
-    "name_echo": true,
-    "address": "ארלוזורוב 64, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjewXC_AFV5CIIHNAjaoFNb4wTl7LhJ28KAGUwIf6piu08Ljl-mYr1KWBuN9JfWmywX53A2qaDdT0EpWZIC0zvGGvjBuvMyU_zRzHBixHK7RmqlG9ShndejqJDlzauxCGlbxf-C5bnskap=w800-h500-k-no",
-    "hours": "ב' 07:00-19:30, ג' 07:00-19:30, ד' 07:00-19:30, ה' 07:00-19:30, ו' 07:00-19:30, ש' 08:30-19:30, א' 07:00-19:30",
+    "google_name": "Passage",
+    "address": "צה\"ל 71, תל אביב-יפו, 6993432, ישראל",
+    "hours": "ו' 08:30-15:00, 17:30-22:30, ש' סגור, א' 08:30-15:30, 17:30-23:30, ב' 08:30-15:30, 17:30-23:30, ג' 08:30-15:30, 17:30-23:30, ד' 08:30-15:30, 17:30-23:30, ה' 08:30-15:30, 17:30-23:30",
     "schedule": [
      {
       "days": [
-       1
+       5
       ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       3
-      ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "07:00",
-      "to": "19:30"
+      "from": "08:30",
+      "to": "15:00"
      },
      {
       "days": [
        5
       ],
-      "from": "07:00",
-      "to": "19:30"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "08:30",
-      "to": "19:30"
+      "from": "17:30",
+      "to": "22:30"
      },
      {
       "days": [
        0
       ],
-      "from": "07:00",
-      "to": "19:30"
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:30",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:30",
+      "to": "15:30"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:30",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-10-26",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3,
-    "checked": "2026-11-25"
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjewXC_AFV5CIIHNAjaoFNb4wTl7LhJ28KAGUwIf6piu08Ljl-mYr1KWBuN9JfWmywX53A2qaDdT0EpWZIC0zvGGvjBuvMyU_zRzHBixHK7RmqlG9ShndejqJDlzauxCGlbxf-C5bnskap=w800-h500-k-no"
    },
    "closed_permanently": false
   },
@@ -23985,23 +24041,9 @@
    "enrichment": {
     "google_name": "אגאדיר נמל תל אביב",
     "address": "Yekutieli 4, תל אביב-יפו, 6350903, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6QqnqJee8DpydKWQ0JvCFw5whJjJ2bVFAaN8QSL5GCe1OpX-8Cv7_23WKN2JBlU8asj1LUhps7L5ALpFHIwktbGEvmWlmGFYmQADvuX5ocEBB_FbPxc3-P6t9AfwRif94XBcL=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh--rBm6R4A9IsQy_YgBkI-zKR0j0pGpOW9EM3wUvfSqZBHUlwEmfDbcNXvMVSx3uGaHVcjAh0YEbwjMYPsG8xJQzZhOT8H3NJ4If3arP4A0zgGoG9sSy844VYzmKUYnp1_dfM=w800-h500-k-no",
+    "hours": "ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -24036,11 +24078,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -28493,23 +28549,9 @@
    "enrichment": {
     "google_name": "גווידו",
     "address": "שדרות בן גוריון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLccT41sfODKkNuwV_KSzCbufgP5wOfdGSSNiklc67cw2Yo9EOFPOYylfnFJX_ejQB8TxrUtWNtRirT-jvYjFCinBV1jS6_79H2mAKNi2FHhtFOP1ov_LGSE9B3ZR9GHhE4SSa=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:30, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyqWAzJCHEIoyv-0aVk0y37jL6lVdxxsOWUL4-7-w0c3mHF-EcCUGoLeZSRsA_iXeLmRJSX9ZZvTNGfww_LPzqqxIpjN1mWWBSDNzm9RhlZYa-XV5LKlZlHFUWU-8Q8T1RBlsi=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:30"
-     },
      {
       "days": [
        5
@@ -28544,11 +28586,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -29554,19 +29610,40 @@
    "geo_precision": "area",
    "enrichment": {
     "result_names": [
+     "Fifty and one",
+     "ורמוטריה",
      "Trattoria Una",
      "אונאומה מטבח תאילנדי - Onauma Thai kitchen",
      "רוסטיקו רוטשילד",
-     "טונינו",
      "A.K.A",
-     "מסעדה איטלקית ג'מה",
-     "טאיזו"
+     "טונינו"
     ],
     "name_echo": true,
-    "address": "Bart St 2, תל אביב-יפו, 6910402, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVEmPcx1J3-b9PHRAVYbH70LA0VY7llefDPR0r4vaogQJdYk1j3T9aYuiXd1zFxj9zk2_9XUM-oMsY3eLupinoEI9WmejJY6pmYIbpFCbqflgiab_z9JxH-E2bS7myDO2xil8c=w800-h500-k-no",
-    "hours": "ב' 17:00-23:00, ג' 17:00-23:00, ד' 17:00-23:00, ה' 17:00-23:00, ו' 17:00-23:00, ש' 16:00-23:00, א' 17:00-23:00",
+    "address": "בארט 2, תל אביב-יפו, 6910402, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghHvIJ6X00Zgw6TQaUQr7ZNh_mRe5JYcru4NaQgqaKOGuBfYGb4VEcTkd_dxmg2MYC0z57tD8CV-GLap67MwHSC9KrWbdD3UqxJl6jYDzYcrcG0vViFuln3HbivboJfJj0_Lx2WA=w800-h500-k-no",
+    "hours": "ו' 17:00-23:00, ש' 16:00-23:00, א' 17:00-23:00, ב' 17:00-23:00, ג' 17:00-23:00, ד' 17:00-23:00, ה' 17:00-23:00",
     "schedule": [
+     {
+      "days": [
+       5
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "16:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
      {
       "days": [
        1
@@ -29594,33 +29671,12 @@
       ],
       "from": "17:00",
       "to": "23:00"
-     },
-     {
-      "days": [
-       5
-      ],
-      "from": "17:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       6
-      ],
-      "from": "16:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       0
-      ],
-      "from": "17:00",
-      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-10-26",
-    "v": 3,
-    "checked": "2026-11-25"
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
+    "v": 3
    },
    "closed_permanently": false
   },
@@ -38544,23 +38600,9 @@
    "enrichment": {
     "google_name": "Calabria trattoria del'sud",
     "address": "שד' בן ציון 1, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-XyzKQEmdF_oD3z0hD84kQPAZv8B3cK_BFzQiXLNcaJzYgjIM062_dtQ1QqmO_sM_Xmit9BIGWoalfvzlPbCC5HAm1JreJEvxyq7aACviGMTwNXpMXsOZMOX6jrD5e0oMHwg4=w800-h500-k-no",
-    "hours": "ד' 17:00-23:00, ה' 17:00-23:00, ו' 17:00-23:00, ש' 12:00-23:00, א' 17:00-23:00, ב' 17:00-23:00, ג' 17:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgtdkqGrKS9TH1ubak-A4_esGaK4IwNwwfxfy05Y5Crnc4-HaCOIByKEtFq0pHkCf14IH5lwZv5ljlXnJubeTy7IeWTHryelLz0nXMBrMKjcnf2eDI_5noddrPpcjbMgL3XKxym=w800-h500-k-no",
+    "hours": "ו' 17:00-23:00, ש' 12:00-23:00, א' 17:00-23:00, ב' 17:00-23:00, ג' 17:00-23:00, ד' 17:00-23:00, ה' 17:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "17:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "17:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -38595,11 +38637,25 @@
       ],
       "from": "17:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -47514,23 +47570,9 @@
    "enrichment": {
     "google_name": "אגאדיר נמל תל אביב",
     "address": "Yekutieli 4, תל אביב-יפו, 6350903, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6QqnqJee8DpydKWQ0JvCFw5whJjJ2bVFAaN8QSL5GCe1OpX-8Cv7_23WKN2JBlU8asj1LUhps7L5ALpFHIwktbGEvmWlmGFYmQADvuX5ocEBB_FbPxc3-P6t9AfwRif94XBcL=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh--rBm6R4A9IsQy_YgBkI-zKR0j0pGpOW9EM3wUvfSqZBHUlwEmfDbcNXvMVSx3uGaHVcjAh0YEbwjMYPsG8xJQzZhOT8H3NJ4If3arP4A0zgGoG9sSy844VYzmKUYnp1_dfM=w800-h500-k-no",
+    "hours": "ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -47565,11 +47607,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -54544,9 +54600,16 @@
    "enrichment": {
     "google_name": "הס 4",
     "address": "הס 4, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCwAmhatAtOEQaKL83z5DP4pEuN2Z9zF4folgV0ILJsxbKIgfwJllvfQ8sPlQWXzdSHHKYziiQ75f_6X34Ekc5DYATXIZYwrQgiLR1LqIcBN_6nUVbEJ6WKVf7bV8JVwd4xFISCw=w800-h500-k-no",
-    "hours": "ד' 17:30-23:00, ה' 17:30-23:00, ו' סגור, ש' סגור, א' סגור, ב' סגור, ג' 17:30-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiziVfa2jRvK2roF7tCK25i1nlipIFw4q1edExVlaWpABYq1smdSE_t-PK_w_eqNT0QNPTqZyTYNtfCsrdN3sqzTsL8T4XXjA0cRp6UoKEVHII4priLCeDgLJVaSIdnDt7Je4FdHg=w800-h500-k-no",
+    "hours": "ו' סגור, ש' סגור, א' סגור, ב' סגור, ג' 17:30-23:00, ד' 17:30-23:00, ה' 17:30-23:00",
     "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "17:30",
+      "to": "23:00"
+     },
      {
       "days": [
        3
@@ -54560,18 +54623,11 @@
       ],
       "from": "17:30",
       "to": "23:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "17:30",
-      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -55361,23 +55417,9 @@
    "enrichment": {
     "google_name": "Fifty and one",
     "address": "נחלת בנימין 51, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWMAO9qQbBgBABtQbVBn_606MGdjZmngfesOd0G3v802O1zH_BjTcZBku5NrNaofAlO3LKDYEesDddak0Vp1BhuVsqMI9ecaUntRvaof194qESu1DxstVfsLm2h0TXXAoqtIn4ag=w800-h500-k-no",
-    "hours": "ד' 18:00-23:00, ה' 18:00-24:00, ו' סגור, ש' 20:30-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghHvIJ6X00Zgw6TQaUQr7ZNh_mRe5JYcru4NaQgqaKOGuBfYGb4VEcTkd_dxmg2MYC0z57tD8CV-GLap67MwHSC9KrWbdD3UqxJl6jYDzYcrcG0vViFuln3HbivboJfJj0_Lx2WA=w800-h500-k-no",
+    "hours": "ו' סגור, ש' 20:30-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00, ד' 18:00-23:00, ה' 18:00-24:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "18:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
      {
       "days": [
        6
@@ -55405,11 +55447,25 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "18:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "18:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -55612,10 +55668,10 @@
    "enrichment": {
     "google_name": "אמורה מיו",
     "address": "שלמה אבן גבירול 100, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLeULSeSYDKNdkvAfKsiVhBRVcz5pU6rGA7zKDfbAFIBhk_kwNXR9r9p1k_FJ_4bQ81QiVKpExh5_1VwCI0vR5RROLCKlsiT-xEkN8VSjxfWJpQ9Uf2DKUfEaU8uhHVxRHzxroIEtA=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6Q-jiPTIZh0hhJX7nVKjqrhs5J5VqGfUvs37o6FqB1tRfLcOVhTCb4pA4GkYl8L0NYmfQxOyxEWzLbJinjnC3PZ9yUOL-7qSOhsBFvVQdjxqYFcs2QufL1-9POJiURJW6aOwg1g=w800-h500-k-no",
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -55646,23 +55702,9 @@
    "enrichment": {
     "google_name": "גווידו",
     "address": "שדרות בן גוריון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLccT41sfODKkNuwV_KSzCbufgP5wOfdGSSNiklc67cw2Yo9EOFPOYylfnFJX_ejQB8TxrUtWNtRirT-jvYjFCinBV1jS6_79H2mAKNi2FHhtFOP1ov_LGSE9B3ZR9GHhE4SSa=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:30, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyqWAzJCHEIoyv-0aVk0y37jL6lVdxxsOWUL4-7-w0c3mHF-EcCUGoLeZSRsA_iXeLmRJSX9ZZvTNGfww_LPzqqxIpjN1mWWBSDNzm9RhlZYa-XV5LKlZlHFUWU-8Q8T1RBlsi=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:30"
-     },
      {
       "days": [
        5
@@ -55697,11 +55739,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -56227,23 +56283,9 @@
    "enrichment": {
     "google_name": "Mi va מי וה",
     "address": "דיזנגוף 122, תל אביב-יפו, 6439721, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ0ArjJVtD4gM-eQcwL8ic5SI9KCZTAknQVMe2QMJHjgRBHgFD1otS69k0yjZ47N5jHrT1X8n7TtDaS2QA0aLJwLooDbzpui3b0w7ACuP3VTRrfD3eoV647ZnGied9FZZ3D37wspa4bXft=w800-h500-k-no",
-    "hours": "ד' 17:00-24:00, ה' 17:00-01:00, ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiFVj2s45mQkqN2b9oanuJonYMxuamDwyH6Hrn_LpIctRap45bLffkXFkGcxdI0YAexRfq0BWn_kFy0V6AaXp3L4qbN9kUm8_6K9esHnugSCNaKzK-zQFZW9d_XZpFfXc6m2mUKAkTwA7p=w800-h500-k-no",
+    "hours": "ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00, ד' 17:00-24:00, ה' 17:00-01:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "17:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "17:00",
-      "to": "01:00"
-     },
      {
       "days": [
        5
@@ -56292,11 +56334,25 @@
       ],
       "from": "17:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "01:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -76979,23 +77035,9 @@
    "enrichment": {
     "google_name": "Lava",
     "address": "סמטת בית הבד 7, תל אביב-יפו, 6684208, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0WyTGSd1qce3WTVqL8WcsZ6QQ-Wt-5h2UfaTEICGvm573LoKymASGgjuOKLvzme83sMdgzPbmiiCBCiQA9yDk6rfW_PIB_alnpelpy3SJHZeGR91ELxYr8nV9PssEcpIMxFZq=w800-h500-k-no",
-    "hours": "ד' 18:00-24:00, ה' 18:00-24:00, ו' 14:00-24:00, ש' 14:00-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjr--atSDYZfQNYICpsKgBlhDAyrT82XRgRtamlD9uPgBzfOO9VrimJpNzpPudNvh60twRlmWxFmcOeP5ILu9Hsv5-pa7uytXx3E2UZ-TsClsOxHv9gqOHoBPi2dZIy8OSuXhsW=w800-h500-k-no",
+    "hours": "ו' 14:00-24:00, ש' 14:00-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00, ד' 18:00-24:00, ה' 18:00-24:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
      {
       "days": [
        5
@@ -77030,11 +77072,25 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "18:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "18:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -101388,9 +101444,16 @@
    "enrichment": {
     "google_name": "הס 4",
     "address": "הס 4, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCwAmhatAtOEQaKL83z5DP4pEuN2Z9zF4folgV0ILJsxbKIgfwJllvfQ8sPlQWXzdSHHKYziiQ75f_6X34Ekc5DYATXIZYwrQgiLR1LqIcBN_6nUVbEJ6WKVf7bV8JVwd4xFISCw=w800-h500-k-no",
-    "hours": "ד' 17:30-23:00, ה' 17:30-23:00, ו' סגור, ש' סגור, א' סגור, ב' סגור, ג' 17:30-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiziVfa2jRvK2roF7tCK25i1nlipIFw4q1edExVlaWpABYq1smdSE_t-PK_w_eqNT0QNPTqZyTYNtfCsrdN3sqzTsL8T4XXjA0cRp6UoKEVHII4priLCeDgLJVaSIdnDt7Je4FdHg=w800-h500-k-no",
+    "hours": "ו' סגור, ש' סגור, א' סגור, ב' סגור, ג' 17:30-23:00, ד' 17:30-23:00, ה' 17:30-23:00",
     "schedule": [
+     {
+      "days": [
+       2
+      ],
+      "from": "17:30",
+      "to": "23:00"
+     },
      {
       "days": [
        3
@@ -101404,18 +101467,11 @@
       ],
       "from": "17:30",
       "to": "23:00"
-     },
-     {
-      "days": [
-       2
-      ],
-      "from": "17:30",
-      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -110988,23 +111044,9 @@
    "enrichment": {
     "google_name": "Mi va מי וה",
     "address": "דיזנגוף 122, תל אביב-יפו, 6439721, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ0ArjJVtD4gM-eQcwL8ic5SI9KCZTAknQVMe2QMJHjgRBHgFD1otS69k0yjZ47N5jHrT1X8n7TtDaS2QA0aLJwLooDbzpui3b0w7ACuP3VTRrfD3eoV647ZnGied9FZZ3D37wspa4bXft=w800-h500-k-no",
-    "hours": "ד' 17:00-24:00, ה' 17:00-01:00, ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiFVj2s45mQkqN2b9oanuJonYMxuamDwyH6Hrn_LpIctRap45bLffkXFkGcxdI0YAexRfq0BWn_kFy0V6AaXp3L4qbN9kUm8_6K9esHnugSCNaKzK-zQFZW9d_XZpFfXc6m2mUKAkTwA7p=w800-h500-k-no",
+    "hours": "ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00, ד' 17:00-24:00, ה' 17:00-01:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "17:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "17:00",
-      "to": "01:00"
-     },
      {
       "days": [
        5
@@ -111053,11 +111095,25 @@
       ],
       "from": "17:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "01:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -113449,23 +113505,9 @@
    "enrichment": {
     "google_name": "אגאדיר נמל תל אביב",
     "address": "Yekutieli 4, תל אביב-יפו, 6350903, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6QqnqJee8DpydKWQ0JvCFw5whJjJ2bVFAaN8QSL5GCe1OpX-8Cv7_23WKN2JBlU8asj1LUhps7L5ALpFHIwktbGEvmWlmGFYmQADvuX5ocEBB_FbPxc3-P6t9AfwRif94XBcL=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh--rBm6R4A9IsQy_YgBkI-zKR0j0pGpOW9EM3wUvfSqZBHUlwEmfDbcNXvMVSx3uGaHVcjAh0YEbwjMYPsG8xJQzZhOT8H3NJ4If3arP4A0zgGoG9sSy844VYzmKUYnp1_dfM=w800-h500-k-no",
+    "hours": "ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -113500,11 +113542,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -132564,23 +132620,9 @@
    "enrichment": {
     "google_name": "Fifty and one",
     "address": "נחלת בנימין 51, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWMAO9qQbBgBABtQbVBn_606MGdjZmngfesOd0G3v802O1zH_BjTcZBku5NrNaofAlO3LKDYEesDddak0Vp1BhuVsqMI9ecaUntRvaof194qESu1DxstVfsLm2h0TXXAoqtIn4ag=w800-h500-k-no",
-    "hours": "ד' 18:00-23:00, ה' 18:00-24:00, ו' סגור, ש' 20:30-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghHvIJ6X00Zgw6TQaUQr7ZNh_mRe5JYcru4NaQgqaKOGuBfYGb4VEcTkd_dxmg2MYC0z57tD8CV-GLap67MwHSC9KrWbdD3UqxJl6jYDzYcrcG0vViFuln3HbivboJfJj0_Lx2WA=w800-h500-k-no",
+    "hours": "ו' סגור, ש' 20:30-24:00, א' 18:00-23:00, ב' 18:00-23:00, ג' 18:00-23:00, ד' 18:00-23:00, ה' 18:00-24:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "18:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "18:00",
-      "to": "24:00"
-     },
      {
       "days": [
        6
@@ -132608,11 +132650,25 @@
       ],
       "from": "18:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "18:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "18:00",
+      "to": "24:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -138342,23 +138398,9 @@
    "enrichment": {
     "google_name": "גווידו",
     "address": "שדרות בן גוריון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLccT41sfODKkNuwV_KSzCbufgP5wOfdGSSNiklc67cw2Yo9EOFPOYylfnFJX_ejQB8TxrUtWNtRirT-jvYjFCinBV1jS6_79H2mAKNi2FHhtFOP1ov_LGSE9B3ZR9GHhE4SSa=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:30, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyqWAzJCHEIoyv-0aVk0y37jL6lVdxxsOWUL4-7-w0c3mHF-EcCUGoLeZSRsA_iXeLmRJSX9ZZvTNGfww_LPzqqxIpjN1mWWBSDNzm9RhlZYa-XV5LKlZlHFUWU-8Q8T1RBlsi=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:30"
-     },
      {
       "days": [
        5
@@ -138393,11 +138435,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -152911,23 +152967,9 @@
    "enrichment": {
     "google_name": "גווידו",
     "address": "שדרות בן גוריון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLccT41sfODKkNuwV_KSzCbufgP5wOfdGSSNiklc67cw2Yo9EOFPOYylfnFJX_ejQB8TxrUtWNtRirT-jvYjFCinBV1jS6_79H2mAKNi2FHhtFOP1ov_LGSE9B3ZR9GHhE4SSa=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:30, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyqWAzJCHEIoyv-0aVk0y37jL6lVdxxsOWUL4-7-w0c3mHF-EcCUGoLeZSRsA_iXeLmRJSX9ZZvTNGfww_LPzqqxIpjN1mWWBSDNzm9RhlZYa-XV5LKlZlHFUWU-8Q8T1RBlsi=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:30"
-     },
      {
       "days": [
        5
@@ -152962,11 +153004,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -155224,23 +155280,9 @@
    "enrichment": {
     "google_name": "Mi va מי וה",
     "address": "דיזנגוף 122, תל אביב-יפו, 6439721, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ0ArjJVtD4gM-eQcwL8ic5SI9KCZTAknQVMe2QMJHjgRBHgFD1otS69k0yjZ47N5jHrT1X8n7TtDaS2QA0aLJwLooDbzpui3b0w7ACuP3VTRrfD3eoV647ZnGied9FZZ3D37wspa4bXft=w800-h500-k-no",
-    "hours": "ד' 17:00-24:00, ה' 17:00-01:00, ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiFVj2s45mQkqN2b9oanuJonYMxuamDwyH6Hrn_LpIctRap45bLffkXFkGcxdI0YAexRfq0BWn_kFy0V6AaXp3L4qbN9kUm8_6K9esHnugSCNaKzK-zQFZW9d_XZpFfXc6m2mUKAkTwA7p=w800-h500-k-no",
+    "hours": "ו' 10:30-15:30, 17:00-01:00, ש' 10:30-15:30, 17:00-24:00, א' 17:00-24:00, ב' 17:00-24:00, ג' 17:00-24:00, ד' 17:00-24:00, ה' 17:00-01:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "17:00",
-      "to": "24:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "17:00",
-      "to": "01:00"
-     },
      {
       "days": [
        5
@@ -155289,11 +155331,25 @@
       ],
       "from": "17:00",
       "to": "24:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "17:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "01:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -179260,23 +179316,9 @@
    "enrichment": {
     "google_name": "גווידו",
     "address": "שדרות בן גוריון 34, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLccT41sfODKkNuwV_KSzCbufgP5wOfdGSSNiklc67cw2Yo9EOFPOYylfnFJX_ejQB8TxrUtWNtRirT-jvYjFCinBV1jS6_79H2mAKNi2FHhtFOP1ov_LGSE9B3ZR9GHhE4SSa=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:30, ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyqWAzJCHEIoyv-0aVk0y37jL6lVdxxsOWUL4-7-w0c3mHF-EcCUGoLeZSRsA_iXeLmRJSX9ZZvTNGfww_LPzqqxIpjN1mWWBSDNzm9RhlZYa-XV5LKlZlHFUWU-8Q8T1RBlsi=w800-h500-k-no",
+    "hours": "ו' 12:00-23:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:30",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:30"
-     },
      {
       "days": [
        5
@@ -179311,11 +179353,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -179504,23 +179560,9 @@
    "enrichment": {
     "google_name": "אגאדיר נמל תל אביב",
     "address": "Yekutieli 4, תל אביב-יפו, 6350903, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6QqnqJee8DpydKWQ0JvCFw5whJjJ2bVFAaN8QSL5GCe1OpX-8Cv7_23WKN2JBlU8asj1LUhps7L5ALpFHIwktbGEvmWlmGFYmQADvuX5ocEBB_FbPxc3-P6t9AfwRif94XBcL=w800-h500-k-no",
-    "hours": "ד' 12:00-23:00, ה' 12:00-23:00, ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh--rBm6R4A9IsQy_YgBkI-zKR0j0pGpOW9EM3wUvfSqZBHUlwEmfDbcNXvMVSx3uGaHVcjAh0YEbwjMYPsG8xJQzZhOT8H3NJ4If3arP4A0zgGoG9sSy844VYzmKUYnp1_dfM=w800-h500-k-no",
+    "hours": "ו' 12:00-24:00, ש' 12:00-23:00, א' 12:00-23:00, ב' 12:00-23:00, ג' 12:00-23:00, ד' 12:00-23:00, ה' 12:00-23:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "12:00",
-      "to": "23:00"
-     },
      {
       "days": [
        5
@@ -179555,11 +179597,25 @@
       ],
       "from": "12:00",
       "to": "23:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-25",
-    "checked": "2026-11-25",
+    "date": "2026-12-25",
+    "checked": "2026-12-25",
     "v": 3
    },
    "closed_permanently": false
@@ -190071,7 +190127,8 @@
   "דרך היין 4, קצרין, ישראל": [
    32.9878715,
    35.7088445
-  ]
+  ],
+  "צה\"ל 71, תל אביב-יפו, 6993432, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-24T08:24:32.984794+02:00"
+ "last_google_run": "2026-12-25T08:29:11.394766+02:00"
 }
