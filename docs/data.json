@@ -9262,34 +9262,11 @@
    "geo_precision": "city",
    "is_sponsored": false,
    "enrichment": {
-    "result_names": [
-     "שימו לב (Simulev)",
-     "קולנוע לב תל אביב",
-     "Lai fu ליי פו דים סאם וסושי בר",
-     "MUMA kubane",
-     "קפה שרגא",
-     "שמואל",
-     "המלביה"
-    ],
-    "name_echo": true,
+    "google_name": "שימו לב (Simulev)",
     "address": "יהודה הלוי 21, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLesxRawooD_RSgYyF5e131mDQCIdGrcFPruo_X1Z5NkjEKESgwUgBWecJfcqzbUbEnnB0HcTIM_OyryBGWmAAWeLb-uj61-S-5oTm_E911l5JLXDI5wOSq-V0gic_XGbKTvLAgkSfYNVD5P=w800-h500-k-no",
-    "hours": "א' 11:00-24:30, ב' 11:00-24:30, ג' 11:00-24:30, ד' 11:00-24:30, ה' 09:00-02:00, ו' 09:00-02:00, ש' 09:00-24:00, א' 17:00-19:00, ב' 17:00-19:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgu6dLf19qSNfWb-JQZAUaZ1eNhKCmYThbJCgp0mT5LVoGbcL1xFDJwL_YRdFE_U6qysZMYWApJfRfBmxi55OjNLr2-JI2nuxkJJcmqC4g3goA04l-jB9SB2iQeSgWmtv1BHAHtBcf6RRML=w800-h500-k-no",
+    "hours": "ג' 11:00-24:30, ד' 11:00-24:30, ה' 11:00-02:00, ו' 09:00-02:00, ש' 09:00-24:00, א' 11:00-24:30, ב' 11:00-24:30, ג' 17:00-19:00, ד' 17:00-19:00",
     "schedule": [
-     {
-      "days": [
-       0
-      ],
-      "from": "11:00",
-      "to": "24:30"
-     },
-     {
-      "days": [
-       1
-      ],
-      "from": "11:00",
-      "to": "24:30"
-     },
      {
       "days": [
        2
@@ -9308,7 +9285,7 @@
       "days": [
        4
       ],
-      "from": "09:00",
+      "from": "11:00",
       "to": "02:00"
      },
      {
@@ -9329,20 +9306,34 @@
       "days": [
        0
       ],
+      "from": "11:00",
+      "to": "24:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "11:00",
+      "to": "24:30"
+     },
+     {
+      "days": [
+       2
+      ],
       "from": "17:00",
       "to": "19:00"
      },
      {
       "days": [
-       1
+       3
       ],
       "from": "17:00",
       "to": "19:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-11-29",
-    "checked": "2026-11-29",
+    "date": "2026-12-29",
+    "checked": "2026-12-29",
     "v": 3
    },
    "closed_permanently": false
@@ -16135,8 +16126,8 @@
    "geo_precision": null,
    "is_sponsored": false,
    "google_miss": {
-    "tries": 5,
-    "last": "2026-11-28T10:04:02.372601+02:00"
+    "tries": 6,
+    "last": "2026-12-29T00:43:30.814728+02:00"
    }
   },
   {
@@ -190175,5 +190166,5 @@
   ],
   "צה\"ל 71, תל אביב-יפו, 6993432, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-27T00:03:58.180712+02:00"
+ "last_google_run": "2026-12-29T00:43:58.133919+02:00"
 }
