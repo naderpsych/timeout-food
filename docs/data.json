@@ -23,7 +23,69 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "אונאמי",
+    "address": "הארבעה 18, תל אביב-יפו, 6473918, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicqpyeVFb415Si3o84U7OWoecptypBXNZvu2W1l6IVKUfMHBv3VVbXo2O9Xd8kNvdXBY0KHZgKwLd4CE9LvDIyhTHtYrNGpFpWlkDRxFW_dxswuN_-Ho7O2wZMcdXp8hJMZ1W_4A=w800-h500-k-no",
+    "hours": "ה' 12:00-22:30, ו' 12:00-22:30, ש' 12:00-22:30, א' 12:00-22:30, ב' 12:00-22:30, ג' 12:00-22:30, ד' 12:00-22:30",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "22:30"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#דלנסקי",
@@ -48,7 +110,62 @@
    "lat": 32.0852997,
    "lon": 34.7818064,
    "geo_precision": "city",
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "ז'ילינסקי רוזן",
+    "address": "כיכר צינה דיזנגוף 94, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRmvL4XC30FydkoOUiK_cEGmTeEd4LOCOGRrMhMVbFuGbVn1ltERAPT8lDevCpNJ2jpzSnUORHXjzJc435z9h9q34_ihtXG5dcVgZRyKuV9dmwzrZH8eFJHQEOGBRnRaQoZiI=w800-h500-k-no",
+    "hours": "ה' 09:30-17:55, ו' 09:30-13:55, ש' סגור, א' 09:30-17:55, ב' 09:30-17:55, ג' 09:30-17:55, ד' 09:30-17:55",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "09:30",
+      "to": "17:55"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "09:30",
+      "to": "13:55"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "09:30",
+      "to": "17:55"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "09:30",
+      "to": "17:55"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "09:30",
+      "to": "17:55"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "09:30",
+      "to": "17:55"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#דליקטסן",
@@ -73,7 +190,76 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "result_names": [
+     "דליקטסן",
+     "דליקטסן בראסרי - Delicatessen Brasserie",
+     "Delicatessen - דליקטסן נווה אביבים",
+     "דליקטסן",
+     "דליקטסן פנורמה (חנות המפעל) - Delicatessen"
+    ],
+    "name_echo": true,
+    "address": "יהודה הלוי 79/81, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7-OGf8A73ycwzjL8iFO25CJrODJNQ1EHV964TCecmT9AzIGSqJ-lqz_ijuDv5uOghMxyRzgiyj-nH-efOTrEwQNlSWM3UF2bK9-f86UKcfpZKo22HTkzi_DT61O0t1HPCVmcj=w800-h500-k-no",
+    "hours": "ה' 07:30-19:00, ו' 07:30-16:00, ש' 08:00-14:00, א' 07:30-19:00, ב' 07:30-19:00, ג' 07:30-19:00, ד' 07:30-19:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "08:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "07:30",
+      "to": "19:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#מינה טומיי",
@@ -98,7 +284,17 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "מינה טומיי - תל אביב",
+    "address": "הארבעה 17, תל אביב-יפו, 6473917, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWaYWh9ohUaBmF2FesMJOWZNFt5pudjPKL5Jk5zWDLCImAh1WdZyugThxpuVMPkTzMBLPau3LvETGSlgQ-O1ZX6SQ_Gb4teEO1Yks1pByuK5lEF_o_LCWQ7hieV0cXYsMUMQFvSg=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#מונקה",
@@ -123,7 +319,62 @@
    "lat": 32.0443395,
    "lon": 34.7509908,
    "geo_precision": "area",
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "מסעדת מונקה",
+    "address": "יהודה הימית 15, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiORwPmFBjmDXfrQN7PkTuSqMOfE1nWb0UDlZJuhj2_paMBqkj4UIzJFmIrGovCe6gaPTPtY7oZc43JiQlW0rj0y3tPl6wvmVT6WTXkssMiB2dLuMUgDFOmWl4FvBQD3KIdfDXt=w800-h500-k-no",
+    "hours": "ה' 11:00-16:00, ו' 11:00-16:00, ש' 11:00-16:00, א' 11:00-16:00, ב' סגור, ג' 11:00-16:00, ד' 11:00-16:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "11:00",
+      "to": "16:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#תאי 148",
@@ -148,7 +399,69 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "תאי 148",
+    "address": "דיזנגוף 148, תל אביב-יפו, 6346125, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgpkNiQ1bpZpv98blzMiQu4QDBbmT-U5Bl_n4FVb8M6TTNIRbM5bzpl_j--05FqoGjMDYmfDE_neQ2BqxhYo_qgETNrxnHxWj4fLkXJdAI9fKUTpdU9_Tar9NPotb1u_2iXg8lh=w800-h500-k-no",
+    "hours": "ה' 12:00-23:30, ו' 12:00-23:30, ש' 12:00-23:30, א' 12:00-23:30, ב' 12:00-23:30, ג' 12:00-23:30, ד' 12:00-23:30",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "12:00",
+      "to": "23:30"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#אמריקן דולצ'ה",
@@ -173,7 +486,17 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "google_name": "אמריקן דולצ׳ה תל אביב - American Dolce",
+    "address": "לילינבלום 39, תל אביב-יפו, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wji29a0tiDpe7aF3GvcOUuBZio5IAOWIirOIbmvwP9t1v8Ty_1JE4GUEfvKFpqqw5Rl6ws194e2X7X5Rv6sgx9PDW6LoRGAlgLWjadwHMgZRDgG3k3l-X4rEKBgVfKrmPykIyWoK3D2DHf-=w800-h500-k-no",
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%a1%d7%99%d7%9c%d7%91%d7%a1%d7%98%d7%a8-%d7%9e%d7%a9%d7%9c%d7%95%d7%97%d7%99%d7%9d/#מאפיית לחמים",
@@ -198,7 +521,85 @@
    "lat": null,
    "lon": null,
    "geo_precision": null,
-   "is_sponsored": false
+   "is_sponsored": false,
+   "enrichment": {
+    "result_names": [
+     "מאפיית לחמים - החשמונאים",
+     "מאפיית לחמים - אבן גבירול",
+     "מאפיית לחמים - דיזנגוף",
+     "מאפיית לחמים - ברודצקי",
+     "מאפיית לחמים - מגשי אירוח",
+     "מאפיית לחמים - עזריאלי ת\"א"
+    ],
+    "name_echo": true,
+    "google_name": "מאפיית לחמים - החשמונאים",
+    "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix-WzcIHzrvfiIYIt7-HQ-4nf7nIzX9x-n2OVBl-NxOYG1ghx02d8mvlI7039SoCNX_iF1Sw4B9hRnOUmLufhtHc-lF3hheLsxrI-JQbaQdq0dE33Wthdd8eyM65MzqrXU8H1gfQ=w800-h500-k-no",
+    "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
+    "schedule": [
+     {
+      "days": [
+       4
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "06:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       0
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       1
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       2
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "06:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "08:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "08:00",
+      "to": "10:00"
+     }
+    ],
+    "source": "גוגל",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
+    "v": 3
+   },
+   "closed_permanently": false
   },
   {
    "id": "https://timeout.co.il/%d7%9e%d7%a4%d7%92%d7%a9-%d7%91%d7%99%d7%aa-%d7%94%d7%9e%d7%9b%d7%a1/#מפגש בית המכס",
@@ -5307,7 +5708,7 @@
     "name_echo": true,
     "google_name": "מאפיית לחמים - החשמונאים",
     "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnvHSJCjWSByIR5LotqikANdqtoWfuHcVte-nh6ZqrRA2HaU3j9K-pbCUTNPB9BOiuDkVdvbfiLojq7qDgSC1nHCJIeTI5oHdW4L3JYx6sYkAT5BzRll4B84fsgVYxKdnwyRr5=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix-WzcIHzrvfiIYIt7-HQ-4nf7nIzX9x-n2OVBl-NxOYG1ghx02d8mvlI7039SoCNX_iF1Sw4B9hRnOUmLufhtHc-lF3hheLsxrI-JQbaQdq0dE33Wthdd8eyM65MzqrXU8H1gfQ=w800-h500-k-no",
     "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
     "schedule": [
      {
@@ -5368,8 +5769,8 @@
      }
     ],
     "source": "גוגל",
-    "date": "2026-12-03",
-    "checked": "2026-12-03",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
     "v": 3
    },
    "closed_permanently": false
@@ -91575,7 +91976,7 @@
     "name_echo": true,
     "google_name": "מאפיית לחמים - החשמונאים",
     "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnvHSJCjWSByIR5LotqikANdqtoWfuHcVte-nh6ZqrRA2HaU3j9K-pbCUTNPB9BOiuDkVdvbfiLojq7qDgSC1nHCJIeTI5oHdW4L3JYx6sYkAT5BzRll4B84fsgVYxKdnwyRr5=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix-WzcIHzrvfiIYIt7-HQ-4nf7nIzX9x-n2OVBl-NxOYG1ghx02d8mvlI7039SoCNX_iF1Sw4B9hRnOUmLufhtHc-lF3hheLsxrI-JQbaQdq0dE33Wthdd8eyM65MzqrXU8H1gfQ=w800-h500-k-no",
     "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
     "schedule": [
      {
@@ -91636,8 +92037,8 @@
      }
     ],
     "source": "גוגל",
-    "date": "2026-12-03",
-    "checked": "2026-12-03",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
     "v": 3
    },
    "closed_permanently": false
@@ -157784,7 +158185,7 @@
     "name_echo": true,
     "google_name": "מאפיית לחמים - החשמונאים",
     "address": "החשמונאים 103, תל אביב-יפו, 67133, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnvHSJCjWSByIR5LotqikANdqtoWfuHcVte-nh6ZqrRA2HaU3j9K-pbCUTNPB9BOiuDkVdvbfiLojq7qDgSC1nHCJIeTI5oHdW4L3JYx6sYkAT5BzRll4B84fsgVYxKdnwyRr5=w800-h500-k-no",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix-WzcIHzrvfiIYIt7-HQ-4nf7nIzX9x-n2OVBl-NxOYG1ghx02d8mvlI7039SoCNX_iF1Sw4B9hRnOUmLufhtHc-lF3hheLsxrI-JQbaQdq0dE33Wthdd8eyM65MzqrXU8H1gfQ=w800-h500-k-no",
     "hours": "ה' 06:00-21:00, ו' 06:00-14:00, ש' סגור, א' 06:00-21:00, ב' 06:00-21:00, ג' 06:00-21:00, ד' 06:00-21:00, ה' 08:00-18:00, ו' 08:00-10:00",
     "schedule": [
      {
@@ -157845,8 +158246,8 @@
      }
     ],
     "source": "גוגל",
-    "date": "2026-12-03",
-    "checked": "2026-12-03",
+    "date": "2026-12-31",
+    "checked": "2026-12-31",
     "v": 3
    },
    "closed_permanently": false
@@ -190367,7 +190768,10 @@
    32.9878715,
    35.7088445
   ],
-  "צה\"ל 71, תל אביב-יפו, 6993432, ישראל, ישראל": null
+  "צה\"ל 71, תל אביב-יפו, 6993432, ישראל, ישראל": null,
+  "לילינבלום 39, תל אביב-יפו, ישראל, ישראל": null,
+  "כיכר צינה דיזנגוף 94, תל אביב-יפו, ישראל, ישראל": null,
+  "הארבעה 17, תל אביב-יפו, 6473917, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-31T08:51:11.087574+02:00"
+ "last_google_run": "2026-12-31T22:00:37.565217+02:00"
 }
