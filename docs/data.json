@@ -6786,23 +6786,9 @@
    "enrichment": {
     "google_name": "שוק הנמל",
     "address": "נמל תל אביב 12, תל אביב-יפו, ישראל",
-    "photo": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFBsAvlzxbjJKFhZywdj8zqxh5RzFwUuxmArGVwwxguQNvTMT6erhhqlxLwwCA3cPXQCtxRFmZY4qAWd8cAZEgiNAXZ0RvcE9PyVzZPRbKFhVjfx042IIsNeVtMUzgHPb6Urgz=w800-h500-k-no",
-    "hours": "ד' 09:00-18:00, ה' 09:00-19:00, ו' 07:00-16:00, ש' 09:00-17:00, א' 09:00-15:00, ב' 09:00-18:00, ג' 09:00-18:00",
+    "photo": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjA10juQa3Mus6NZlu9cpTG4nM0wQsr5HrzggvEpYhlZHpaeDZnZrDOG9b79COk8iAv_-X1X2qcTTst0kdD6rjXtC9iZ0KtYk6IxIY6s11vnugWgn4YgFrF_C6fvKDqSzrO1pcR=w800-h500-k-no",
+    "hours": "ו' 07:00-16:00, ש' 09:00-17:00, א' 09:00-15:00, ב' 09:00-18:00, ג' 09:00-18:00, ד' 09:00-18:00, ה' 09:00-19:00",
     "schedule": [
-     {
-      "days": [
-       3
-      ],
-      "from": "09:00",
-      "to": "18:00"
-     },
-     {
-      "days": [
-       4
-      ],
-      "from": "09:00",
-      "to": "19:00"
-     },
      {
       "days": [
        5
@@ -6837,11 +6823,25 @@
       ],
       "from": "09:00",
       "to": "18:00"
+     },
+     {
+      "days": [
+       3
+      ],
+      "from": "09:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       4
+      ],
+      "from": "09:00",
+      "to": "19:00"
      }
     ],
     "source": "גוגל",
-    "date": "2026-12-02",
-    "checked": "2026-12-02",
+    "date": "2027-01-01",
+    "checked": "2027-01-01",
     "v": 3
    },
    "closed_permanently": false
@@ -153758,7 +153758,7 @@
     ],
     "source": "גוגל",
     "date": "2026-12-02",
-    "checked": "2026-12-02",
+    "checked": "2027-01-01",
     "v": 3
    }
   },
@@ -190773,5 +190773,5 @@
   "כיכר צינה דיזנגוף 94, תל אביב-יפו, ישראל, ישראל": null,
   "הארבעה 17, תל אביב-יפו, 6473917, ישראל, ישראל": null
  },
- "last_google_run": "2026-12-31T22:00:37.565217+02:00"
+ "last_google_run": "2027-01-01T09:16:02.688544+02:00"
 }
